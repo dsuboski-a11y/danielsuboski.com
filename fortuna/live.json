@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-01T11:50:26.331476Z",
+  "updatedAt": "2026-12-02T10:52:26.427425Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Artificial Intelligence and Human Rights: Navigating the risks and opportunities of AI",
+      "source": "SenCanada.ca",
+      "date": "Tue, 01 Dec 2026 19:36:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZhYmh2VU9HaTMyM3Z0ejg5YTFiNTlaZ21pNWRfZDdBM3VBNnZIQjJOcDVoNkhpWGY5TkNIc05fRDFyZDZZakN4VWlacFM5SEdKQTlZa1RPUGNqUVd2SXRkamNBYWxDSklOa0laT1JHUWsyNG50X1dTYUJseXhnMkNkNGV5TmYwQm5Qd1FMdjI3MmxNZ1hqRDhSWldPNWNPa044cTRaVkdQVXFsUVBDYmd0S3F3eTgydG1KU0NubWVDYThaR0VqMlFNUEwtZw?oc=5"
+    },
+    {
+      "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
+      "source": "The Globe and Mail",
+      "date": "Wed, 02 Dec 2026 10:38:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUlA4T0dxdUVNQWlyTXJzV05BOVgxd2lFeUVfS1J3dW9FRU1jSEFZRnNTb0k0bFhnX296dzlWclljWVR3MEdubUliTFVpczNtQjdQeGpqWkVRaWRlNTJTQU5ZMWlMTng0Z1NOeWhoc3JydHJDLUFEbGJBMGFEVDMzS2Vuc2tadlRrT1FLV0h6VlBpS2pXMDN3TW9XOXVjX1VRU0R0Z3BxTW9fbHZQcGhiWXZwNUp6QmJnQWhJcmdYeThxU3FqZEo4b0pRRXp6aHRIb0VXTXVTNVNFWmJVTkZfMkVsTlVGVTBDemREWmhlaDVVS2ZLYkNwa05mcmFfX2NSYWQ3TmFaT3gyR2NLTlVVSnV3Q2ZkdlhMdXNQSHJIeXEtUQ?oc=5"
+    },
+    {
+      "title": "A first in Quebec: Artificial intelligence helps guide cardiac procedures at the MUHC",
+      "source": "McGill University",
+      "date": "Tue, 01 Dec 2026 21:20:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0RyaEtfbnliYjhONzlqbEJTX3JWck1rVU55dG9CcC1uVHdLdUlhWWxnUlJRX0s3anZ4a0F2ZHRnaU0taXlpcTM1d091dXhrbUNyQ2s5Skt2SWhlNGROWnNHUHFoSTg2SmpMNV9MWmRKVTNCajhMZkxoQkpDWFBSbTNzclVOZ2RadkM4bkxWX2FGdXlUbVVpdm1TUTdwMUc0dHZGS2ZucXFmOUN5UnVQZ3VOS25fdw?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence - ABC News",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "date": "Tue, 01 Dec 2026 19:27:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHQWNlSHQzMUlJUTg1elY2MnlhM0JMRDkyUlMtYUdwNDFYYmF2cktZZzg2X3pDMVluRVhBS01LY0VnRVI0bnk2eElyWkczd0dLdktiOFMybWl5STktVHc?oc=5"
+    },
+    {
+      "title": "State lawmakers weigh testimony on use of artificial intelligence in schools",
+      "source": "WXXI News",
+      "date": "Wed, 02 Dec 2026 10:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR0JnZkNzRUxQSkxEQ0lFVFNxaXFVV3JJUmE1NGZ0NktadzA0VnpEeGViUGo1WTJnRTFjM2NReWk0Yl9NeFpaSGc5NDlZT3pwcmhUMFQyZ05sTlNsMmUwLW9ySG9MbXFuNC1rYy03cWczYkpuZEZLOFJtYmhCOHNJQzdYUXlVTXNZM1F0LWlaZDUwM2FpazN1a3hTNDBHU3pRTEs4X1ltUm50SWpJRWZTR3pCekJOMFg2WDJLb0pyc2M?oc=5"
+    },
+    {
+      "title": "Vale Day: Company Uses Artificial Intelligence to Anticipate Failures and Connect Decisions from Mine to Customer",
+      "source": "vale.com",
+      "date": "Tue, 01 Dec 2026 23:20:57 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTUtbW42OGNFaWgtLUdNRWNCSFJaRkRTaGZtLUFKN0Y3bEVyQXhLUXdvTVpBREpRZ3piTjBpNjROM0tkT0s3T0Q0SEx0dFZXeHEwdEYtOFdMQ0FHTWg5aXByN3dFT0VCc3ZDcnFldXI0MDQxdVp3RlJSQkh0YWZsT1Y4SQ?oc=5"
+    },
     {
       "title": "Ontario’s AI industrial strategy",
       "source": "ontario.ca",
@@ -9,58 +45,22 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZMXZtR1NacHJPY3ZEaWFfeXNqbVdaV2NpNE5kaXQwbWdLak5yNDV0b2dZc3hBUGxtdEpwV0V0YWlnSUhkb3FnUkdrQXI0VDRJRnM5VlBpYnlwcHM0cWxVRFRWdEYzbVhRSXBJ?oc=5"
     },
     {
-      "title": "The Zacks Analyst Blog Highlights Themes Humanoid Robotics ETF, Global X Robotics and Artificial Intelligence ETF and NVIDIA",
-      "source": "The Globe and Mail",
-      "date": "Tue, 01 Dec 2026 09:58:35 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdlRJLVJpczZseEF2MEMwTDVXZVk4TGpidDduLTloSkdIandzOG9vOGJNLVRsczNYT21yaFFsT1hyR0RWRGs0RDJrTlY1dXBydlBiS0EzTUFSYmQ4ekZYYTZzQVRtQlZqT2QxTzNHQmRqTDFtc2hPLUgtaXA1cTN1bURaSEJBcnprbENKZDNIVHQtdUotcGV5ZzVaYVhUX1hmNkJyUjJjZGljRHprLXRseF9RT3RFSFRoRHdZNklUY0RCd2M3cS1ieTRaTU5Oc3FSVEdFeHNEYXVTSDNROTRUUEItckhqTkRmTEwyVHhKOXRLWGZELTM1c3Q4bS1IMHY5a3VvdEF5X3hyUHVNVjlNbjhuQUx4djUyVWJEWnhxX2hNTEU2M1M4UjMtMUJZNGdnNWc?oc=5"
+      "title": "Parliamentary Assembly committee calls for stronger safeguards against gender discrimination and violence in AI",
+      "source": "coe.int",
+      "date": "Wed, 02 Dec 2026 09:47:22 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVNkM0NRLWdsSTZzekVoVE1jNXNHTkp1TlBzdWp5RjRqUkdJbmZTSHptZkVTS1ZNQnRmZGhxemZYNU1BUV9DenJyZUdQLXZIZXBTUEdHSFNoUk92a2xfU0pTSUI0dWtHV19adnAyQi02dTVoeFM1Ql9zckFpNV9vVUlaQ2t0MmRVdU12ZFozRkFockN5eG5EU2ZqdXNnMFluQS1kLWozM0l5V19KNWpzUWpfSkVtbkdMamtYeGlZX3ZVY3lfTjBTYXA1VXhHbm5DNFYta2ZUYm91VGI4cnh3Ug?oc=5"
     },
     {
-      "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
-      "source": "UNESCO",
-      "date": "Mon, 30 Nov 2026 16:19:31 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5"
+      "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
+      "source": "Phys.org",
+      "date": "Tue, 01 Dec 2026 12:00:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXo5R2FCQ0k3QXE1eXpJbFdKNTFnMXI0by1aZTNZMkg5ZGNZbUo0d2NzMUdPOE1pNm9WejRpQmlHc2tpenR4M1NtazB6Yk9kLVB4WTM0TU5FZjJERkREOEstcElsYXVRa3VvZkZKQm5HV2ZOdzlvdjB4bjg0dE0?oc=5"
     },
     {
-      "title": "African Artificial Intelligence (AI) Innovation Requires Cyber Resilience By Design",
-      "source": "Africa24 TV",
-      "date": "Tue, 01 Dec 2026 10:46:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjNZSGUwMWlnTF9HencxTHVGSi1DaWc4Ql9VMkNXRlR6VFB3alhERzJ2M1l0Q1pvc1BsNWQxWU5TZk1oMy01RnNCQWpiZW1aNmtmazRUdXBvQTJlLUNuRGhSQk5RLVpJWk5VUFhySklmMnpWcGpoWHgtdmJ2TDY0UFd4SF96dGhNVFdpQXN5d2tFSzdocWFjZkFzaUJvejhpaW90dzg5Mzk?oc=5"
-    },
-    {
-      "title": "Artificial Intelligence In The Workplace: Can Employees Object On Moral, Environmental Or Political Grounds?",
-      "source": "Legal 500",
-      "date": "Tue, 01 Dec 2026 09:24:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbmtERlBIbWJTeWxLa0dOUlZoY1Jpak4wWGJFWU5hUS1sWU54Z2NxWHdoaER6cEh0WUZNd25GNGVjd29Ob25ReG8teE80OUt2d2NvVlNObUhYZzhUb2kxWnZFZkNITnpDSURzUWVMdDFYYWxDYVoxTzdnRDZLUXMwajBfQjV0a19lQWppQTJqR3JXaEZqRGFpQTJzNldwREY5VGJTMjRjRjFXZVYxcmVOUldRV3NTS3dJLTBiVDFaSnNmSlVCNjIyOVA3WWtVUnllZlozQngtQlhCQ0x6YkZkeFdxTFR1UzJCS0h1c1piaERla3dCa3dJU0U3VHZvQQ?oc=5"
-    },
-    {
-      "title": "Artificial co-intelligence in multi-domain platform development: what is now and what is next?",
-      "source": "Cambridge University Press & Assessment",
-      "date": "Tue, 01 Dec 2026 08:21:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPTkppVlN0OGhVRi1VYXU3aHhObDVtTWdQR3QzTW43NHd4bHc0NTk5MzE0a0QwM2FWS1RUM1ZmajhzWU9JSlk4U181LWMwZWRJYkZybnNydlpMdFRkdnNwQ3JiQ3MxWUhZUVVSVHdpUkU1R2ZlNGFjLUFYUkNqQ1dVN2VSMG1LX3ZYR2pPV2JCZWlBLVVNSjcteXdZR0tvZlh3UDdEN3huQkhuaUg3U3drZW5pelFmaDhxbUJtdlJ1al9Ibk0yV1FIbXpRR2pJSm8zakNZQjZJdlZueWg0c1hJdFRJdXRueWY2SE9vZjZvU1E4bVBjSlY2bENJQ1BiX2lwOGJnWE1zMFBrekxSaEl5ZVp2Ml9STzlFUWFZS2lhbDY2aFhIcWNYMkxpT1VsUQ?oc=5"
-    },
-    {
-      "title": "AI status quo ‘cannot ensure the safety of Canadians’",
-      "source": "University Affairs",
-      "date": "Mon, 30 Nov 2026 16:46:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEFVMi1jaGV3Y2lQN204Q0oxeWRXd0NIMXh5dWl3VmJqa043bTgydENpek4xSHJTWDhsTDlRQnJILVQ5WXRDQm1KNU5HWlZsQlpPMV9KMlNHMlNnQWNFVU9VSkh0Zzlib2lxSUFyV1BQRTc1bW5GMUJHbERrQmtkR2xMSXFJZmE4bzdzRFU4WQ?oc=5"
-    },
-    {
-      "title": "Digital technologies and artificial intelligence in focus at London symposium on Turkic heritage",
-      "source": "Qazinform",
-      "date": "Tue, 01 Dec 2026 11:02:44 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV2VOdDM2WGZGZEhDRDlkVnRGc3VmbnVFa05qTWdXYjN1OFpXVER3WFV1RHYySkJUb2NZQjY1M0t0clRzR1hRSkRFR3JCNjczRUFnVUJpUHpDUjgwMWZDZ19jZ015ZlpldFdKZ3V1ZVBGdUxtbEVmdGJ2ZzNjZkUxRlZEejl6MXdZVmRPX3ZKYzk4UWd1WkZhRE00S21xZkNTdlRjcGpSWDRPOFgzM3RxcG5FQVZGSGZ3dXFUbHJnS3FkZ3FaNTBTQXRn0gHKAUFVX3lxTE1COXp1Ykh6Q0hFcjV2NGNXQXpqMmFXNHB0UzlFVFZKSjV6NEFxcVBZQ0VTeEFkRHdQb3FqM2Q2cjd3dHpYbmNfblo4Y2hOeXZsWmFrVUVtMmNnNTBxZHNMV0ZuNHRmaTlDcU9ocHpmNlFhZkVfWW11UklLVFZ0UTlYUTVYOW1CZmIwZFFkNndMLVNJd1JRU1kwOWVfTWZpYXFwc2lfdXBIRDY2aDlMcm9nM2JINWpfaW1oUXpBZjZuLU1tWWRpeWc1a3c?oc=5"
-    },
-    {
-      "title": "Canada Says It Was Targeted by ‘AI-Enabled’ Cyberattack - ASHARQ AL-AWSAT English",
-      "source": "ASHARQ AL-AWSAT English",
-      "date": "Tue, 01 Dec 2026 10:39:04 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGxSUnVYYlMzT3NFMl81elAwa3p6SlE4RzBaN0F0Y2FIYzNyZ3BKQ1JCYmg3Q1dmNmN0SERGTzV0NUVLMmdKQkpJU25xM1VCVXBDZHBnV29OajhNem1KRnAtTmlJYlhwZXdIYWZpYXpzZFIwV3U2dXdUVHVuTVJjYUxNMXNtUXRzdDR6SDRHaE9kbmNXMXVWT3ZCVU9BS3pKMWhCS0ZobHI1aEtUS2c?oc=5"
-    },
-    {
-      "title": "Artificial Intelligence at UN: When the \"Human in the Loop\" Becomes the Human on the Way Out",
-      "source": "Inter Press Service",
-      "date": "Tue, 01 Dec 2026 08:01:57 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDBPMWx4TzZyNVNtay1BZjEwRkc1WmZXNmprMVk4ZnZ4ZkxzOUtGaDFQcldDcEZHSWFkWG00Zy1oMEU3UjZYZGZKQWJYeW96RG1OVnNhXzhmSXhvZC1PR1R4dkNrbU51dURMLTZWRzRDS3dMcG1nNmpBT3ViZWxXVXRDVUxuUzBSeS1YamJDWWNHY1REdzBCSHRkamR0Sno5REY5SWVnd051T0doX3RZTjBtdjFhVnY1WEttd1A1TQ?oc=5"
+      "title": "Bringing artificial intelligence into orbit",
+      "source": "SpaceNews",
+      "date": "Wed, 02 Dec 2026 01:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yMEl6b242Vmh1NUhyOTBJRHdJZzM2dHNMMTE0Q1JCZVdlLTBuYTNNT1ZVNDFlLWpOc3ZxNXpWN2Q4c1lqUGZmNFRXMU1Dd3JsdWNuTnRmc05vbWI0cFVYOF9VeDhQR1A1SW14bnhtRlhYUV9B?oc=5"
     }
   ],
   "events": [

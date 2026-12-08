@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T07:42:07.020271Z",
+  "updatedAt": "2026-12-08T20:26:18.050885Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Concordia researchers tackle 3 challenges facing artificial intelligence",
+      "source": "Concordia University",
+      "date": "Tue, 08 Dec 2026 16:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZFhyUzRxUVhXTlcwOEZwSHF4OTg0a2FGY1ZvMlR3VExaZU1seUJJOUpoVEpYRWVtY0l2WHlwa1hvNDBkWk1GUTZEdWpKc3hZaUdWMEhnNTdFSy1BdDVqV1VNVUE5M0dfN21hRlZWbVAtSTdHTFU4d2NNTVpVR0hURXVMZlo1TEFzYl9qc1F0SnR5TTQ?oc=5"
+    },
+    {
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade",
+      "source": "The Globe and Mail",
+      "date": "Tue, 08 Dec 2026 18:41:24 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRllDc1pjSWcwWVlPUDQwODBxal9jV1FXcXRIZDI0ZEN1d2ZNdGJRTWl2NmJyRHRBTEZjdXNlZm1FTmJ4aUhYTzdDQUZtRnRnM1JaS3FvVkNiQ0tJYkx3d1g1cVZrUzNuUXNvSjZpNTRfWTJWQl9rMEpTTkR0MmQzOHMwWDAtR0djZE12SmgtcTBWTng5QXhLRktBbVZwTkx0ajNMdHQ4dUJibU85cERRUmU0c19hQVgySDBZUjdMc1c0cURvTml4eHpsYUFWX0c3bm9hUEdwYnlCRUI5T3N0WVdhamVXUGE1UmRmemR4X2kwSWRNWk1lS2JYRU5YQXdhTXBBTFgyVWp6V0N3TDNDQTVtQnVqbnFJUEE?oc=5"
+    },
     {
       "title": "Anastasis Kratsios is building guardrails for artificial intelligence",
       "source": "McMaster News",
@@ -9,58 +21,46 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjFxRS1BOUxiMl9yeWNzRHNORE92X2lnNS0xZEh2QzBnT3loUXd4YnZkWHRuWTljUFF3bDhEWDI1akl2N3Z4UWt1VWpfcXQ5NkxCbTFvaXltcVhQd1pDVXRocjczZTZYWXZOdUExRWY1MFA1WGNYNFllR1U5bG5yRmc5M1VLSnNOTDZIQ05XNW91VnpuQmVEaV8wVQ?oc=5"
     },
     {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-      "source": "The Globe and Mail",
-      "date": "Mon, 07 Dec 2026 22:24:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOV29yeHcxTWdKSDI5MDd2NGFpM3g2bzBiWWl4ZGM3SlBIOFZQU21VZTRManBhQ1dtSzlFMmVjSmtwWmJySndlZmx6X3VJM05tV1Vqd2tuQ085ZzF5SXoyN2dHNzkzS3ZGNlQ4bTIwOVNsWnRzMFV6Xzk0UXFxcENPSzl5TFBQM19pek5Tc1dQU1UyS0Yyc0N4bjItYk1rUUJxbG5ZdENNTFFVSldVYlBBTlFXaFhjX0N3ZEJDS0VrNVZGS3RZcmVlM1Y4RUNoZlBvVG8ySlA3WHpSTzlxUWNpR3J6eHZ2UHRzWklYb3Z6b2c4SDI4dWljUFREeU5nYUdqQWVTbGw3R3lhdk51VExqQW5Tai05ZWhka2daVmxZcmpXckRH?oc=5"
-    },
-    {
-      "title": "AI under examination: Insights from OSC Staff Notice 33-763 on registrants' use of artificial intelligence",
-      "source": "Borden Ladner Gervais LLP (BLG)",
-      "date": "Tue, 08 Dec 2026 01:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2NFcGZUY0puUTZsQjI4N2p2OU0yTVRDaTBwRUNMVVRlYk41U0hMWmVCWFZWV1dWTS1WSFVJMzB3QUNLRzBRcjF2VEI0U2FOYkl4ZG9BSzE4QS1QdTR2Yjl3ek5tcXlqd0wzbWVXekpHQmx6aHctUF9VRlVhRFl5TUNCR3p3X0Q4ZG1iUjhKX2ZJQVpMU0JVQnJIRW94OUVzWHJxbnR2dExTN18tQm1qOGlfekc3dnRjMkNRUm95WFQ?oc=5"
-    },
-    {
-      "title": "From Guidelines to Bedside Practice: Can Artificial Intelligence Close the Infection Prevention Gap in Intensive Care Units?",
+      "title": "Artificial Intelligence Use, Readiness, and Self-Reported Academic Performance Among Health Sciences Students in Lebanon: A Cross-Sectional Study",
       "source": "Cureus",
-      "date": "Tue, 08 Dec 2026 07:21:38 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZTk3NzQ0bWR4V0hPWE15VEFqSTdiVHFac0xDX1BxdTlBc1NYTi1sazRnVUhVcnZBMVl3WHBsOG5Wd2NETkZhTU1VQ1VCZmhVWEtIOE4tUGZRdDQ5aVNOOS1FQ3o0X3Rudm5rX0w4cXpyOTZFbjdicnFPSEtUQ0loTmVpWEFTeXdZc1VBYkFxUTlYaTd4MG1fZTZHRGptTFpKcFZBMVE5VzFFdWJyeEhkOTRtLUpZejA1MnBkeERaZ3RpbHRudkc5NGNXYlc5TVdPNjBSZE1ldE9jZGNxTVY3V29aZXJuZ0Y0eW1wOFVlUVpwaDA?oc=5"
+      "date": "Tue, 08 Dec 2026 20:07:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLTFzSTcxaS13MTJPQmdjb21SRTZscnA5X0JOcWhxR3B5ZE4tcUVSYko1ZDBOZVROYW02bWlQM19uRElnaE1HRUtPMU4yaTd5VUdxXzI3SnZFQ3cxOTAxZDRqT3dldGM5bVdxamY3RGZBLXNlYVRTeUVlWlBpWTc4Q2tSbDU2N3RZWjFnSzl2bm5KdjVDeDV5SGQxT01xaGlaT0hDcGVNbVdfY3ZjSEhrNGtCT1RsdGlQaTBmNkNEZmZxMXJ0U1dEQjFKVjA1UVFXcUlNaWRUanFlVlEyZnQwbFVfb1JtSy1YWURUVDRMS1hITzJHZndkd3RaZzh5NXZWZ2ViN0UtZVNiYUdZZW1DZG9XNklOVTVBbFpSeWZRMDhrOGt6bkZv?oc=5"
     },
     {
-      "title": "Montreal healthcare network demonstrates measurable benefits of artificial intelligence",
-      "source": "www.hospitalnews.com",
-      "date": "Mon, 07 Dec 2026 02:56:40 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlowUndiZ2xZSTBvaXI2MmFyeDZKUk15ZjJpV3FMemJvSTBIczdtYlFCNnBjVVFTUWtheGdES3VTWldTNHhNSFNuUGZaNnV5WENzOHZPX3VaVjBXbEFoRW1iVGpoM3JuSnNEZFBIdUhLUmg1dVlmS1ZDeFJ3akUyUXhvOWtHbXJ2eHluMWc2TkQ2ZHBUalVpblVWOF9KQS1zSld6RVZMM2pvVzYyelRQZUZCdW55b1kx?oc=5"
+      "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+      "source": "Yahoo Finance",
+      "date": "Tue, 08 Dec 2026 15:55:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5"
     },
     {
-      "title": "PAHO Promotes the Responsible Use of Artificial Intelligence to Strengthen Civil Registration and Vital Statistics Systems",
-      "source": "Pan American Health Organization (PAHO)",
-      "date": "Mon, 07 Dec 2026 13:00:13 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWRQaTNieDhDWGVKbmlTLXpPWkM3MzZvc3RjcUZCa2h6R2oxb1MySjFsUmcxajg1ZGRZRmozazFEWUJLVG00Vmx4TVo3NTRLWUpHVl9nM1R4RjRtVVY0bTF4NmVMRHh3LWFFZDU0dDVXSVBfUGZhN0N1QnF5dUk1SUFTRm1xSGR1Sy1FTmdZeUpURGc3QXFJX29YVDhJM3pleUZxTmRIUl9nanRueXgtQl9fa25PQ2ZUZ2hHQWJVUQ?oc=5"
+      "title": "Artificial Intelligence may make Christmas shopping easier, but proceed with caution",
+      "source": "louisianaradionetwork.com",
+      "date": "Tue, 08 Dec 2026 17:34:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByR29oanQ1TnF6LWZDRXNnNDRiNlhCNVk3cWNwN0k3aEowMGtvOXpIN1RpTW1CLWZEWlRaUDBENWc3Y0tKcWNRZjhxRDg4cmVhdzM0NjZmVzRQR0ZGR3ZJYQ?oc=5"
     },
     {
-      "title": "Anthropic gets a bruising ESG rating",
-      "source": "Corporate Knights",
-      "date": "Mon, 07 Dec 2026 22:49:13 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHpna3pqYzFJTVFETWNHR1NranBZNGd1OTRCZmI5X1ZSZDItQWo3T1Q0WnNTeThlSG9TMGZYR3VQcExTaXZmSTcxUGdJVzU5dWZkUXZzUnduTmhyX0hYY1RLM1ZvbUdFRnZ3RlNiMTBpT3R1VGVfcUY3NEJqbk1JdWVLaU1pQUlCLUdnand5T2lFVVYx?oc=5"
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "source": "Amazon Web Services (AWS)",
+      "date": "Tue, 08 Dec 2026 19:52:51 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0VfM0RDUWl1cmlRUDZNZkItNnlQN1NnWWJHWTluYjBVU0ZRMlh3bXBMZ1VoSENkSWZmNmZ4d001WkNYN2JFcFh1ZDZWNEFNNVhuTDlJQktFUVJtVTF4VnU3LW1nczhwbHZPWlpKcndzbkltTnItVVJ5WG9SUmZmMmpYSi16UEc4ZG5XVkJMVkpUQnJvN0VPZ0pzb25YcDBiTGp3b1lQSkx6T2FjdnBWR1B6V3RidUtQ?oc=5"
     },
     {
-      "title": "Artificial intelligence threatens encryption systems that protect banking data and state secrets",
-      "source": "Українські Національні Новини (УНН)",
-      "date": "Tue, 08 Dec 2026 03:15:48 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1AtOFdQeE5MSjhKMHcwaDZqb3RBYU5sengxbmRZRVUtMUtOYTRlcmJzOVlDN2VBenhsQzE0cFA0TzBoZ01WM3JuYTFYdi1CTS1NZzF4alVOOTBROTBVa3BHSUJySTQ1MkViLWJ1MndBaHBDYlZqS3U2MlFydmlhNVVzRFExUzA5cGFpcEJxVkxITlF5MUZqLWl1TjNMbnBJSExKd2Z3ZGxKUlhjQUVubGE2NWpHY1BfZ1hZ0gG6AUFVX3lxTE4tT0x0SV9Qc0gtUExtZjJMcmN0cjJJWURqTjNKb21xcnlrakpEVC1YM3I2N0dDWk9KN1hoYklRblZsOFFrTFdER0VXZ21MNUh4WU1oUDVaNFZkSUhIMjNVQzNtR2h6NGZwOGRTekdST1dBcHpIa3ZlVldEMHNqcmVYS3UyXzRBZ05OOGFUbEFwNGdsU1AtMHl2cEJ4TkNrR2VVamhCOHVkVkhqV05kQlREQ1VrWG9Db2ExQQ?oc=5"
+      "title": "AI made a quality recommendation, but who owns the decision?",
+      "source": "Putman Media",
+      "date": "Tue, 08 Dec 2026 20:21:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRXBCZ0xkS1VJNGlXX2ttLUlRWTJGaXdOU0piOVFhaDFMVDg1UHpHSjV2cjhKbVJTTzc0d1Z0ejd0SHF0N0FlbnV5RkxUNUp5YnptRi03c25mZ0oxcHEzLW0wS0pkZlVQOUpNTUsxYk1xN3VMeW9qdlAzdHp0N0lYUDBZSndWd1A1Nm9Oejc3ZndzQjNpWnVNTGIwVUdvWXlrdDFzLU5iR1FCMG81VWFNMHRsdUptZGJmRk1kSzRBU2JiYU5wS04tT2NGamZuVW5sdDR1UmNmOA?oc=5"
     },
     {
-      "title": "Cozen O’Connor hires Al Hounsell as first chief AI officer",
-      "source": "Canadian Lawyer",
-      "date": "Mon, 07 Dec 2026 23:54:34 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWjV5eGFHTkZjX3VnbXo3ekNXU0kwVGVMSDh3SkFoa2hjVWlLTEJ5YzVZYXZGWFJMVVQ0ZDRuc2RqYVJMYU4zOWJDRUZvWmpfdG5LVW9oazRHZFNHOHpwNTFJUFhndjczNGczb09ROVlyQnYxNFF5ZW9oLU1ONnBxNFVaWUNBQXdqQjZ6eTRheERQa3VEOHA1aUVkZGs0VHhDWmx1YWM1SjlsRWdpdTlzUm9heEhJUXk3cm5JX25TTFNNTmZEWDR4ckJRbjY?oc=5"
+      "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives",
+      "source": "White & Case LLP",
+      "date": "Tue, 08 Dec 2026 12:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkhtMXpwVERMajBlWjBjTVNkRWZPYi05NlhDYmNPMWxvMDJYYXluRkRCTFdzbEFmNHhBWkJLRllvZlBlU1I4MGR5QnB3ZHBjZDN6b3p0TE9zVUkySTd0a1pRVDNMUldiM3lVYVRQaE5pN0Njc29yb1NSZENwV0s5NHpPVjZNMjQxcHh5aExVUnp4dnVuSGZz?oc=5"
     },
     {
-      "title": "Ecole Polytechnique and Bank of America launch a research chair in artificial intelligence for finance",
-      "source": "www.polytechnique.edu",
-      "date": "Mon, 07 Dec 2026 21:48:40 GMT",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHhuYkRmXzFFdUZ3NHJldUdEdl9yNVl3TkFrQVF3YVRUN1oxTnNObzNhcWdjNEFmdVVoNjUzODhfUEpVb193ZHhET2EyMG14d2NVWEFwSEhHcXFPQkxVU2ZYS1ZHbWJYUThKQUhkZHI4c0h5V0pSM1BYR1hFYjVqdlJHUG1qenltZ2V0S0t0YUFfOWp3S3UyaEgtX2FjQl9JLS1SWlJ3N29zLTF5V0d2RlJnZ0hyQjhBUE9Sc3pwMmM4ckpwZUE0?oc=5"
+      "title": "Only 21% of Canadian employees using AI regularly at work: survey",
+      "source": "Benefits Canada.com",
+      "date": "Tue, 08 Dec 2026 14:04:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4M1lKYmpWLXdXbHNlcERoNVVaMzJzbGZfc3BMNVpRdEg0dWg2d2d6M1lncXRGTW91RDY0UmhDNFoyUEE0MFc5b0xkdE81bXZQcVE?oc=5"
     }
   ],
   "events": [

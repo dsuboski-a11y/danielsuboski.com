@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-12-11T03:26:37.825447Z",
+  "updatedAt": "2026-12-11T20:52:35.245552Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
+      "title": "Conversations That Matter: Supporting businesses with artificial intelligence",
+      "source": "Vancouver Sun",
+      "date": "Fri, 11 Dec 2026 13:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDZqaG5FbkVETGs3RG1ScTUtN0c3RWFjTnlQazBCQkVScFBFTXZfWlZMT3lYRTRzMk9Oc2xiRUpVOHFYbDJSeXlDQTI3dFRSb2RNM05pcGVNSHRsS1h6d2pZektwV2tjUkJ1cUdMR0Q5T3UtV08yWVM2RWJzLWVzNlo4aXhzQUhIbTNCM0NWQ3hsQ1VIUndZQjNCMEFUSkVuWU9VYnh4c1NoeTA?oc=5"
+    },
+    {
       "title": "Do you think artificial intelligence is an existential threat to humanity?",
       "source": "Castanet",
-      "date": "Fri, 11 Dec 2026 02:32:21 GMT",
+      "date": "Fri, 11 Dec 2026 03:30:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWFU0ZEVvTkJXRGptcjJUZ1NaYlJweFFmVldOR3d4cVVlQ3J2VnFiRnpIVlFzVEdReVZ0MmIzTThmMF9XdXpwR1JEMllLRU16cDRVLXVMOGxNaTRONnk1Uk5nMjhheWNEMEZybGJqTmZtUExDZXM4d0h6Q0ZGei1JbkdRV0NOV3FuaVFlRVlqQUo5UjN5UG9YRWctUHJHblpkRUFVZzFraEZFRWlYQXJNWlplcFd1aE0?oc=5"
     },
     {
-      "title": "Artificial intelligence poses an existential risk to humanity, Mark Carney says",
-      "source": "Toronto Star",
-      "date": "Thu, 10 Dec 2026 22:40:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMEdRWEE2bWFtdVVOV2pwTUttUHVUZkZhNWhNRE40YV82U0tXTTFleTZ2Tk10RHFqZlVPWnBOSHhoZ3VKR0I3WnBMU19YeTJZblFmVXBrX0dVWFVYazhJMEo3ZGFXMFBRLUhza2Rwb0tQbkM5TkdkTkdka1gwS01PUkF0LXRHbWRRTUNpTFlhRUxDdVdWS3B1UmUzalZSc3kzQ01KTFg4LTZvdmdiTTk3cmVwa2I3c0lCQ0Raa0h3MGtlNzd2QWlNVG1PckdaLUVSNVBLa1FQQ21fYTZ0VnZBam5oSzhPdEpTVzgwdVNMSm1FLTdMSlZKQkgtdDRzQQ?oc=5"
-    },
-    {
-      "title": "Lying eyes: Real versus fake in era of AI",
-      "source": "Brantford Expositor",
-      "date": "Thu, 10 Dec 2026 22:01:20 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTI4ZjFEYUx2WFNfVHh5bnNYb0V1aUJCNnBLNW9mT2FOZGVjTEhuLVJSZU1EU2dYUGFyVmRQYnM3RlM1d0pPcGQxQ0lsREZHRU9VVDN4cUtieUlhN0FDLUR1ajZzUTRDZTlHY3o1aGNPenp1RVlFZTU0dnJsQVFhUnNkWkUzaFk?oc=5"
-    },
-    {
-      "title": "Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)",
-      "source": "House Judiciary Committee Republicans | (.gov)",
-      "date": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkRGZjIwTms4QUFFRFFpWlhoc2tVTkFqRXNxMmg1X196czljaE9WVWpXamZuaktTZzRLVEdFYlFfRFJPcUxyNVhxa1pSaGtvWG42MjRid0YyUzJRT2I0am1qcW9YTUNYQ0VJVktFdW5LOW5wYWk5bTEtU2xOVHBDajI2X1Y5RzczRjhyczRSN2VCT2hkRXNqWDcxS09BY1NPemRJRjNrT2xzR2RXT014eXM4QjM?oc=5"
-    },
-    {
-      "title": "South Asian employers’ organizations explore artificial intelligence solutions",
-      "source": "International Labour Organization",
-      "date": "Thu, 10 Dec 2026 20:38:52 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEZTb19Tcnpad29FSndVTDJoZFZ4V24wQ3Q0bXdTSlFjdWkydzNrMkd3Y1pTZTNfQXZpMlJfYk42dDlwT2NvS3RvY1ZSLWdaeXF0eG5McldPUWR1Mm9hYWNYQkxhcDBtTjdpMXlFakpVSDNhalpGd2E3QlBLemRZSXFlVmtLc1g5VHgzdFdia0JYajc5c1hIeXFLcWk3TjV4YmdlQmlscEhKSWx6NnZn?oc=5"
-    },
-    {
-      "title": "AI in video games: Five takeaways from the field",
-      "source": "Canada Media Fund",
-      "date": "Thu, 10 Dec 2026 15:14:38 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzdLcW5QcDZTOGpHWHozNkhhcF81bXJnOWNEbGJZdzNIaEJCRWU3X0lfVzR1XzdIblFQbVlYUzIwZDlSY2pXcFE2bmpKanhCNUdFVnJFbjVqdDd2U1BIQ21LMDRMSmo1YzFUbW5ENHk5SjgxOUlDOXJCWDBMdnhtbXpoS1ItbkZCRkV3WHN3?oc=5"
-    },
-    {
-      "title": "Can Artificial Intelligence be Governed Globally?",
-      "source": "Next Century Foundation",
-      "date": "Thu, 10 Dec 2026 15:24:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTk5eUlQS2J6bHBVdDlDTXhJLXNzTjJFRGsybU5WQWtSTjBKNm1OVV9xenlzbjN0OXlwNUkwQkw4V2Z1eFVJM2lFZzJZUVdYREJPc0NaMzhpanB5aHJGbmluQU8yZlRUU2NiOEdGWVZpNE9Dbmg2M2I4MnVYSXFsNFhVaTd5NHJqNFVZX2JoWWE?oc=5"
-    },
-    {
-      "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers)",
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
       "source": "The Globe and Mail",
-      "date": "Thu, 10 Dec 2026 09:41:09 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSXF2NmdZNFNOQ1dvWmRPWWsyMk4wUEhsRW8yLUR1VWwzNjRsNFVlRmNvd2trN3hEbnk2U3B1TkZISU4xZjdqNW1RVVFPYVR6ZkMydS0tWDIxeVdaYjRmVE5nQWdqNkJabjBCWXpUMnVoc2FvNG9pd3h4bk5ERkpZSFJIdW9JZ2NOQmpCMk8zYkFSaXM3enlTc2JuOUxxb3NYdmdLdlRmVDV0WmZzU1pmTXBlYmZ3S1VqemFRaHcwVjRCMlF6TVVKUC03QnBxdkhWNll5cHB5TWw4eHZubVY3TktERmlQaHcxZnBaeXNFR19aanBfZnFQNHZmQ2VTd1ZFV2xuUlpXSk9peEVGRFBDc2ZyMDF3TXkyRjVPNmdKRnBUUUR6SXlDSldURExNUDVWWjFOd3dMZ1BMazh1?oc=5"
+      "date": "Fri, 11 Dec 2026 18:41:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONE9CRW12ZUVocXp3ZllhSTZoMk9GaGhzbE44OV94cTFRN3JRbXRaZ0o4anRFYWpmcGJzYVlhT2dCeHFYS2JNU1dxaWJpT21LdlJBc1RSWmZEVWZ2dkNTWl95VlJSVVFiVW1EV1VEWVREWkV4bnI1anNreVJIYkxPXzFJbmlrbWljNWtmaER5Q3psQjc2RndoY3g4a0NKZnZlWEFoR0EyTURSbG5vQmJUUXZLQ1g5Tno2U1ZPUWloT1VPX0pHSDlfZGpjeHctY3g1dVBSOTBTUEU3R3BhcXZpSDE0YnAyWUd1TzF3dUxDRE9nVDFtdXhsdWNiT3Q0WUpxMnFBUF8wV0FOLXBWbnlybE5hUGxlbzMxNndXVUttZw?oc=5"
     },
     {
-      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare",
-      "source": "Harvard University",
-      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5"
+      "title": "Towards Artificial Intelligence in the Service of the Common Good",
+      "source": "CounterPunch.org",
+      "date": "Fri, 11 Dec 2026 17:46:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEE1WG03WXctY1NTTmQyNXVXd1JvUnFuQ2tTQ3VMOThZVFcwM1hVOUlYRG54WTI1NXQzSWtON1RxbFRvQl9rSkV6YVhLcjdjYmdWdWxrdVhwVC1jVXdCT2VuZVl3RTFPY3V3NGFCdVM2dDBmaG12VmR0TlBhS0NOY005WVBhWDJQcUZpTUhIcDFyNTZ2eE93T2ZUbUx2eDlDcGh3VVFtTXo5dw?oc=5"
     },
     {
-      "title": "Syntheia Corp. Rallies as Conversational Artificial Intelligence Moves into Focus",
-      "source": "kalkine.ca",
-      "date": "Thu, 10 Dec 2026 12:24:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzg5bUJubGJ1a095LW1Cc0J5VHlTWmJqRDlEMDlVd2FhY3k3bXVhdFh0Y3JoZTBETk5RMktSSHVwUUZOeDVXWlB0WXRpSEdtR0RpSmJ6M3RZTVp0T211TTBteWJDcngwb1dSenNqWEc3OC1QM2hnNldXSlh5LWQ0QVI2RUx0TlJBQUkxem9US3oyRXc4QXFUbDFjOXdjT0d3eGI4MVNMRjQ1U2VBWjBzWTJBNFpsQVhvRUF2T2hzX2taS2NCOWpr?oc=5"
+      "title": "Conversations That Matter: Supporting businesses with artificial intelligence",
+      "source": "Yahoo News Canada",
+      "date": "Fri, 11 Dec 2026 13:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSC1qU0hSWTB0VW5IMGdzY3VXazB6cy1FMC1OVXNRbVJ5RmlxS0Q5TkNKR2wyZDBfVUc5VEZDT1VhalVJcVEwUkVYdWQxSGpKejRPeGRTNVZ0VmV6VUM2emYzdVIxNW93UmRTREFxUUotRWJIOW1ySVJKR2hzcHN2Mk5DMVRQLVBLZTVTbWU2YklDejhHZ29laDJn?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program",
+      "source": "Nasdaq",
+      "date": "Fri, 11 Dec 2026 12:39:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkkwbW1pa25mS2NrSXZyY1dhWnRuZHAzUVhQY09ZSDBHMEtpUkM3UGE4ZDBjb1NpZW1GWHQyWlo1THdSLTNoaG1kZHdETlVSVFBiUExZdnhUM281dEhaTk9aejJJVmt4V0dIWFJPaHo3WERpTGxKcF9BMVdaMDJqSnZIRGkyWDZiODh0NEFwRUh5TlQzVjlRc2xDLWVUdHp3T1RQQm1DblFtZ1hScm43eUVDbjhVRktzU2c?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence and the Ethics of Self-Study",
+      "source": "The CPA Journal",
+      "date": "Fri, 11 Dec 2026 20:04:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5"
+    },
+    {
+      "title": "Ontario invests $4M into Guelph data centre to meet AI growth, data storage demand",
+      "source": "CBC",
+      "date": "Fri, 11 Dec 2026 15:46:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEtkNVNlU1dKeHBiZjQ2cjVidzhFTkZoTFZOVV8tMkNOQ0JCVnZzd3ZKOFE0dW5GWlJsVjU2NlB6V01oUG0tVWNscC1jRkJlWHpzbGZLM3NEUGtsWUFlbXhYM0sxQXJGM2dpaFNVQnB2MU95cERXQlYzN2FmLU9GczAtR3hoLVBEcE1EU0g5MVVicDAzTUhLbzluMHBleHc5eEl0OTNWTW1CWHlxcGJib0s3NFJ2cUh5aEE?oc=5"
+    },
+    {
+      "title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
+      "source": "The 74 Million",
+      "date": "Fri, 11 Dec 2026 11:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5"
+    },
+    {
+      "title": "How artificial intelligence is transforming global trade and international supply chains",
+      "source": "Intelligent CIO",
+      "date": "Fri, 11 Dec 2026 16:59:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlg4TDhfaHdST3pqRXQ5eUdqRjk0cFZPajhFb2dTd2R6dGJ6V3BtdTZjaVp6VGFpWGFrTWN1clpaeDQ2aHVRMi1vc1E2ZldCdlFVeUxXTlJia3NKRWxHM3RZaE9pcmFZRUM4RElXbFN5RUxURy1idmFWSDZCNEtzb290bGVIRGxrd2w3SUlzZ1l4cktnaXZaREtCU2pSVXozX3BHWDYzeV9DUFpZVmRQZ1M3V1E5cHRVNTdpeUcxdUJCMkUtRGNNT2xFa3llRDRmNlE?oc=5"
     }
   ],
   "events": [

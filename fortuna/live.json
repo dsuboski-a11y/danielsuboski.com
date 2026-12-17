@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-17T09:49:27.354657Z",
+  "updatedAt": "2026-12-17T16:34:07.126214Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
-      "title": "Artificial intelligence drives divergent emission futures",
-      "source": "Nature",
-      "date": "Wed, 16 Dec 2026 13:38:34 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5"
+      "title": "Thomson Reuters Stock Faces Selling Pressure as Artificial Intelligence Competition and Software Investment Costs Weigh on Sentiment",
+      "source": "kalkine.ca",
+      "date": "Thu, 17 Dec 2026 13:16:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZUZZZUw1ckhWaHlsRXBmUURrd1VhY2dSNWdDZVpoMHZ0eFN0TG8yYVJRTzNCS21wVzE5Yk1oX3l3QmEwSlE3M1FnSnJjSXpCbGtCT2thU1g1d1ZtZDhHcEtmcUlYTFNyZnRvME5DQmxBWGNWUHdfVjVYWEdOZWEwNUFENXJXQnl1WUtXZVV4VExvX2tVd1V6b01OS01DSHFPcTB2aHRoajZ4aHhrRWZDbzRsd0RZLWw4U2w3RFNJTE44MXRVRkd2b0MxNTlGYkNwRlZIcmw4RnA0THpFSEdpbVZEMURaaXJWU1dqX2lJbnFsMHAzRk1ET3FoSQ?oc=5"
+    },
+    {
+      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users",
+      "source": "Cureus",
+      "date": "Thu, 17 Dec 2026 12:15:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5"
     },
     {
       "title": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
@@ -15,52 +21,46 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjJSX3BPX0hTbzlqWXAtOUNHdHBSSTN5NGZobXVjUDNISnZzZEVDOG1VRVJMM1ZxNGZfSjNFU01FcUd5b05acHRTYlVxNnBST2QzRlhKeFNRcXRrb3VWS2VSZGRlZFdoWjhTa0YtcDRlR2RKa25MTExiZE5aN2JkZHRTQ3BXUFdBdmp1TDRTNWpXY2YwTkhzbVJib0lWUThEaDRjSXJCSQ?oc=5"
     },
     {
+      "title": "Croatia to invest almost €1 billion in artificial intelligence",
+      "source": "Croatia Week",
+      "date": "Thu, 17 Dec 2026 12:36:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zenRsR1NLSTRlRmx4bHFZUVd5SWI1VVhrVmw4NlJLV0lxV05ZQ281ZWxHMWVpZV9uYTQzZ2RYd3dTaFFvX0kwZnpSOERIdWZfODU1VUVrY3lhalZnV0t6R3hDVkV1T1JQMnU0MVlBQ0RxZG9tbjZBdjlGS24?oc=5"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "source": "Robotics Tomorrow",
+      "date": "Thu, 17 Dec 2026 12:25:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Receives First Paid Order for RAIA",
+      "source": "Nasdaq",
+      "date": "Thu, 17 Dec 2026 12:38:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2hlZm1EVkN3TjJSVnV1MzBRZTIyb2piX0NuSklqY0hDNHFyUVhhMzFnbmhNa1NrR1pjZ1hxRUR1RDlnbjhTSmQzNmdYSXpiVnFPRmFuUlpqb1NfcmRlR1EwVVFadWZneElOTVdsWThqSTEwVlp6RXpMaEFyamQ3RmE4MUVZcTIweGU4UFE4TWQxQzE4YUdyc0pEOUZsLVB3R01zUmVPZDNFSE5SdUI2OS16d2xzV1MxN1dqUA?oc=5"
+    },
+    {
+      "title": "Artificial intelligence drives divergent emission futures",
+      "source": "Nature",
+      "date": "Wed, 16 Dec 2026 13:38:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5"
+    },
+    {
       "title": "Super Intelligence",
       "source": "NASA (.gov)",
-      "date": "Wed, 16 Dec 2026 19:08:17 GMT",
+      "date": "Wed, 16 Dec 2026 19:41:02 GMT",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5"
     },
     {
-      "title": "ASU grad puts artificial intelligence in motion",
-      "source": "ASU News",
-      "date": "Wed, 16 Dec 2026 22:07:10 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2dDX294Um43R19XR2psdGdOdFNsWE1yVDc0QWpSbE9yRjZVeUJyT0dHWUozZWZPV0lUT1NTckU4RjZkT2FXTHZFMlFxVGQ1ZlVLb0xWaVhKX2lRQTQxX0drOXVlNWIxVEdUUXNhTk9pRk1pTFRBQmkwZC13UGpud2xXT0RzdlNtMzVPcFhyNUx0WE0yOUNkSnRR?oc=5"
+      "title": "Quebec's Minister of Artificial Intelligence denies misleading the public about her academic qualifications",
+      "source": "arabcanadanews.ca",
+      "date": "Thu, 17 Dec 2026 14:51:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONnk1V3E2dE1ROGJRdHdoRmdCTnlPa05PY2xkc0Q1VU53VXg5QXdZeDZ4WkVtN3l4bTNfY1BYUTdSeUNZVjBkakZzdVMyYkcxWGRhSnhFM2I2X1g2N0xqd1I5R3REa3Ffb29uOUw0MXRKQTJENU43Q1JtajBBNzBWODJGTnlpbU5LTFFsUC1Ob1hHOHgxQzRwcFRHM0VHXzFtNHludURNbG9BTFczWmRDUlFtdDZHeG5VV3NkdUprZzlnampvVGNudklnRHNxRHF1Q0pWV1luVEpjZ0U?oc=5"
     },
     {
-      "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Thu, 17 Dec 2026 08:48:29 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5"
-    },
-    {
-      "title": "Zombie capitalism in the age of artificial intelligence",
-      "source": "Meer | English edition",
-      "date": "Thu, 17 Dec 2026 08:01:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYl93MnVmX2Z2LXo4ZmljY0N2V3NTT09Ga0xJbnZQYXZXSWhPaW5hTzRGZzlYX25rZjVTazQwbVZiYl9Bc3lPOXBKZDVkaktWSkg4aUZCbERPVWFKVENkVGVQVW13YVR5OTJZRGMzZGZwWFd3NUZnUC1iOEZ3aDVKb0YweEZ0X3dUcFF2WmxvNA?oc=5"
-    },
-    {
-      "title": "Why Celestica (TSX:CLS) rallied on the S&P/TSX Composite as AI hardware stocks rebounded",
-      "source": "kalkine.ca",
-      "date": "Thu, 17 Dec 2026 07:59:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalQ0cE5FM3VmczE4V1FyOXNZSU9ld21LeGZOcWcwS3ZGWTBtSDlRU183UVJiaDBRMXpHZXRoLVZCaVJZUEVuQnM5YnhicU04dy1RQVpSNVkwOExpcDlpVkpRc2lFMERXb05ZVzlTZmkzY1Q3by10UnI1MGNRcDFvOEpPcU9WSXFHWFRHQk1rMWgyV2lsaF9xOHFqMm14U1ppd0ZoN0VhYmtLaFU2bTBNcV9QZDU1VW5nUDV1ZmMzSmxVV25EWV9rZmZoYw?oc=5"
-    },
-    {
-      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
-      "source": "BNN Bloomberg",
-      "date": "Wed, 16 Dec 2026 14:33:17 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQM0pFdjZQTXEzNjY0Wm8tVk5Ocm9mS3FHVHJmcjdrcTJxbXRhNmtpZDlkQ0xhNW83NjZVbW1UbjhXblcwU1lzazVyT2dwTHN5WTBuUTEzcEd6aFYzaGd3ek5TVzBDekdiV2ZQajY3b0VQSzlWN1lfclRwejVQMjVScm41VEJpVkdCa2JIdGxpcDB3dkJXTEEwcG9yWlNaX2dLcXFybVpDdHZBd3BDeFVIb2JqTnlJRFlqU2hWN05yTVVlZzZLRzk4b2R1UGplbnNOa1RIMXdQNkJPeDZNaTY0YTYwWGwzZHNlM0diWGpPY0VmQWg5NTJjSzRKbi05QjNv?oc=5"
-    },
-    {
-      "title": "Artificial Intelligence-Related Awareness, Attitude, and Reported Use Among Pharmacy Students and Faculty in Eastern Saudi Arabia: A Cross-Sectional Study",
-      "source": "Cureus",
-      "date": "Thu, 17 Dec 2026 00:44:50 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQNmJ3b0U5TnRNUUZyak80U1FjaklUdGhiRC0xbXJzZ2xPRlREai1wUnJQVlpPZ2NEWW9fU1p4Tkh4aFJ6Tm8zM3lZVXdCS3gtUGNRQkRVc05YbGt4eWU4cGV0YXRKdFl5UFpQYTVNNFZwSHFSaE1wZDlxTGhQc0JDeklpbTdiNWJYNXB5QTZJbl9KaVpMQ0FqQ25Od3U2VGxSMFhHNlZORmpnblh3cjhodlEtMk5ZM0Y4WnEzcjk5c090ZDV3dC1hRV9XemVBX09ZTDM2eHpQcHhMak04TG5yRGVSX2c4TzhCNUlxdFlNZUk2dE14NFhZRjdtMjE1VGFtQXRDd3ZNemV2bEM2RG9JWWRxaGpwb1hPd3c?oc=5"
-    },
-    {
-      "title": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation",
-      "source": "Benzinga",
-      "date": "Thu, 17 Dec 2026 05:50:11 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3g3bFI2b0NzQ3UxTXE4d2xmQkowMjNHUnVzc2pDR3d6VVk0YmY2OUU3TG5sWG94bjFWUFVFUDVWaFNBdjBpV2ZMYTkwZ19QRndZNW1WSXdrRlN6X3hLZEE1VjFFUlhWU0FINFVlOXQxOGZMaFFKMm1wczJIQnNubVBOenc3cmpIcENsU2hsUUZhZ0JLeHlnUnVFLWNsSm9QWnl0YkpHZUR6cDZZaVM1eDRYOWFXMmdiVm9OTENSM1lROGFpZUVnSzd5THVZTE82MXlEdXNLUQ?oc=5"
+      "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
+      "source": "UNESCO",
+      "date": "Thu, 17 Dec 2026 12:35:51 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXpoY2tYdUNZRlFSWUNvckU0MzJ3NC1Lb3MwbERTeThyai03WGh4aUg3VW8tb1BVdmRpNU13WWRDNFBjcVdPT3JNbnRkYXNQYkpIR2FIWVQ5YkVodDQxYURGaExyYXlxVzVnU1ZvbmJVZTJPOF9GZ0tILTlrc3VSbDNsRXl1dWFMWU1zd0tfT1FlV0ZrZnBGVU9fbkVqXzJob1JuanNVS1BxVTV0c0xtNmtJV3NOQQ?oc=5"
     }
   ],
   "events": [

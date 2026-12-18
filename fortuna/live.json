@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T13:52:23.410651Z",
+  "updatedAt": "2026-12-18T18:54:21.825506Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
+      "source": "Toronto Star",
+      "date": "Fri, 18 Dec 2026 17:35:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSVoyUDhJd0FFSFU0bVB6MEN4YU1lelZ2Z1cya3Zla29paFBaU25sQnlqbGxVajJQVjhseDhORnFWd1c5eHVDRTNwc3hUbm93cVFiUUNSNFRSU2k0NEdydnZ4U0FZZTVRa3FEVmdDVDlGelpZYTlxUzRreDRrN3BsaVdOZUNWbmkxR2JsbU5kc1Y5QjJGc0cycWtvdm1nbkMwZ0h1RFFhNGkzRWtEb3hrUmtCZkxmSFhrdm9CMFFEYkxfT2VmRHJoYkstTmQza3FnaG9KZUt3WDRIaURMOTB0b3ptdzNJcW11ZDZSc0swRDdFTGEyTG55NmZ6TjNaZXEwaGV6N1pR?oc=5"
+    },
     {
       "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
       "source": "Nature",
@@ -9,10 +15,22 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5"
     },
     {
+      "title": "The Council of Europe calls for responsible governance of AI at UN Security Council",
+      "source": "www.coe.int",
+      "date": "Fri, 18 Dec 2026 14:45:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWxnY2FrMTlMUjRVdmx0TzRlbjhnRGRudnc4UTVfTWRzM0FIUy1XSFVBVTBwbTk5dkM4dGRENG9qdG45eFBXczQwdTBadkFWY2pIYVBEbHBBOEhDTUJ3a1lkbDhxWUg1bkxibnU1b25nMEZ0ckUweEx4VFFNTThqSE1xcVZrdW5SUmZUNWgxOE9yM0VTWjktUmFFb2ZKTHpKNGFLSFFzdkdnSFdldk80LVNZUmx0RTY5Qll5R3NZc2EtenhwaDdiSGozb2M5M19WRmc?oc=5"
+    },
+    {
       "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
-      "source": "Toronto Star",
+      "source": "The Spec",
       "date": "Fri, 18 Dec 2026 13:04:36 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSVoyUDhJd0FFSFU0bVB6MEN4YU1lelZ2Z1cya3Zla29paFBaU25sQnlqbGxVajJQVjhseDhORnFWd1c5eHVDRTNwc3hUbm93cVFiUUNSNFRSU2k0NEdydnZ4U0FZZTVRa3FEVmdDVDlGelpZYTlxUzRreDRrN3BsaVdOZUNWbmkxR2JsbU5kc1Y5QjJGc0cycWtvdm1nbkMwZ0h1RFFhNGkzRWtEb3hrUmtCZkxmSFhrdm9CMFFEYkxfT2VmRHJoYkstTmQza3FnaG9KZUt3WDRIaURMOTB0b3ptdzNJcW11ZDZSc0swRDdFTGEyTG55NmZ6TjNaZXEwaGV6N1pR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR1hZNG8zNFhaUlBzZF9xRU1XSE1Hd0daY0lzMGN0OExablFJaldWT2VKaVRkZnpPUDc2eDFOcVdUWC1yLVVnZTNMS2tDc0ZOM2stcjJ4S3J0b05UQ08wcWdSTFdHYjZ4Q2JGUTVISG5fa1c2RGhkMktIX3ZkM25xZ3k2Uml3MkVrSEtvRDFPbzlESHNTRUVaYWhaSWE1NzZNT2ZKaVpvUjFrWnV1NGp4UlFyMVVTZTNYNVNhWmFiZGxLUXV2ZmdWV0p5akFwMXNnWGo1N1gtUUpUbDNxMkZXVWRaNVRNX2ZrYjVOSjBJYUNUSWlfLV9kdA?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks",
+      "source": "Environment+Energy Leader",
+      "date": "Fri, 18 Dec 2026 15:00:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGd5NjhPRDZRdW9DdHhYanUycmNYOXczaFBKSUdhbHRwREtadVVTZTNwWG5BLUxFczA3NUVwek5YdXhDQzRaanJjZVhLWVF0eEIxNE1GMHluWmUxcm40ZU82bUxON2VJWGQ4U0xMS01xbGs5bzlNTGd2aWo1WUNvZENBY0dfVnRrZkpZTzVKMEYxS2lzRHpPd2otTmtjR3d2SXkzeQ?oc=5"
     },
     {
       "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
@@ -21,46 +39,28 @@
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZHZqVXE3UnJxSkc3Y25YenhRU1F1U3JqQzd5Vl9JQUtzNWhkYVlLdzl2Q3g0d3NCN2JJODBBV3R3bnBjaDJWWDBhZjJfVzF6aVdyM1ZScU04dlMySG1CZk03clFNNXlsQ21RcVVyUWcyZUlnai1LS2FUV3NpakhZd2tSVDRsWUYxcUxILV8yLWYxQzN5TU9VdzNla3J3YjZSWEM1YW1INkoxOEd6aldJZUdVRDlUZnhhTm1SRmNzcmNmS1ljZVZra2g0UUQxb3piTlQtdC1tdzB4N0JmVFFQWEJJYnF2S0hHTGhTTmFLWEpEaUhPc1pDMlhuWU9YOHF5OVZGNmdGcVV3NHFGNlE?oc=5"
     },
     {
-      "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
-      "source": "Winnipeg Free Press",
-      "date": "Fri, 18 Dec 2026 13:04:36 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS3djNV9sYi04WHRVR1lSUDRBWVFDLVdfeW5UT2dldDRkM3p3Rjk0UjFWbUo1YUNYemhiWm9iQVZ1czNEOXNXYjFRZERpQnlFZ1E5eEtmTGZqR3BjekpiSGR2X0drX0ZqdzI5b1ptZ3hvaV9xRXdDeUp1aVFfT2N2b2E0X2JvNzBDcVpaaDY1aVZ5YUU1LV9Ed1gtQU41ZmY5VU15MXVURVprZHMtYzZ3YlFPVmpMa3hKVElxYU9Db1hzMjBfM0NUbW5JX0M5dnQ3Y2MtbEZZT2lQd1NHSjNwQWhqYTNfSkh4SUVV?oc=5"
+      "title": "Xtrackers Artificial Intelligence and Big Data ETF declares semi-annual distribution of $0.2111",
+      "source": "TradingView",
+      "date": "Fri, 18 Dec 2026 15:09:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQXFIdHRsT19kQ1BERWw1U1RIaEI1WE1RRm5wc1dUd3Z4cDUxZVR4b0EtSmdiRDJEY1NVc3QxaHk3NEhxVUVxeFl4RmdtTkxPaThmWmFtQUNueGwwcktCcGY1ZFBnUmx0VkV6anZOWmg1SUhCU2YxSzhyalZsVU5KQWJjanAybGg3QkstVTMtRVBfYXJIQkdPa0tsRDgwX2tHbmVXbC1tWUdmTHMwWEkySFNvQzFXNFJ1cTlOSGc3UXJlSUpmYVpFQWJnMHVZdXdhYlk5T1JfemJfSHRFN25tX2pOUm4wbDZiUWZtdTVn?oc=5"
     },
     {
-      "title": "Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants",
-      "source": "UToledo News",
-      "date": "Fri, 18 Dec 2026 07:38:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEFsRDZTTXdvYUtaMlYzZExOREU0cm8tTzRwblRDUlNmcS1TbHZLUk9WdV9aTFJtOXJ6YldKeHRFMEcwc0FZSElnaERYcTRzQU5SSFkxTk9PbENHaWpBaUozaVIzZ0NEMENOYy1FTkJicWVFZzJWbVJ5c3JsQ1ZNN29Nb21VUnB1NUYzNjZnSE1XS1kwbDJoREhTR3BlcjNLWVhBSTdkS2tHWXgtMVg1MzV5TmtILWhtdklTRk1POHV6NktSblgtUHh3?oc=5"
+      "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
+      "source": "The Institute of Cancer Research (ICR)",
+      "date": "Fri, 18 Dec 2026 16:56:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5"
     },
     {
-      "title": "From artificial intelligence to artificial intimacy",
-      "source": "Chris Skinner's blog",
-      "date": "Fri, 18 Dec 2026 08:58:58 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHdvdjZNWVVwNGFpMjJZMXJtWVh4SUNRLXY5SnZMaFpiSzJELXVfaHlWdHNCcVU5UHg3RGZpcTNIbng2dFlvTlRFVEwtNkhiTnR2QTFRWXlOT2Ita0JJaExBblpjOE9ZSzJzZFVKck5oQ3VnQnJrQklkRWVuZjRSTGN1MTU1am1EVHQ0?oc=5"
-    },
-    {
-      "title": "Genre Keyword: Artificial Intelligence (Mexico)",
-      "source": "Box Office Mojo",
-      "date": "Fri, 18 Dec 2026 12:25:53 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3NWazhJQ0pfVERWQThSQWdDb3hROVVDMHVOcklSVXlhOWVMeDVCdmRhdkc2c2Rfb201aGxYNEk1dFZsZkd3aFMwMkttY2NpQVkxR0haS1RnRm5fWjNkM29ub0g2WGpQQ05ydVlQYXl0LVlMcjdpUjVNaTlPNUxuRExJOA?oc=5"
-    },
-    {
-      "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+      "title": "Floating data centre will operate off Norway to show how offshore wind could power AI",
       "source": "BNN Bloomberg",
-      "date": "Fri, 18 Dec 2026 12:22:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5"
+      "date": "Fri, 18 Dec 2026 16:00:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU3cwaER0SHd1M1VSYVJXQzZyOWhzM1NfNnRocnVTcUJSbzJsMjdnVHhwX21XSld4ajdRQkJNcUFCRHpnYjFzMV9kUTNVb051Y1E2QUt4RVhUal85b1NwMEIwZlFnV0ZFeG01Z1ZSSFE1U0VFQ2pHSHFnY1REZjl0ZFM0NTAxeWRjQkNtODhWUlcxQllRWUo4enRqMjRHbFdrR1NuTngzWUZLM3UySzRjZGlnaVFha3JwbHp3S0FwdUdfeVFkQV9FTWtnT2pXc2ZlUVdlajF2OE1JaTVFT1dIaWc3dG5JeDRQVEpxR3czcw?oc=5"
     },
     {
-      "title": "Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li",
-      "source": "UroToday",
-      "date": "Fri, 18 Dec 2026 01:03:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV1VmbE1EbFF4ajRsMWFXV3EzZzRSY3hlT0NYMm5YUW5Va2VNUnlGcTRIa0pWcjk5R243a3BKVEN3b0o0Tmk2MF9mc0ZaLVZDTXJNeVc4VEJpTTRPQmoxMEhfTXhLYk9UNzdsV1BzaFV6YzByYVpmREFnbDhLX2ZzbUlrRHhWbmh4Wm8tNThwWnBYQW5KdUZmNmZacVU2bnd4Q2dwSWRfSlphdGE5MmRWTHdPa0V1dmp5SGFZRW0tZC1zZkJYM2IwdlR4QVl0azVKR1ZFdTBhbV9CWE5wNFFuVkgxdXhpcTFMWkxwRlg3XzM4RzZydHlYQXcyUQ?oc=5"
-    },
-    {
-      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-      "source": "Robotics Tomorrow",
-      "date": "Thu, 17 Dec 2026 23:48:28 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
+      "title": "Artificial intelligence at the service of 811.. Santé Québec aims to reduce patient waiting times and increase nurse calls",
+      "source": "arabcanadanews.ca",
+      "date": "Fri, 18 Dec 2026 17:05:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdUhpY0lEbnVpU1JlODhud1pobTc5WVpoQ25BTExDa2VDVE1DS0tadHRuX29ibWxlR0d6WHZ3RVJnYUc0dHkzbnotWFJXMFI5WThfSHBYQWV4TnhfcWs2NnZlR3dXZVdPbm0xVkdmOUhUOXh6YTJCZk5Wdl91XzRUd0JXdW9FdXVfckVZa0pZQ1hrNU1saUliNzBtZzM3U21PVUlCQXhqbEE5dWMwZ1UtRFN0dV9FUG9KX1EtV1E4Yk1uOWl0cThXLTBZeklodGE2Qk11Q3JuQnFWNEdvOG5MeHZmOG41VnlXY01LaGtn?oc=5"
     }
   ],
   "events": [

@@ -1,18 +1,54 @@
 {
-  "updatedAt": "2026-12-18T06:34:49.708308Z",
+  "updatedAt": "2026-12-18T13:52:23.410651Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
-      "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
-      "source": "The Globe and Mail",
-      "date": "Thu, 17 Dec 2026 21:28:55 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb3I3Y05RanhPcUVjeUh6SmpleDB1UmRuZ2txMXJIYktHY0NVTTRvRkNYNjBxQnVqdDhqclpmaWJGVEtpUFdVNXc5Tlo0ekNadW1tcXJPMFhTMVpHVXRZQ0pMQlJiYWlTMHFvOGUwMDFDeGdjNXA3aXpHWW9xdzMyeV82dUpDTTZCNVA2ZHZzaHR1MXZOcWlCclNjQnFmTDQxV1MzcExnNzFHUExTa0ZYN2lhZ1ZrenN1OGhIVjJDbGhvRkczalV6RzZ2dTU5SWhFSmNFS1ZzTUdqelk5ODhCVmhKcjJZTWZzTzVGdFVLRERjMXMxOHpnT1FiTnZUenc2a3oxaDdPbw?oc=5"
+      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
+      "source": "Nature",
+      "date": "Fri, 18 Dec 2026 11:38:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5"
     },
     {
-      "title": "Artificial intelligence drives divergent emission futures",
-      "source": "Nature",
-      "date": "Wed, 16 Dec 2026 13:38:34 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5"
+      "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
+      "source": "Toronto Star",
+      "date": "Fri, 18 Dec 2026 13:04:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSVoyUDhJd0FFSFU0bVB6MEN4YU1lelZ2Z1cya3Zla29paFBaU25sQnlqbGxVajJQVjhseDhORnFWd1c5eHVDRTNwc3hUbm93cVFiUUNSNFRSU2k0NEdydnZ4U0FZZTVRa3FEVmdDVDlGelpZYTlxUzRreDRrN3BsaVdOZUNWbmkxR2JsbU5kc1Y5QjJGc0cycWtvdm1nbkMwZ0h1RFFhNGkzRWtEb3hrUmtCZkxmSFhrdm9CMFFEYkxfT2VmRHJoYkstTmQza3FnaG9KZUt3WDRIaURMOTB0b3ptdzNJcW11ZDZSc0swRDdFTGEyTG55NmZ6TjNaZXEwaGV6N1pR?oc=5"
+    },
+    {
+      "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
+      "source": "The Globe and Mail",
+      "date": "Fri, 18 Dec 2026 08:39:10 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZHZqVXE3UnJxSkc3Y25YenhRU1F1U3JqQzd5Vl9JQUtzNWhkYVlLdzl2Q3g0d3NCN2JJODBBV3R3bnBjaDJWWDBhZjJfVzF6aVdyM1ZScU04dlMySG1CZk03clFNNXlsQ21RcVVyUWcyZUlnai1LS2FUV3NpakhZd2tSVDRsWUYxcUxILV8yLWYxQzN5TU9VdzNla3J3YjZSWEM1YW1INkoxOEd6aldJZUdVRDlUZnhhTm1SRmNzcmNmS1ljZVZra2g0UUQxb3piTlQtdC1tdzB4N0JmVFFQWEJJYnF2S0hHTGhTTmFLWEpEaUhPc1pDMlhuWU9YOHF5OVZGNmdGcVV3NHFGNlE?oc=5"
+    },
+    {
+      "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
+      "source": "Winnipeg Free Press",
+      "date": "Fri, 18 Dec 2026 13:04:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS3djNV9sYi04WHRVR1lSUDRBWVFDLVdfeW5UT2dldDRkM3p3Rjk0UjFWbUo1YUNYemhiWm9iQVZ1czNEOXNXYjFRZERpQnlFZ1E5eEtmTGZqR3BjekpiSGR2X0drX0ZqdzI5b1ptZ3hvaV9xRXdDeUp1aVFfT2N2b2E0X2JvNzBDcVpaaDY1aVZ5YUU1LV9Ed1gtQU41ZmY5VU15MXVURVprZHMtYzZ3YlFPVmpMa3hKVElxYU9Db1hzMjBfM0NUbW5JX0M5dnQ3Y2MtbEZZT2lQd1NHSjNwQWhqYTNfSkh4SUVV?oc=5"
+    },
+    {
+      "title": "Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants",
+      "source": "UToledo News",
+      "date": "Fri, 18 Dec 2026 07:38:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEFsRDZTTXdvYUtaMlYzZExOREU0cm8tTzRwblRDUlNmcS1TbHZLUk9WdV9aTFJtOXJ6YldKeHRFMEcwc0FZSElnaERYcTRzQU5SSFkxTk9PbENHaWpBaUozaVIzZ0NEMENOYy1FTkJicWVFZzJWbVJ5c3JsQ1ZNN29Nb21VUnB1NUYzNjZnSE1XS1kwbDJoREhTR3BlcjNLWVhBSTdkS2tHWXgtMVg1MzV5TmtILWhtdklTRk1POHV6NktSblgtUHh3?oc=5"
+    },
+    {
+      "title": "From artificial intelligence to artificial intimacy",
+      "source": "Chris Skinner's blog",
+      "date": "Fri, 18 Dec 2026 08:58:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHdvdjZNWVVwNGFpMjJZMXJtWVh4SUNRLXY5SnZMaFpiSzJELXVfaHlWdHNCcVU5UHg3RGZpcTNIbng2dFlvTlRFVEwtNkhiTnR2QTFRWXlOT2Ita0JJaExBblpjOE9ZSzJzZFVKck5oQ3VnQnJrQklkRWVuZjRSTGN1MTU1am1EVHQ0?oc=5"
+    },
+    {
+      "title": "Genre Keyword: Artificial Intelligence (Mexico)",
+      "source": "Box Office Mojo",
+      "date": "Fri, 18 Dec 2026 12:25:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3NWazhJQ0pfVERWQThSQWdDb3hROVVDMHVOcklSVXlhOWVMeDVCdmRhdkc2c2Rfb201aGxYNEk1dFZsZkd3aFMwMkttY2NpQVkxR0haS1RnRm5fWjNkM29ub0g2WGpQQ05ydVlQYXl0LVlMcjdpUjVNaTlPNUxuRExJOA?oc=5"
+    },
+    {
+      "title": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+      "source": "BNN Bloomberg",
+      "date": "Fri, 18 Dec 2026 12:22:21 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd000RW8tRVJydUh0WENmbVBXbDh3OWl0cUNUY1Vhd2dLRXB2YzRwMng5bW9LVVg5bU9VSzV6dlE4d2JuZlREcWxWRDZEbVB3U0ZwY2RTMnBzLVRVajRJUXF5Z2hSZzVMUHJiMWV2V1dwRDV1T1BqTmxiT3h6UDNtNEJQaEpTT2Z1MVJhbWJZblByNVlXclgwWVo5aXRsYWxvY3UxUk1iWHFrcVBPeFJKMV8xamMySVBmMlhMV3pqMEl1NWc?oc=5"
     },
     {
       "title": "Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li",
@@ -25,42 +61,6 @@
       "source": "Robotics Tomorrow",
       "date": "Thu, 17 Dec 2026 23:48:28 GMT",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
-    },
-    {
-      "title": "International Debate Over Artificial Intelligence Governance Intensifies",
-      "source": "kalkine.ca",
-      "date": "Thu, 17 Dec 2026 16:39:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmczSXo5U3pHc2VDUzQwYXMzSUhjNEo3b2NhcVRwQl95dTRqOEpGeEhQSWhiWGVVT3hRLWRZaFNJd1JXbl8zamhhbzlVUmhaa3o5eDVzN0FGVE5hVzVWazYzMHRnNVN1WHg0TEpNY2QwOU1OSmNaeW4wYWNmaE93cVAxbVNvZFBwRXBWMTViYUVacDFwbEN6NDJxZ1QxamJvLTJaWGxrXzZtU3FmWjBj?oc=5"
-    },
-    {
-      "title": "Andrew Antos Of Within On How Artificial Intelligence Can Solve Business Problems",
-      "source": "Medium",
-      "date": "Thu, 17 Dec 2026 14:26:01 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDhraVZOcUN4VG54RjBUTEV4cXRfcUwwNEdUeERvMW0ybHJIdklsS1EyajlaNjA4cUx4VjhYX1BZa1dVZUpMRWkzVmJRM3AxQzdmdTlQbTBQMEIxMHMyWUxRLTRTSXk2NDVXYzRuY1VjTDZ0Qm81S05VVFo4bWotU2p6NTlISUdnc2Y5c1RHdUxWU21OTVRIbEhpaUxJYjJGSTJaZnNoNlVjOW9BeTVWTThkaUFsRjZta3hCd1NwaW1uZ1lldnM4N2VtMFI?oc=5"
-    },
-    {
-      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
-      "source": "Harvard Medical School",
-      "date": "Thu, 17 Dec 2026 12:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5"
-    },
-    {
-      "title": "The Wisdom of Insecurity: Living with the Ambiguity of Academic AI",
-      "source": "Faculty Focus",
-      "date": "Fri, 18 Dec 2026 04:03:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdER0NmxJMVkyc1NIby1pUElfZTN4dU1XWjF4XzRQOUNDWTFQWTVDNDZ2MWFfY1lQU1JjLWg0QlN4cUYxRHFTdlljME11OGRCS1h6RHdKRkZGSTFPcU9XNHJ1MDlkenZQYWhqQkFGWS1EN2s0R3dIdGhGaWEtbHVkbmNyRWtoUFNWNTZWVEY4cXNDYTJPT280M2x4WjJQRXhINF9fUnNuMndsb3pHaGtjY01wMzN4TmNWNURhS2JXaWtCQ09NTmw0bVVVRlBvZk96dk5EMQ?oc=5"
-    },
-    {
-      "title": "FIA turns to artificial intelligence as it recruits permanent F1 stewards for 2027",
-      "source": "Grande Prêmio",
-      "date": "Thu, 17 Dec 2026 20:00:22 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2NmRnlGQW1yenBmdmVXU2J6TE1WMXVhX2JJdm8zSkU5T0RkTG5nZ2lPQkMxY0VOaWtESXFscHJXS1ZjTEVUSllqRm1hM1puV0NMRVJRX2lISl9CNHlMYng2TzNUVEVWZDNDZE9TM2VJM25QOEI2elZWWkM3ZG85TkFpQXV3X21ZcnRYdHVVM3Rzd0tIU3NvdHN4ZGlNVWJNRkE0Y0VGN01EaFdDbDRqSjg0NVc?oc=5"
-    },
-    {
-      "title": "The rise of open-weight artificial intelligence models",
-      "source": "SC Media",
-      "date": "Thu, 17 Dec 2026 21:36:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2JJb0UzLTFQaFpteGtRdW9fNUk2WHpoVlZHU3VqZkJoeGFhd05xOGdrU1VBVkI0T3hnSzBPSEZZRHFnS2ZIMFl1Sm1XYmUycnZrNUFtYVN6OEcxQzFMYmh2UVJxZHJiX1o1S1FYRjRTNUZvaFNWR1VUU01FVW5pZktaVDVsak9sZDEycg?oc=5"
     }
   ],
   "events": [

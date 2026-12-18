@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:35:54.737091Z",
+  "updatedAt": "2026-12-18T06:34:49.708308Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
@@ -9,10 +9,22 @@
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb3I3Y05RanhPcUVjeUh6SmpleDB1UmRuZ2txMXJIYktHY0NVTTRvRkNYNjBxQnVqdDhqclpmaWJGVEtpUFdVNXc5Tlo0ekNadW1tcXJPMFhTMVpHVXRZQ0pMQlJiYWlTMHFvOGUwMDFDeGdjNXA3aXpHWW9xdzMyeV82dUpDTTZCNVA2ZHZzaHR1MXZOcWlCclNjQnFmTDQxV1MzcExnNzFHUExTa0ZYN2lhZ1ZrenN1OGhIVjJDbGhvRkczalV6RzZ2dTU5SWhFSmNFS1ZzTUdqelk5ODhCVmhKcjJZTWZzTzVGdFVLRERjMXMxOHpnT1FiTnZUenc2a3oxaDdPbw?oc=5"
     },
     {
+      "title": "Artificial intelligence drives divergent emission futures",
+      "source": "Nature",
+      "date": "Wed, 16 Dec 2026 13:38:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5"
+    },
+    {
       "title": "Early Feasibility Results of Artificial Intelligence Tumor Detection in Blue Light Cystoscopy - Roger Li",
       "source": "UroToday",
-      "date": "Thu, 17 Dec 2026 22:16:45 GMT",
+      "date": "Fri, 18 Dec 2026 01:03:42 GMT",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV1VmbE1EbFF4ajRsMWFXV3EzZzRSY3hlT0NYMm5YUW5Va2VNUnlGcTRIa0pWcjk5R243a3BKVEN3b0o0Tmk2MF9mc0ZaLVZDTXJNeVc4VEJpTTRPQmoxMEhfTXhLYk9UNzdsV1BzaFV6YzByYVpmREFnbDhLX2ZzbUlrRHhWbmh4Wm8tNThwWnBYQW5KdUZmNmZacVU2bnd4Q2dwSWRfSlphdGE5MmRWTHdPa0V1dmp5SGFZRW0tZC1zZkJYM2IwdlR4QVl0azVKR1ZFdTBhbV9CWE5wNFFuVkgxdXhpcTFMWkxwRlg3XzM4RzZydHlYQXcyUQ?oc=5"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "source": "Robotics Tomorrow",
+      "date": "Thu, 17 Dec 2026 23:48:28 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
     },
     {
       "title": "International Debate Over Artificial Intelligence Governance Intensifies",
@@ -33,34 +45,22 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5"
     },
     {
+      "title": "The Wisdom of Insecurity: Living with the Ambiguity of Academic AI",
+      "source": "Faculty Focus",
+      "date": "Fri, 18 Dec 2026 04:03:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdER0NmxJMVkyc1NIby1pUElfZTN4dU1XWjF4XzRQOUNDWTFQWTVDNDZ2MWFfY1lQU1JjLWg0QlN4cUYxRHFTdlljME11OGRCS1h6RHdKRkZGSTFPcU9XNHJ1MDlkenZQYWhqQkFGWS1EN2s0R3dIdGhGaWEtbHVkbmNyRWtoUFNWNTZWVEY4cXNDYTJPT280M2x4WjJQRXhINF9fUnNuMndsb3pHaGtjY01wMzN4TmNWNURhS2JXaWtCQ09NTmw0bVVVRlBvZk96dk5EMQ?oc=5"
+    },
+    {
       "title": "FIA turns to artificial intelligence as it recruits permanent F1 stewards for 2027",
       "source": "Grande Prêmio",
       "date": "Thu, 17 Dec 2026 20:00:22 GMT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2NmRnlGQW1yenBmdmVXU2J6TE1WMXVhX2JJdm8zSkU5T0RkTG5nZ2lPQkMxY0VOaWtESXFscHJXS1ZjTEVUSllqRm1hM1puV0NMRVJRX2lISl9CNHlMYng2TzNUVEVWZDNDZE9TM2VJM25QOEI2elZWWkM3ZG85TkFpQXV3X21ZcnRYdHVVM3Rzd0tIU3NvdHN4ZGlNVWJNRkE0Y0VGN01EaFdDbDRqSjg0NVc?oc=5"
     },
     {
-      "title": "Artificial intelligence drives divergent emission futures",
-      "source": "Nature",
-      "date": "Wed, 16 Dec 2026 13:38:34 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5"
-    },
-    {
-      "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-      "source": "Nasdaq",
-      "date": "Thu, 17 Dec 2026 20:38:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnNNOWpzZTg2ZG1QMTdrbnlFVjgzUkFxRlVwZFdMS19iZ005bWh6UFhBS1NvSUR2X1FWRmZYN3BpUV9QUG53OHU4ZEE0WGFKc3pucnVDSW9raWVxRmwxNkRLMkFmdU9Ea1pUSE5rMnlhZUZ6bjlsX3lyOUY0NDZnX19zaklWWkxVYTI0cVMtQXVEem02STdjVUlRRVlhZzhieFpoSHozR0kzR2t4bmIxVlNHa2hXSmxxQzQxWQ?oc=5"
-    },
-    {
-      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users",
-      "source": "Cureus",
-      "date": "Thu, 17 Dec 2026 12:19:51 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5"
-    },
-    {
-      "title": "When artificial intelligence erodes human intelligence",
-      "source": "Splash247",
-      "date": "Thu, 17 Dec 2026 20:01:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWGJwY1ZKWlUwUHQ1eXpQYUNHVkViQjlMZXEtY29jWUI1ckVQYmhncWZhT1BXT2JwSS10dlRFZ1ZHVVNFWlM1WW51SFRHZENRTE1KU1NLVjJtWk9qdGJmN3BQOHBLODBuV0gtUHFaNXZZWjJRMEcwYTFGSlZXWFQwdjdBSQ?oc=5"
+      "title": "The rise of open-weight artificial intelligence models",
+      "source": "SC Media",
+      "date": "Thu, 17 Dec 2026 21:36:05 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2JJb0UzLTFQaFpteGtRdW9fNUk2WHpoVlZHU3VqZkJoeGFhd05xOGdrU1VBVkI0T3hnSzBPSEZZRHFnS2ZIMFl1Sm1XYmUycnZrNUFtYVN6OEcxQzFMYmh2UVJxZHJiX1o1S1FYRjRTNUZvaFNWR1VUU01FVW5pZktaVDVsak9sZDEycg?oc=5"
     }
   ],
   "events": [

@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-19T14:10:19.066118Z",
+  "updatedAt": "2026-12-19T18:25:12.950380Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+      "source": "CBC",
+      "date": "Sat, 19 Dec 2026 17:09:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "source": "Robotics Tomorrow",
+      "date": "Sat, 19 Dec 2026 14:15:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
+    },
     {
       "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
       "source": "National Newswatch",
       "date": "Fri, 18 Dec 2026 22:18:57 GMT",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamJJaWlIR0kzSnhlTkZwU002N0xFQ0tianhzMEg0ZXFmWjVUVjZ6VlRDQWtmVENtQTFwclN2X3ZnSHBCSS1SeGRDUnBDQ0FCT1BMOUQtcjN6WmFVS1JJTDJ3aWpCcWdOVkI3YnJYN2hCN0JPNzVsMnZBQ2RHQVYtd0dYeHJFS1d0cVhBaHQtSkFldGRfM0EyZnc0X1lRLW1uQnpwZXIzRG93RkVjaWZaU3JySlhQdEZvUEJia2pFR04?oc=5"
+    },
+    {
+      "title": "Indigenous writers slam Quebec author’s AI stunt, Radio-Canada to revoke literary prize",
+      "source": "CityNews Montreal",
+      "date": "Sat, 19 Dec 2026 16:29:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2NjX2JLUFVueGdPbUNTQTNDbDJyX3BNOUJSTnM5bHRMd0lJZlVhU24wMXhPS3FyRkdpR1JVVGNPVXo2alFLYWRaMGNFNFhNbUFzU2JJNnBwV2l4Sm1KUVZmdUR6NGxLQnl2eG5MWEF0M2dVNENYQzZya3l1dV9JWXNRWGRqM1RHRkFyNzYzQWhBcDljR0U0eDhVR3VQZTlyQjVyVjBaamxSNVZhVTFlQXFsWldYTmhKQWxVWVRPTzlTcUJH?oc=5"
+    },
+    {
+      "title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+      "source": "CTV News",
+      "date": "Sat, 19 Dec 2026 16:08:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYy16LXVDOVBOOFV2b2NIUnZKOG9qMGljek4tOUV4cXg1NzZlaFRfeDduMkhnM01QM1dBS2o1dXMyTzFFVm04RFVSUS1TR05nQUhHREwxSFhsRUo2aTRidFlzYlhQNVVCSTY5cXd5dnR4TVNZQU1ObFJWNXFoN3FEYVlIdnN1Q2N0dkIweVVVLWxrVHNBTFAwV05JX1BxRHN2WkhsWmJ6ZjA0R1lVMlE?oc=5"
     },
     {
       "title": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
@@ -15,16 +39,10 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5"
     },
     {
-      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties",
-      "source": "ABC7 Bay Area",
-      "date": "Sat, 19 Dec 2026 12:25:22 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTJKRWExWnhWbURGTm1RekwySnBJLVJaQ3pUY0NLZ05SOXlrRFNjeDVjNHpnam03TVFPMVU3aFFNOEUzZWxXTHhBaU56MmJuOHRLaHBUMVdtbWNSVWZzaDZqQ1RoOVRvWWFhTHlWd2hrU2toWFhTaTB4bWZGc3lVVDVCaUhxQk5UQVBpdHI0RThTRk5UYzJISWVtNjAySkhOUHVwOVFUX281NUtBcTYzQlFyX3ZsWlV1NEJHTHJEZ1JiaWRHb1AzemtpeVo1S1JqVlZRS1hWY3hCOFhWYmotcGVKcXHSAeoBQVVfeXFMUEsxM3ZZekxUVHFfQXNkT3BpOEdSQy1xWGRiQ3FXd1l0STJHR29TYUxJVzNKT0R1T0E0aVgybFJlc3NVMDNnQVB4REN2RGt0U1dsaVdteXJnOHVQYWNWLXR6VUpmYTZ1NFN1TEtiN015V0d3NmlfR29KWGdSSENteW5YZURHOHFGS25SeUtvSmNxRm9QVkR2Vm9QdUZzTmNSaXlqTTVTeFlnZGV3MWRjU1E4YWNnMG9NQjMzS2dUZ1VzUUJMN1pEYWU4TkU3ck5tT2x4bTZvLWpXMkFfRjN1RDRiZFhSOUMyT3JR?oc=5"
-    },
-    {
-      "title": "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
-      "source": "The Globe and Mail",
-      "date": "Sat, 19 Dec 2026 12:32:30 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnFwekNBbWR3N3NLTFhuMkQyTF8xYVRLT0VkSm55NWtYWFMyUmJoMDlxclVlYXpYNnNYd0dXVFVaYk5Xa3ZJdFN0Z19VVDVuaHdVU0MzS1Vqb0VldU5XLVMxZE9iVzBuLXdNSlN1b3ZYUmNjeldKRUljMHNzR2FuaFp6bHZCdUhIVHVUV04zUFVQazdVcHN1bXFsYUplcWw0X1duVThLcUktYUtzMEx4dHJSQTlMYW5kdEIwcHdqdUZlYjVIZVNRRnd1ZzVIdUM1N0pmMXJTQy1PSFZQR1lDRzc1ZkVYZDdyWlJ1Tll1aTk0WHBScmZrR3Nn?oc=5"
+      "title": "7 TV Shows That Explore the Possibilities and Dangers of Artificial Intelligence",
+      "source": "Roster Con",
+      "date": "Sat, 19 Dec 2026 13:31:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQi1rU19pUFBsaEFjb2kxTWRZTm1CcmxpbFVCOWJkR3hYZUNHWmZRS3BPMHk2MGdabmhEM25WcjZvQXZ3RVFMMFZZYTlzbUpHYkF3dV85WGRyX1N2a3FTb0V0eDNMcmhYQ3J6ZVc5cE5UWGNnZ0VreWhXZ2E1SEJpbHpMSW5FYTJtWVZMbVNyUWpVc2tmanFoM2hTTHpXMmJieEEzTlYyWlptVmg4Y2Y4MU02Q1FUZGw3VDAtQmFzUG04SVhyXzlVeFo3VlFNdw?oc=5"
     },
     {
       "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
@@ -33,34 +51,16 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5"
     },
     {
-      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-      "source": "WSJ",
-      "date": "Fri, 18 Dec 2026 20:04:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5"
+      "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
+      "source": "ABC7 Los Angeles",
+      "date": "Sat, 19 Dec 2026 14:24:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UdIB5gFBVV95cUxONG82cUJvQ2ZjUWE4MG4zV244LVY2Zm51dmQyd3IwaVFXM2pvMkstVGFUVlBzVkJySDlDbEdxOUplTTFDbnh4MjBMMXFMdWFYMXZRN2htMHYwUVNaNUVfYWVLcEpRUlNkRFE4N041SzV2dk44ckZ1MG9RSTA1cmdhMVMyYU1WMENHcEJ4NWt2cTBFZW1JeGtWMDFNVldiUzIzdDl6YmhYcGtpSXU2bVFFekFKX1FNTjJpTzFoWTVOWFVTQW1uSi1sZXpWUWIxbkJyY1lhQzVlR1lRZi1vZThIbmFLZHE2UQ?oc=5"
     },
     {
-      "title": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448%",
-      "source": "HackerNoon",
-      "date": "Sat, 19 Dec 2026 02:00:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "source": "NPR",
-      "date": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5"
-    },
-    {
-      "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
-      "source": "Bloomberg",
-      "date": "Sat, 19 Dec 2026 11:03:54 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5"
-    },
-    {
-      "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
-      "source": "Yahoo Sports",
-      "date": "Sat, 19 Dec 2026 09:53:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5"
+      "title": "\"Our girls deserve support\": Parent speaks out as Martensville deepfake investigation sparks protest",
+      "source": "DiscoverHumboldt",
+      "date": "Sat, 19 Dec 2026 15:02:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLW5mVkZYVXFteHl6MWpaUXRQN0t1ZHJJNDJyNmhsSXlUR0pFbEtGWUhmRWhKTkJlaFhkd0dLaU9CX2ZlT1dTR0U0V3o4WWV2c0pyV3gzaTM1eWJEdUthX050MlkyOGs0LUpZTmxKSGM0UF93bzhQWTRlcTRzUzRoY19aUnNkcjV5WTJzWVZIcmM1d3RRZ0h4ODVGY2RNTWp5SVBYaHFOcGlpREVub0ZKdEk1LU9mSzNlalBZX3lEQ2FZSjNjQU9tMElmb25ncFpFdEZkcGRR?oc=5"
     }
   ],
   "events": [

@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-20T13:18:51.330419Z",
+  "updatedAt": "2026-12-20T18:21:38.722149Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+      "source": "The Globe and Mail",
+      "date": "Sun, 20 Dec 2026 17:51:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOXgyRGxPRmo0ZkNSb1J3RnBmTkVMdU5rWkpDaW0xekxvc0hQVTZxbGRHYWQzUF94UHpaTGdoLXdzRDJlMldaUE9SX1pWZERMVHZtQ0k5LTBXMjNFOFFyUHJvaHplWmYwbkl3X2J4Y0RrdjR3eWNMX1Fkb0docjllNUtLd0tsOXpXaGVKSDdRenFTeHdjRUx3RERMaXQ0bllXY1ZENlgta3VjUjFHREh4VUFEUlBBb05hemdGUlFUUG1SUThuQUxESW9CODh5eS1aeGhCRktIYktWai1FT244eWhUbjdDQzZFYmo5LWRWYmdWM0ZHZUZnZkU4allQSkJoTElBTUhNN1hyT2Rwb2tCd1JxZw?oc=5"
+    },
+    {
+      "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
+      "source": "CBC",
+      "date": "Sun, 20 Dec 2026 14:33:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
+    },
+    {
+      "title": "How should NYC prep for an artificial intelligence boom or bust?",
+      "source": "Gothamist",
+      "date": "Sun, 20 Dec 2026 16:10:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
+    },
     {
       "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
       "source": "The New York Times",
@@ -15,52 +33,34 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOWV2cVRXdVFLY0xfYmNUVmdTSkNic18yMjJWTWhIbmVNSlBTX3ZQTjlPVE1wUUUyY0t2OUctdWQxWDVEMFZhWmtrOGxyOWpXTEtfUFVadFJIT3ZKNXNFdjV5VlJZYkhlOTBVTmVkNy1EdUU?oc=5"
     },
     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "source": "WSJ",
+      "date": "Sun, 20 Dec 2026 15:17:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence in Travel & Tourism: Inside the Operational Shift",
+      "source": "Tehran Times",
+      "date": "Sun, 20 Dec 2026 15:28:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXg4Rm1xUmFwMW5SS0YyWGZBdWF5RjRESXhwVVFPaXZJTnFhVVVFeVo3enphUDJzcWZFR2tUZlo0cW5BMV9fa2RfTE1rZkw2Z0Q5TTRreFhuTEI3LWdFTWI4elVxWEp3anR3THR0OGNDWHB3QngwazVLNzFraGQtVUdIV0NTWjdoc0hzdUc3d20xQ3NRQ0gwdWp1Zk5jbjI5d05GdmRmZw?oc=5"
+    },
+    {
+      "title": "Detention of Artificial Intelligence Minister Anne Nguyen in Quebec and opening an investigation into her resume",
+      "source": "arabcanadanews.ca",
+      "date": "Sun, 20 Dec 2026 17:08:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaDgtZnJlNVN3cUFHR3hKVVppWUJSRTVDbG5ja3NOUXNHY1JpX1JSNVJWVk42ZjhvZGRPQWhhVWJ0X3ZjekNOTS1wOTlya1p5RTNmZnA4bHcyOXVXb3kzRmU3VDFKOXB5em1BWFFPT0dRUHYxVlBJeGgtT1dpUi00NC0xMWt2STR6TjRaWkZvRjBDNUkxcXR2UG1veDg1TmVIWHNNcWR3TlpwaWZEbHJYc0hxUG13T3pKRkxUeElSRTJqMnZ2eHBsVERSdHo5TTR5MVdiSlhwY3BfYUZLU0JQWThjcw?oc=5"
+    },
+    {
       "title": "Artificial Intelligence (AI) data centres are capturing much attention — here's why - Niagara-on-the-Lake Local",
       "source": "Niagara-on-the-Lake Local",
       "date": "Sat, 19 Dec 2026 19:17:36 GMT",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5"
     },
     {
-      "title": "Column: Auto industry will show reality of AI at CES",
-      "source": "Automotive News",
-      "date": "Sun, 20 Dec 2026 12:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYkVjVW9BN1FWNDgwTGNfbFAxU0JNSGxWSE5CektvcVNrMVRBa215SDd2Z1I4TTBNbV94UDQxSHZOZFRCN1h3MW40NGF0WHN4SkxuUEpENTFQenhFU1I0OVdveUhfek5YUWRFeEN6aUxvM3hvOG4wbzhQWEZPTXJ2ajlqN1dnRW5MMnMw?oc=5"
-    },
-    {
-      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-      "source": "Robotics Tomorrow",
-      "date": "Sun, 20 Dec 2026 02:07:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5"
-    },
-    {
-      "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "date": "Sun, 20 Dec 2026 08:51:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5"
-    },
-    {
-      "title": "4K Ultra HD Review – A.I. Artificial Intelligence (2001)",
-      "source": "Flickering Myth",
-      "date": "Sun, 20 Dec 2026 10:40:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQnJrUVNYeHBVRkkyUWJOVFJqdkkzT2JUWlRwc1hMVXYycEItTDlXWUVBN3QwMUQxQ21zOGMtUEVNX01mTlMtbU9kMUxCYjhZdGRCWVhwRDV2WmxuYWVMMGtvbWdzbUtVVHd5akJUdVpVZm1pZEpYeGFZVXk4b0tYUVE2aFhaT0o3TDFv?oc=5"
-    },
-    {
-      "title": "Artificial intelligence and the climate challenge",
-      "source": "Jamaica Gleaner",
-      "date": "Sun, 20 Dec 2026 06:06:04 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnZzdUdnVHpqbG8yOF9qOUE1SV9BLVhwQkJGX1RVeEZTT25LRnROc1IwZkNpMURic0VYODVvVm4wZUIzRldCWjZzM2tJbWpQdmdoMHhOaWp3TFBRdFZvSl9hZzljMGtOSVRzR1ViTy0zcENkV0JRcC1YWDQtd0VGQW0tYmlHaUMxM2FUSlBHSkNCZTM0ajB0eVdn?oc=5"
-    },
-    {
-      "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-      "source": "Welcome to the United Nations",
-      "date": "Sun, 20 Dec 2026 08:47:23 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3lNSVE1UURkWmRLMHRpa2Y0SS0xb2VLc1JYMk9iUHc4cXozVVpFeHM2bG9iemdmUG9yWC1ZV045cVk2SXY1WldxcHBLUXNoNmRKTzZkN1c3OW9CLTBka0hRZ25qdkl6WVZkWjFRUy1qRjFOQnJLNUZXQ3VKcVUyU29DcmJRS1lWT004VHdQY1N6NHhJclZaemJMdGF3TmNkWU53eWJ3QnIyUHFuQ3c?oc=5"
-    },
-    {
-      "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-      "source": "NBC News",
-      "date": "Sun, 20 Dec 2026 07:59:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
+      "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
+      "source": "The Institute of Cancer Research (ICR)",
+      "date": "Sun, 20 Dec 2026 12:48:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5"
     }
   ],
   "events": [

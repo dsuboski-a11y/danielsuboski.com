@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T02:03:17.177676Z",
+  "updatedAt": "2026-12-21T08:53:28.498296Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Asian Equities Rise Amid Improved AI Sentiment",
+      "source": "WSJ",
+      "date": "Mon, 21 Dec 2026 04:45:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5"
+    },
     {
       "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
       "source": "The Globe and Mail",
@@ -15,22 +21,16 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVE2UF8wQ0wyT0otX0NZQkdIeFlzR25wWm1rR0NRUUlJRWZFcEVPdWJ3cnhVRE5ENFFISWYwWXV2ZktFcTg3ZkRfWFFjMmdFR0RSS1JlOEpKTzBOTlVTTF9TYm1NSDNGbklNSXNTa043RTh3VWQ3bFJ0eDQweDk5MVRodldnTzBXN01jaFdB?oc=5"
     },
     {
-      "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
-      "source": "WSJ",
-      "date": "Mon, 21 Dec 2026 01:40:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5"
-    },
-    {
       "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
       "source": "CBC",
       "date": "Sun, 20 Dec 2026 20:28:57 GMT",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
     },
     {
-      "title": "How should NYC prep for an artificial intelligence boom or bust?",
-      "source": "Gothamist",
-      "date": "Sun, 20 Dec 2026 23:55:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
+      "title": "Reimagining Omnichannel Medical Affairs: Artificial Intelligence, Governance, and Selected US and EU Regulatory Perspectives",
+      "source": "Cureus",
+      "date": "Mon, 21 Dec 2026 08:01:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMkJKUTl1Y2VqdTJzbTVHZWZHZXhkcXI1ZXhfTW9DUmh2MXNZRUxYdHNfMC15T0NTTkxPS1I1bExtOXk4cVFadWlWUkVUWV9ZRHIxSWplRklFQW16Z2oybFdSYldDdm94d1ROVmJmOFM3bklyUE5VVVk3dUEySDNFUDZ4MWsxSGFocmMwRklndXVnb3EteHZXVDlNQ2t0QnJhZ2pBdTBOenhtel9xOWxwdTNjcEduMGZPRW4tTWJ3N3ZhSkdjcGdneEx2Y09ybENLUi0yb0J1WnE3SVZubG9yR2dCM3EwbHA4Z1gydExRNkttQQ?oc=5"
     },
     {
       "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
@@ -39,28 +39,28 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5"
     },
     {
-      "title": "Divine Algorithms and the Government of Souls: Artificial Intelligence, Spirituality and the Production of Subjectivity",
-      "source": "CLACSO",
-      "date": "Sun, 20 Dec 2026 19:21:54 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWk5eXFkbDlzajNzdHJydjMwVjRaUlF5UWlHeC1Zd29ESGJuc3hFUDhUMl9EdUg4MVNIRVlCeWpEWktFT1pDZ2JkbEVER3BfeDJWdkhZc19uaUtVcWR0ZTZVclYta3BGTzh6TTZZS3otemVTSWszaFhSNjdZQmpkZUEwU1BkTVZmc1hfeVpEbE1BTFJ0ZEM3cmRSV3A2ZlFubXo4M0xoZExhRldJMGNUcHppb1VEcGhUV1g3U1NxT2tCcDd0QzlnaHIwRnQ4ZHlHVGxiMjhjUQ?oc=5"
+      "title": "Trump, the midterms, artificial intelligence: Amanpour & Company co-hosts on the big stories of our time",
+      "source": "CNN",
+      "date": "Mon, 21 Dec 2026 08:14:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1INTVDREx6NlVuU0swNzJ1bVZVODlDUTFNN0R3NTNiSXFGX005bU1KeEV6RHd4YnJfZkZDcUdTTmZNNFBmZC1weHlwRFIycWg5c1pYNVRlZUJJWGZsU29uRUUtbmRneWUxMWdnUWY3Rm9GNWY2?oc=5"
     },
     {
-      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-      "source": "Yahoo Finance",
-      "date": "Sun, 20 Dec 2026 17:50:01 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1sY0lHaEtGN2ZIaGVNbkloQ1UtdUJBY0NCUy1aS0lIYml1cnpDeHJPRWRBbDI1UTZsM2Z3eVJqc3RpMkNCOHBVLXhQeTNyWlhrUURnQlhhRUJ1QTFwbjcxZmVMOWt4enRMaG9iTEdYWTdpZW1Sc0E1SDFSeGlHVXQ3cGdFTUd3WTFweGY0XzVacXRNNkVNSG9Bdw?oc=5"
+      "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
+      "source": "The Institute of Cancer Research (ICR)",
+      "date": "Mon, 21 Dec 2026 01:07:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5"
     },
     {
-      "title": "Collection policies | Artificial Intelligence in Plant Science: From Understanding to Sustainable Production",
-      "source": "Nature",
-      "date": "Sun, 20 Dec 2026 04:52:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOWV2cVRXdVFLY0xfYmNUVmdTSkNic18yMjJWTWhIbmVNSlBTX3ZQTjlPVE1wUUUyY0t2OUctdWQxWDVEMFZhWmtrOGxyOWpXTEtfUFVadFJIT3ZKNXNFdjV5VlJZYkhlOTBVTmVkNy1EdUU?oc=5"
+      "title": "Public Sector Use Of AI In Manitoba",
+      "source": "Legal 500",
+      "date": "Mon, 21 Dec 2026 08:31:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhaeXNONWNta21VTGZTdDhTU3BfU040MHlXT1dkekF1TndxbDd0bnZnSVdMYkVnYkVFM0p1MGNtTzVpY3ZlTlVJQ3dCNTUwdUowUlExVkIyV2pEVm1maXA1MTYtcDZoZUtob3o2QnFLRnM1RWVYX2M5MktnaGREa2xyaDhuZURVcXJaQUhWRUlYY193M2ZCY2NuajNlOWlQMGw4WEZxc3Q?oc=5"
     },
     {
-      "title": "How Artificial Intelligence is Finding its Place in Commercial Real Estate",
-      "source": "Realty Plus Magazine",
-      "date": "Sun, 20 Dec 2026 20:41:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ003WnNKQjl3MWJBSXY2ZmxVQTk1bU5HamJTZnJPaGdNalZCQmlSYlhqRTBDUjJIeEdkUGtuVHVMZHRoczZVUWN6dHhKTUJ1bmxLaDIwYXhlb0tJSDJ1d3JsNktJUFNLa1pGaUp4TWluUm9CQ1Z2WXBfTGVqRWxhZkxscFJ0VGhTSUpVbE9NN05mazM4ZXRhUFB3VXJNU2xha0tGNGM5X3U4YkhjS0wxbzZLeGhRWnR5VEU0emRVd0prUTU5?oc=5"
+      "title": "Human Rights Day Conference: Human Rights & AI co-hosted by the EU Delegation to the Republic of Korea, Embassy of Canada and Seoul National University AI Policy Initiative",
+      "source": "EEAS",
+      "date": "Mon, 21 Dec 2026 06:46:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdDJ0MjBFU0RQZHVGaVZTT3ZfbmlmS2hzTG8zelRKaV8zUmo5My1IVUtmY0NMQ05ybmg2Mm51VHpKOHhHeDdoMkEwa0pjTkY4eUxudjdnTVFRNDNTc0ZoTFhNUW92SDF3Zk0yWXZ2YUI4VzJld2tWc0F0OXFFcVVibXhfOWR2V2xLZVI4eFFNTC1QNmZ0Zl9rQTNZOWhoRXRIWGtsUUJZc1p1aWZwVmNqR2U1QUNEVGtzLXF2S0RlQXpQWEcxU2syLVhUeDVVTzRlWktfZHdFX2kxRGg3Ullkc2g1STF2UQ?oc=5"
     }
   ],
   "events": [

@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-20T22:23:13.324103Z",
+  "updatedAt": "2026-12-21T02:03:17.177676Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
+      "source": "The Globe and Mail",
+      "date": "Mon, 21 Dec 2026 01:20:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZFJkNF9HckpPdGxrUDBneHZKczlRekoxQ1g4QmlhX001T21JVEdSTGt6ZWhMd1BBcG1paTNIODUwTE5yd2ZWbzV1U21iamtzNnlJdlJKZ1BQV2hjVnJnZjgxc3NyZDNZNS1nY1BWSF9TaHJWNDZtcnZ2dHNyM0thMmJMX1JUSW1pQkx4aU42Vno3TTVmT2pRZnlqYXQweWduU2JQdjlmeHljQjdjaUNaU3FJUXBBRWdqYkdBU0hUMGRtMURmQm03UGRwNUZmamVaNmNURG1LOXpTMkFwYkVBcWE0LUc4WVZkbUhsUGhfRU9WQzNXcEhaa3hmOHoyWE1pQm45UVJCRjNJc21pcHB3d1pQS0hrUkwwTWs1ZlZR?oc=5"
+    },
     {
       "title": "SOUND OFF: Artificial intelligence, real consequences",
       "source": "CFJC Today Kamloops",
       "date": "Sun, 20 Dec 2026 19:05:12 GMT",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVE2UF8wQ0wyT0otX0NZQkdIeFlzR25wWm1rR0NRUUlJRWZFcEVPdWJ3cnhVRE5ENFFISWYwWXV2ZktFcTg3ZkRfWFFjMmdFR0RSS1JlOEpKTzBOTlVTTF9TYm1NSDNGbklNSXNTa043RTh3VWQ3bFJ0eDQweDk5MVRodldnTzBXN01jaFdB?oc=5"
+    },
+    {
+      "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
+      "source": "WSJ",
+      "date": "Mon, 21 Dec 2026 01:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5"
     },
     {
       "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
@@ -15,10 +27,10 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
     },
     {
-      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-      "source": "The Globe and Mail",
-      "date": "Sun, 20 Dec 2026 17:51:58 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOXgyRGxPRmo0ZkNSb1J3RnBmTkVMdU5rWkpDaW0xekxvc0hQVTZxbGRHYWQzUF94UHpaTGdoLXdzRDJlMldaUE9SX1pWZERMVHZtQ0k5LTBXMjNFOFFyUHJvaHplWmYwbkl3X2J4Y0RrdjR3eWNMX1Fkb0docjllNUtLd0tsOXpXaGVKSDdRenFTeHdjRUx3RERMaXQ0bllXY1ZENlgta3VjUjFHREh4VUFEUlBBb05hemdGUlFUUG1SUThuQUxESW9CODh5eS1aeGhCRktIYktWai1FT244eWhUbjdDQzZFYmo5LWRWYmdWM0ZHZUZnZkU4allQSkJoTElBTUhNN1hyT2Rwb2tCd1JxZw?oc=5"
+      "title": "How should NYC prep for an artificial intelligence boom or bust?",
+      "source": "Gothamist",
+      "date": "Sun, 20 Dec 2026 23:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
     },
     {
       "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
@@ -33,16 +45,10 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWk5eXFkbDlzajNzdHJydjMwVjRaUlF5UWlHeC1Zd29ESGJuc3hFUDhUMl9EdUg4MVNIRVlCeWpEWktFT1pDZ2JkbEVER3BfeDJWdkhZc19uaUtVcWR0ZTZVclYta3BGTzh6TTZZS3otemVTSWszaFhSNjdZQmpkZUEwU1BkTVZmc1hfeVpEbE1BTFJ0ZEM3cmRSV3A2ZlFubXo4M0xoZExhRldJMGNUcHppb1VEcGhUV1g3U1NxT2tCcDd0QzlnaHIwRnQ4ZHlHVGxiMjhjUQ?oc=5"
     },
     {
-      "title": "How should NYC prep for an artificial intelligence boom or bust?",
-      "source": "Gothamist",
-      "date": "Sun, 20 Dec 2026 17:29:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
-    },
-    {
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "source": "CityNews Toronto",
-      "date": "Sun, 20 Dec 2026 19:54:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnBhRFEtNC1ad1FFU0FpMEU2U0twMXRMQk13dFI5ajF4Z1ZEdGctSXJSZm9RcWpaT0hGekd6cGNMOW1tT1hTZEsteFZqeUZVZ0R3NW8xYWFLZnhqbXNFeExicDFEV21naUN3UHNxWUprMDVuRFpNQjFKLXZwU0RZdnlxdDZuVWFTLW12TGxyRmo3UVNtTzhwMXhGQ0ZIZEpFRzNENHd2dU1ZRl9RTmhHcERmZ3ZlNE5pUm9Eb2FNS08?oc=5"
+      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+      "source": "Yahoo Finance",
+      "date": "Sun, 20 Dec 2026 17:50:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1sY0lHaEtGN2ZIaGVNbkloQ1UtdUJBY0NCUy1aS0lIYml1cnpDeHJPRWRBbDI1UTZsM2Z3eVJqc3RpMkNCOHBVLXhQeTNyWlhrUURnQlhhRUJ1QTFwbjcxZmVMOWt4enRMaG9iTEdYWTdpZW1Sc0E1SDFSeGlHVXQ3cGdFTUd3WTFweGY0XzVacXRNNkVNSG9Bdw?oc=5"
     },
     {
       "title": "Collection policies | Artificial Intelligence in Plant Science: From Understanding to Sustainable Production",
@@ -55,12 +61,6 @@
       "source": "Realty Plus Magazine",
       "date": "Sun, 20 Dec 2026 20:41:08 GMT",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ003WnNKQjl3MWJBSXY2ZmxVQTk1bU5HamJTZnJPaGdNalZCQmlSYlhqRTBDUjJIeEdkUGtuVHVMZHRoczZVUWN6dHhKTUJ1bmxLaDIwYXhlb0tJSDJ1d3JsNktJUFNLa1pGaUp4TWluUm9CQ1Z2WXBfTGVqRWxhZkxscFJ0VGhTSUpVbE9NN05mazM4ZXRhUFB3VXJNU2xha0tGNGM5X3U4YkhjS0wxbzZLeGhRWnR5VEU0emRVd0prUTU5?oc=5"
-    },
-    {
-      "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
-      "source": "The Institute of Cancer Research (ICR)",
-      "date": "Sun, 20 Dec 2026 12:48:47 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5"
     }
   ],
   "events": [

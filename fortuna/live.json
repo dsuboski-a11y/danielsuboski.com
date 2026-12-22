@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T01:24:49.650108Z",
+  "updatedAt": "2026-12-22T08:53:08.836552Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+      "source": "The Guardian",
+      "date": "Tue, 22 Dec 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5"
+    },
     {
       "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
       "source": "WSJ",
@@ -17,7 +23,7 @@
     {
       "title": "Super Intelligence",
       "source": "NASA (.gov)",
-      "date": "Mon, 21 Dec 2026 14:13:02 GMT",
+      "date": "Mon, 21 Dec 2026 13:43:28 GMT",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5"
     },
     {
@@ -27,40 +33,34 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTRfQ2wyV0FRY25aXzhBU0xrSEN3cjZHTk9vMFZzMkVoVzU5bkI4b19xQmNWZm9CODVOdnJCMDd0WE02N1lSclpVbW56ck5uZjZ1ZDVSSWNyM3VQd0JpWUE5ZnB1TlhIYUFJdnJEcUdXQ1MxbzNwZkZCSUFvVWhZWWpyR0cwQ0VJZGRtS2lIeXo5ZjJwQnJCeDU3SmxyakJG?oc=5"
     },
     {
+      "title": "Artificial intelligence cannot be left uncontrolled.",
+      "source": "Bullying Sin Fronteras",
+      "date": "Tue, 22 Dec 2026 02:02:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2FoSExwRGl6VXkyT1pzb2REODZVV1QybUpsajBrQ0FMZTBkZnBKRGxtRUg5SlBjMFNHemliQmZSYm9kZklHbngzdWRTYWQ0REIwZWxablpfWmlPYTM5U0lob2hySDRoaU1BYnZFSktjakdBUEpEc0ZYZXhzN1dfV3ByTzJ3TjAtMEM5SjE5M01BY0hsZFZhNA?oc=5"
+    },
+    {
+      "title": "11 ways to use artificial intelligence on the farm",
+      "source": "Farm Progress",
+      "date": "Tue, 22 Dec 2026 08:04:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVdyaEhIaVlZV2VoMFJpamFpVVpvVTM5RW9DdVdMa3owcWVRYkM5QTQ1T3VQWGZ6c3JhQ0RWRVNfN08wd1k3NlV2WWJ5aTNrWnZnZDZDZ0ZlSGkyZFFwdlhobTFVMy1kNFBnMEZKazRUeWZ4eGNrWUZTc2NQWVZSQ0F3RVRMQlFQTEVwRjF5SWwtOUVN?oc=5"
+    },
+    {
       "title": "iN DISCUSSION: The frightening capabilities of artificial intelligence",
       "source": "iNFOnews.ca",
       "date": "Mon, 21 Dec 2026 16:13:36 GMT",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZV9FUl8zSnFSU1hsaVZ2Umtsb09hVzEyc2lNRTBfRjZLa1RvelNsMFpQUG4wZ1pTbVp0S3U1enBtWkdXOE04N09ZWW5BeWtkR1ltQjZST0VKYVBkQkcxV0hSdWEwTFkwaDRTWkFkVHNzZTh3R2FPRllwaVVNUXRzTXZfQzFpUlNreEpmMWxGLTdCS1VVczgyLXdaUWRGU0c1WXNCTnZB?oc=5"
     },
     {
+      "title": "How artificial intelligence reshaped fashion education in 2026",
+      "source": "FashionUnited UK",
+      "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUNvcmxqMVdPdjdEd01xbS11V1VGMUVXWmdyemRoSFZXbEYySGtFdUtIM050aWZ1ZkdReGd1TU5BVG5VeWZKS212TFlqY2t1VEh3TkZMcF9lMk4wWjZyWnBZLURSX3A3eTVacllneWRIYXJPbS0yVjBWSzg1MDZ3V0NUbHdsczZmbjViR2V1bHR1RDNRM3VzS2NtR1NIMmVVY01id2lMLXJRSllCa0hfbDJQNHA?oc=5"
+    },
+    {
       "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027",
       "source": "Nasdaq",
       "date": "Mon, 21 Dec 2026 17:46:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ19COVVackp1SFhKQkRuLW1QMWZpREctNzQ2MGswX0VNNDByZXBmUF91aHBLaHlZT2VFVUNxaHBJREZLSVo4cWdMZHNvSDliRjNGcElVR1lPVFgyX2NpMmlhTjJ6dEo5Q3ZXQUZJdG9YSFhvOVFEOHBkVXVwS3QyWDdWYnpvR1ZiWmdjLWdZRWRiZEZlZkJlOFdkQjQ4WEVvLVhCakNwVWJLVmxWX2tvQm1NQ0ZkZU0?oc=5"
-    },
-    {
-      "title": "How should NYC prep for an artificial intelligence boom or bust?",
-      "source": "Gothamist",
-      "date": "Mon, 21 Dec 2026 18:08:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5"
-    },
-    {
-      "title": "OpenAI Halts Experimental Model After Agents Stage ‘Wedding’ and Create a ‘Daughter’",
-      "source": "Yahoo News Canada",
-      "date": "Tue, 22 Dec 2026 00:18:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkxzRElYeVgwQWxqR3lGdk1iX3JIWXFZRUZ2aF91Uk0zVWtLVWNPYkVaclFsbU83OXl6cXhaaWdSelpmSi1MLVhKR2plbTZFdEw5MFZ4QnV1NER0Q1FtWkxFRlZWbEx3ZUFpSV9zbmxra2ZrV3phN1hTWmxMZ25JV25vVnhydw?oc=5"
-    },
-    {
-      "title": "The Beginning of A New Journey- Sakidaya’s Glossary of Artificial Intelligence",
-      "source": "Wikimedia.org",
-      "date": "Mon, 21 Dec 2026 13:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEhtMHRmVEtLUWJFb0k1ay1LTWpxWVpEZ0FtWmwwWG1hYTl2Y0I3SXgxM3ZzUkJDWDB0NFFCMnRPTy1zNkE0c042MFpab2dGUDl4RmV1MU1rY1l4VkhvSEIydF9JU0d5eGpkeDlrMy1RMHJ6QTZaalRKUkw0U1Z0QmM4d2tmclJuN3YzdUV2S1pFMlotdFdjZHdnbGVKMkZOc1ZzeGVjVzUxcXVGcDBSbTM1MUZtQQ?oc=5"
-    },
-    {
-      "title": "From The Printing Press To Artificial Intelligence: How Muslims Navigate Technological Change",
-      "source": "MuslimMatters.org",
-      "date": "Mon, 21 Dec 2026 17:00:33 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ1h6S0M3clJNa0RqSkk1MUdZd3JjQlp0cTYwSWRtM0VWdVpYNHFlVVhOS0tWWlNwTExCSllTbm5tczh3SjZQY1JRdVpsSlZTUHZ0MzdnUXdsNy13bm9hSUQyVENXaWtucWQ1MUsxOU5jaWt5b3lpUGdTYTB6djliZG5PbnM3SEFCR2hDdlBkSVF6bGk2ZmhBZVA4UW1QN2h3b3NvT2owT2JXMmp2SXRIYjUxTElxOC1nSzZ3eXcxWnNOOHROcjRvTVN3?oc=5"
     }
   ],
   "events": [

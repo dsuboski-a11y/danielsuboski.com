@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T10:22:54.667363Z",
+  "updatedAt": "2026-12-24T17:43:56.147281Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "AI Artificial Intelligence Ventures Weakens as Early-Stage Portfolio Valuations Face Scrutiny",
+      "source": "kalkine.ca",
+      "date": "Thu, 24 Dec 2026 11:52:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaElrV0hrNDJMSTdmYmJWSUdseEgyOGxDam9mWWtMc2U4WXZaencxQzJQdFRacTdaU21KaXNEUVNZWFVBSVd3Mm5DcUo3bkJCbE1HLVVrMF90bjY3RlBYUjkyMVg0bldoVldHOGR3akQ3ZWN3MkYxMEU3LXhTSzBRY3lGMENrZlk3UlBOb3B1UExDaDNnaTd0SDRQdHhEbUZvSzZRZjk1TnFOZFZCTklJUkxSaVhyLTd0THc2RVBjQ2c5YUlUUS1tX3lodVQ4dHZZOWVKOE5LUFg?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence Use for Celiac Disease-Related Information: Patient Perspectives and Associated Factors",
+      "source": "Cureus",
+      "date": "Thu, 24 Dec 2026 10:41:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTFdaQm5pX3VGdWs3S0xfd2wzSE9rUFVabmhmNTNCSUJpZl9QenlMcEZ5UVJXYU1mZFN1UWtVZWpYZEhYUXI3dXAtUUhHRHV2ZlU2WDQ5Zm13SDItRnJGd3lkZXhySU5obUhNRDVidnEwaUtEMHZRbEtTckJwOHRRTkZlWU9pNEgweXl4c3BfZDhXV191OW9acUJUc0R5WmlGNjJNbFpaWUZLUWlwOUFpOFlscnRBR0FqVXN4MTlwQ2Nfc0FHN2VRaUxLSVAzNTduenV0ZTltY2pVRW9nYXRiQnNyZw?oc=5"
+    },
     {
       "title": "Hands-on AI Retreat",
       "source": "Carleton University",
@@ -9,10 +21,28 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zd241V2Q1VzBmRjNlbjgyOXdTQ245UU1pZFI5LVZvM3VDcjJQS1JIZGdGcmZtOGVYTjlEZk5ZRnBsLU9EcmVzckV3eFpLVHZKaVlkLUNNamwwUXFXamZv?oc=5"
     },
     {
-      "title": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence",
-      "source": "Nunatsiaq News",
-      "date": "Wed, 23 Dec 2026 13:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0ctYmdxWTlCcy1hVlI1RXFIQi1JZ0JlX2RlWFU4SVpfV3N0WUlJVVF4SVpMa01KOWI2bWhUb3h2Q0tXZHh2bHpYM0lMaUJZSEpndVp5Rm1IRVpSS1NYYnRMdGpuMXJsSVNoemxsSHlPWUpVelNya3BCR3g5LVB0N01kLWwwQ0xuSHQ0RUx2NUNGQ1laV2laSnYzTTU1Zm9ZLXA3emloWlhqUWVFVWF3TGtLWWJpVUVpVHc?oc=5"
+      "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
+      "source": "The Globe and Mail",
+      "date": "Thu, 24 Dec 2026 14:22:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVi1yZzU2X1N1SWhNX3pPcTBjVy00N3ZLc3AzRVRuVWdQS1FTQTAteWxySGtrTVVtd3gyMzBJUW9hbzhDNlRrNnU0N3pHNEM4YWsxQmh2ODYzU05yWk9Nb25VaU1hcXo4U3VwRnZfZDJwZWtsV2EyeVM4eEMtUjVzVHVoNWVRS3VkcktQdU1haWtsU0t5aG5oemZaY3lnZUY5SEkzUWNnUlktSEprY0VPNktrQ2tSdm1JMjJlT2dwU1gyTTFZZXVMZnpqY3hiZUE0STBOOXlNdDhlUnZNQnhFVlhid3RuMWNzVlRUNDFmSG9ud1E5YXFxTjNicGVPOWExZ1F0MHFzUDhqSGtRZWlmeWY5TnFiZlk?oc=5"
+    },
+    {
+      "title": "Artificial intelligence: the end of wars or the end of humanity?",
+      "source": "EUalive",
+      "date": "Thu, 24 Dec 2026 11:17:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUNMX0s2NFpZd1pybTdyVlFnWjZHeVhEWVBOdkxNSkpQazJKSGllS3htVHlQTDZ3aElzVkhheFYxeU5pX2U2ZjItQVJRXy1zb0xlQXl2akpiUEVwVzdYam0zSXdUUEpFV0pGa0pReGsySjZjTVlWdXlyX1p2bGdPaC01QldLWE5IWENn?oc=5"
+    },
+    {
+      "title": "SHOP LOCAL: Local artists design better signs and ads for businesses than AI, says head of Nanaimo Art Gallery",
+      "source": "Nanaimo News Bulletin",
+      "date": "Thu, 24 Dec 2026 16:34:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORXpEbkFTNjhWVzFKRVhLVkxxQTNiSGVlTHd0S1FhZ04yVlAxR3ljbW5LYngwTG5WMGZjX3ZBUEk3dUROVVB3UDNCdHVrMEtwcTNxTER1cXhqNEFOOHhpQlNWYmt5dU5jX2FuQkdXQUdCZG1GUHlsX25FUDN2OWdhUlRyaXZxd2hDMUNVSEhnVDNuUVRHemZCbU0yZzRCZzRhTHNWaGRQX05EcmZGYUU0eFRUdUd5Rjh3UG5yU0R6NXl1TDR1ZmFoQ1kxZG56dy1jVUNHb0U4dXFsQ1g5ejhKT0ZB?oc=5"
+    },
+    {
+      "title": "Take AI course, keep some cash: Federal messages leave some in N.B. unsure",
+      "source": "CBC",
+      "date": "Thu, 24 Dec 2026 16:07:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlRsa215R1hpRlA1cXg5dGtFbzdmbUhscXZXVkgwelJBek5OVUhIOUtoVFFjbDR0SXZPWnRkdDhWd3ZwRVZyZjI1MlhKNmVxYjVXcHBJRmZHdDcyQWFWOGZEeUVrTUlfd1dtR1BGS3lvQTNXcFBJU0x0ME96QTYtbmxPWF9Cd09ISlFPbWpR?oc=5"
     },
     {
       "title": "Can artificial intelligence break the encryption protecting the digital economy?",
@@ -21,46 +51,16 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHI1cmdmTVItS2I2U2xMY28xZkFHb1RxWjE5NHhEYnpuRGYwY001bXMwLTM3RXBVa01fbE5CbFE4T1Y2elQtMElQT1NneWxzTmFuT2NiR2lRanowMnVzckpEdE1TemMwcFZCSDJXLU1vcUNrVVJUa3lUYnFlR0VXMlVVQ2N0Und3THhJY3VXbHRsR2RHc0dYUWRzYnVXQQ?oc=5"
     },
     {
-      "title": "Microsoft CEO Satya Nadella Just Issued a Bleak Warning on the State of Cybersecurity in the World of Artificial Intelligence. He's Now Calling on the Frontier Models to Do More.",
-      "source": "The Globe and Mail",
-      "date": "Thu, 24 Dec 2026 08:36:57 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPYzRzYkNGaWFUdlVkNHQ2SnJ6aExxTXJSYWxjRzVybFdfZzNadndYTXJZQ3k2alJBMkE2QkdUdUpWYnRyRXRwSmRPX1Y0QldYSW5RWkJqT2pib2ppUHZrMDhkR2hrbFRYdUVRckR1RVhDMVNRU1Y3R3VReVc3SW8zSGg1dFBmODhMOWpDcWVzdGgtVkkzZ2dFMmhOalR1aDhaWjJGRmZsS3RPVWxQSFBxMDQwUG1feURsNnI4dDl4NVdrZ3U3ZWJFZ2RNazlKbVRXMVl6N2pHRklDOG50b3FvMUFCTUpGek04TGhyVFppVmNJazJ6Q08xMDJMTzJRbWdWLWVma2IxY3dqX0FMdy1BdVM0c191TmFTUEdWOF9SdUtqY3B0dmNCOXFmQ0hhZGt3NjhjUGNQVjVjUGZST0s4VDhJRVJsT0ZwMGJNNUttbFFxZkRsUkxJZjVjeGVEOC1fSXJQUC1haVJ2WF82blc4VnNkM1hRRE0?oc=5"
+      "title": "Player One Space raises $1M to help satellites avoid collisions",
+      "source": "SpaceQ",
+      "date": "Thu, 24 Dec 2026 17:01:31 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sc2ZKS3E3cEgyT3hOaVp3MzJQUC1kS0tpc0lCcXZfdVh5SWpSVjRROHlVQVUwMGRQeE9Eb3NJZVdSdXhab3Y4dG5hWTB5Qk92MmhPd0pGVU1OVTRsWkhGMUZaUWprWDFsR3BrVWRjaw?oc=5"
     },
     {
-      "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry",
-      "source": "Yahoo! Finance Canada",
-      "date": "Wed, 23 Dec 2026 16:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc?oc=5"
-    },
-    {
-      "title": "The Cat and the Bridge: Could artificial intelligence be a portal?",
-      "source": "The Times of Israel",
-      "date": "Thu, 24 Dec 2026 07:45:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUU2T3lqREZ6b3VSZ0pBS3NpQ0preHgzV2ZTQ3g2YlZ6bDd0MXVVcnJnNlBnQldDMXdWNGg2MTEzckR1cFBZTzFkM1lJbkE1bTFudVc0T0U2ZWswOUpvVEltbzhJZ2d4bVhBUkstdV82UnRuck9aREVWaThpUkRCb3BEUjFnUi1JTHF4dTIxeTFJWGFVenJhcWc3NkNwdw?oc=5"
-    },
-    {
-      "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
-      "source": "Penticton Herald",
-      "date": "Thu, 24 Dec 2026 09:00:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXVYd0pURWFCMk5LaFZDRUFMdXJ6RjI2S3lLallTcS1VYVJFMzlLc0dJc2puMGozZmg4T3BhQmR3V2hjSlM4UGJmNldsZ0J0VGd4VlgzRTR3MEdEbE12LXZjMlRJa25zanplVGszbmtWaFo1MkhCLWNibkhHOGZWb2NrVHFjX1VUQkxxaG5OY0w0YVRWMFlhd2kxZWN2LUpJcW1ueUhDYzVSRGdtZU51VXhZWEQwWWo3?oc=5"
-    },
-    {
-      "title": "Business use-case for artificial intelligence set to rise",
-      "source": "China Daily",
-      "date": "Thu, 24 Dec 2026 01:02:58 GMT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fMmJONzIwbEI4M0pmNmVxY2RFXy1CdjlYeHIyc3pNWFJDNDRKeEVkSGpkQTVqa0NCQzZDaHR6bEJqXzVMdnFWMFM5dk16NmF6ZEVpU2UyMm9CQ1dQTEdYX05jdnNzVEk1MXJCUzFTRWxLNXUxemlQRWJ2elREdw?oc=5"
-    },
-    {
-      "title": "From Artificial Intelligence to Absolute Intelligence: A Technologist’s Reflection from Silicon Valley",
-      "source": "South Asian Herald",
-      "date": "Thu, 24 Dec 2026 05:45:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNDBJTnZVWFV1XzJ4Z0RhNUQteU00eXFvT1hVMTdnYmdvZUhyRzdUN25mejJDSFZ2cnBmZkI5WnJkRmhvRExvTFphWHA1NmVISDhYNlI5eVZsVEhPNjd0LWtQa3JrQ3VjbDJldDhFMkEzMlE4N2RpTUx5RkNYWTFNRFoyaUJqdTg2U1NVTzZzcDlVWUdPZDh2eXB5ejctdm5QdkUyd2QzYWdjb2R2YWRrS1VwY242a2ptRjY0d25XLTdZN05wNWowSjNn?oc=5"
-    },
-    {
-      "title": "Artificial Intelligence Requires Genetic Diversity",
-      "source": "Labroots",
-      "date": "Wed, 23 Dec 2026 19:42:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUEFGZG1EZXIzeWR3dlptM2lPMGNjM2stbmRqbWhSeG1TYzNCWFgzY2R0SklTeFRJSlhXd3haUUFhdlh1Q2FyaXdWR0VtcS1ZQkgzckY5NGdjYUZmQXAtc0hzWHRwZkJCY2I1UURoY2dmRFR2bmp0WHd5WlR2eVRBXzJZYjhwaXZQa1ZudUxsTGRXdE8tRjNoQ0Yya1JHYU1G0gGmAUFVX3lxTFBNa2pncmN2QkdKWmZtQWJEWjZmTUlnLTIyMENEd2FuS283Q3VZRHBuQXJ2clFfYktOYjVpNi1kNWJ6eV8tREszRks2U0FnY1hoVWVsYkYxZkRVX040ZFNwT0RRY1JSX3gzS2RDV3FvTEg5ZGVzZVl1RzljaXlxTE1WZUlJTGJ3SFZtdU1SVWtQYmg0R2hYdnh6bERUM3RVLWVXN3UxMXc?oc=5"
+      "title": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence",
+      "source": "Nunatsiaq News",
+      "date": "Wed, 23 Dec 2026 13:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0ctYmdxWTlCcy1hVlI1RXFIQi1JZ0JlX2RlWFU4SVpfV3N0WUlJVVF4SVpMa01KOWI2bWhUb3h2Q0tXZHh2bHpYM0lMaUJZSEpndVp5Rm1IRVpSS1NYYnRMdGpuMXJsSVNoemxsSHlPWUpVelNya3BCR3g5LVB0N01kLWwwQ0xuSHQ0RUx2NUNGQ1laV2laSnYzTTU1Zm9ZLXA3emloWlhqUWVFVWF3TGtLWWJpVUVpVHc?oc=5"
     }
   ],
   "events": [

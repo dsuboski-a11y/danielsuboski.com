@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:58:06.239683Z",
+  "updatedAt": "2026-12-24T02:38:19.157132Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
@@ -27,22 +27,10 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekpoLUlNVkQ0YnJYamFVRXZMTXNILUNUWmhScTV3TXlVQ3JXVjBkRG5ZVXlORlRGLXZoUDVYZzBCNng0cnAtbXlRd3VfSFBKX19vRzFGRy1mYTdsQ2liWDVWRDk2Y1lULUVhc2pzdWRCdGdsX2tWLXJzd0w2YzR3UnNKS1BCWmJQX3ROMHdkOHJacHc?oc=5"
     },
     {
-      "title": "Waterloo students shine at AI hackathon",
-      "source": "University of Waterloo",
-      "date": "Wed, 23 Dec 2026 18:42:32 GMT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwZDFrdWR5MmVZanl5NXdKT1dySFFzTVlmWkRlWUwzS2FXbnFZUDFKSnRodXp4d0c2Q3RzY1ppZDZhdy1XUU1RVlBiRDduRjNWVmJTeWpzVVN2dlI2cTZSYm1xWFdWekNTWkluQ2tzSQ?oc=5"
-    },
-    {
-      "title": "Engineering process plants as code in the age of agentic artificial intelligence",
-      "source": "Nature",
-      "date": "Wed, 23 Dec 2026 11:22:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UY1VMdElORS1aMW8tU1JFYTBXV2M4MU1qZWFKUENPMHkyMTNxd0VERU84cGcyMEIyRzRnZkZrNlk0blVIZFpNNXZTQWZFSmFBSFJCdlNPcXlSX0hJOVJB?oc=5"
-    },
-    {
-      "title": "Is artificial intelligence destroying God's creation?",
-      "source": "Florida Today",
-      "date": "Wed, 23 Dec 2026 11:01:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzJtMk9jQWpJTDJWTVJHd0hzQURsd2tGemZfMVhTNnQ3dTBPNS1qMkNXdUlpM21uV2hXN0ZMVnVOcnNiVlMtbngya29lMC0xXzlPQVNFOXBfZ3VsaGVfaWlSMzNzb3J4LVBnT05mZmJ4R1lUVkdmTUxTUVJ1QWRnNWdBVXZjLXRFT0xZbVA2dzhFQXg0c3VRNnhPUllaN0dRQUVJTkNmdzBXWmJjZmJpY2pUc0ZHakxG?oc=5"
+      "title": "Business use-case for artificial intelligence set to rise",
+      "source": "China Daily",
+      "date": "Thu, 24 Dec 2026 01:02:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fMmJONzIwbEI4M0pmNmVxY2RFXy1CdjlYeHIyc3pNWFJDNDRKeEVkSGpkQTVqa0NCQzZDaHR6bEJqXzVMdnFWMFM5dk16NmF6ZEVpU2UyMm9CQ1dQTEdYX05jdnNzVEk1MXJCUzFTRWxLNXUxemlQRWJ2elREdw?oc=5"
     },
     {
       "title": "Artificial Intelligence Requires Genetic Diversity",
@@ -51,16 +39,28 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUEFGZG1EZXIzeWR3dlptM2lPMGNjM2stbmRqbWhSeG1TYzNCWFgzY2R0SklTeFRJSlhXd3haUUFhdlh1Q2FyaXdWR0VtcS1ZQkgzckY5NGdjYUZmQXAtc0hzWHRwZkJCY2I1UURoY2dmRFR2bmp0WHd5WlR2eVRBXzJZYjhwaXZQa1ZudUxsTGRXdE8tRjNoQ0Yya1JHYU1G0gGmAUFVX3lxTFBNa2pncmN2QkdKWmZtQWJEWjZmTUlnLTIyMENEd2FuS283Q3VZRHBuQXJ2clFfYktOYjVpNi1kNWJ6eV8tREszRks2U0FnY1hoVWVsYkYxZkRVX040ZFNwT0RRY1JSX3gzS2RDV3FvTEg5ZGVzZVl1RzljaXlxTE1WZUlJTGJ3SFZtdU1SVWtQYmg0R2hYdnh6bERUM3RVLWVXN3UxMXc?oc=5"
     },
     {
+      "title": "Waterloo students shine at AI hackathon",
+      "source": "University of Waterloo",
+      "date": "Wed, 23 Dec 2026 18:42:32 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwZDFrdWR5MmVZanl5NXdKT1dySFFzTVlmWkRlWUwzS2FXbnFZUDFKSnRodXp4d0c2Q3RzY1ppZDZhdy1XUU1RVlBiRDduRjNWVmJTeWpzVVN2dlI2cTZSYm1xWFdWekNTWkluQ2tzSQ?oc=5"
+    },
+    {
       "title": "Use, Perceptions, and Educational Needs Related to Generative Artificial Intelligence Among Undergraduate and Postgraduate Medical Students: A Cross-Sectional Study",
       "source": "Cureus",
-      "date": "Wed, 23 Dec 2026 17:21:59 GMT",
+      "date": "Wed, 23 Dec 2026 22:56:37 GMT",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMVhXbXlSMGRfT3k2YmUxaHBBZlMxbnJNR09XSlNtb1Y0cVVaM0VpV1lHS2sycU93Sk1OdE9Jc2ZtRGp2Z0tvb0hmLTBfcFJyVzlnOGlpVzFFY0x0VVFYQ0RXUWlyR2VDdjZmcWlabFNmTlJvazFoWVltYm8yMV8waWZ3VVZ1UFQ4YkJBTlJ6bkdVaXBwVUxxWi1YaWt3b3MxaVlPRVFaTy0xZkJNOV9rVUtQS3ZTeW43N2xYRWViejJ5dzVOaWNJbHpHMkYybjByQ3otMnExOGppekVpTXRyUk1wS1FRZHR3YUxfbHZQQXByc2l3Mzk1MDg5djBUdmZHYmd2d3NqVTdOOG1CbmFwQW1Vb2lYS3VUSE5aR3FNVWVuSkpqdUtV?oc=5"
     },
     {
-      "title": "ChatGPT-maker OpenAI plans to open a new office in Toronto",
-      "source": "BNN Bloomberg",
-      "date": "Wed, 23 Dec 2026 18:54:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdEI5QzBDSzRvZUdsTFp6R09qRVlKSG9PbHl3QzFOc3lGZ3BGTG9qVlFCQnFZd1g0S2lHVkpXTW55T2RuSmxlaERWWG1ESVdodXVyRWpNdnJPUjlLTFBCdkNEaWxXcWlFejRhblppcm1hR01hYjlOZHF2UGZlZlpoYV9zSVM2RUp6TGQ5czI5Yy1tM2Ixb3ZYZ2luUnlCbXU2RVBjNGVTRWV4Z2pGc2xGZ3BoVWZMTnFqY2NhSGNKTG5rVkstSlRZTHNaMA?oc=5"
+      "title": "Union leader concerned about growing reliance on AI translation tools",
+      "source": "CFJC Today Kamloops",
+      "date": "Thu, 24 Dec 2026 00:27:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDFUREN2bktWLU9qVGIxWmdPeXo3UlM0bmxzNEdDMmpPNXdDSzZjbzdwX05ZNE56bEowRGdIc1JmM2plcDhQeXBlc3Q4SlQ1XzFQRXhSQjlHNXJIS29UeW5wYWd5ZXhuZHF0NkxadDh6bERuTnpzNW4xNlJfNElaQ3BzRjk5WFV0MmNLd3BEMUJCSnE2Sm5DSkNwOHR1NF9kQURtRGVn?oc=5"
+    },
+    {
+      "title": "AI evidence debated in 30 cases in Canada",
+      "source": "Turkville",
+      "date": "Thu, 24 Dec 2026 00:12:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1ZocTAzS3NQZ0M2emRTQXEzeFdpOXBvQTd4ME5LUHg1WWlmYXZLOVdZdEs3OHdKMXRQU01RTVdxN3V5X0Fmc3ZTcDN5aHVCVnFua3pXdW5hZzAwUk9aMl9sN0pDX1RjOGpzcjNtaGR3VlNjY1VqMDF5QzZhQlJuRGZ4bW42a3ExY1NjVmtDbEs3MFdKMlRPNW5fVjZ3MjJQYVJtQVloX1VFYy1zUDZmYThuTk1rZTJyd0hod2lwUWRsT3pMeTRwVUNUVG1zeW9abXJkNWVZX3ZmeFpaOEpPTg?oc=5"
     }
   ],
   "events": [

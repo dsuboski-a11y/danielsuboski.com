@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:46:44.958292Z",
+  "updatedAt": "2026-12-27T23:53:22.576315Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
@@ -7,12 +7,6 @@
       "source": "The Globe and Mail",
       "date": "Sun, 27 Dec 2026 13:32:29 GMT",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5"
-    },
-    {
-      "title": "Ottawa made a big bet on Cohere, but some say it’s raising red flags",
-      "source": "CityNews Ottawa",
-      "date": "Sun, 27 Dec 2026 17:55:13 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTU5QmZObFB0R0cwUjdRQWV6TUx2WTJZRkJyYktSZW5fQ1Nwdk5ER3J2QVdLbEQ1S2N1ZW9TS1lISkhvRThJVHVUc3Qwc25oX3plZVFVTjA5eE5mQ1NoS3k3ZEc2b05VWXFCdzBWbWMwWmhiR3hubkprYURPTWdkdldTUk01QWlhS0Npc0VBR2pyWGpsNmFNb3VpOTFjbUp6QWJHLXVXRDI4QQ?oc=5"
     },
     {
       "title": "AI-generated images and words still require human oversight",
@@ -27,10 +21,28 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkJxcl9kekQ0dHBadlVJcV9heHFFSElkSDkxMGk1eHdSVWRQZXJjMGxWVndCQ3ZycHotNDlEc3FieDFrbUpfb3RFaEpRbm40ckZ4SmtUV000TG9TSlRjdmc3Qk5qRm9sWlBmQWwtNkVNdnkxc2lZY196N3VrR0NLakU4OTNGYkFV?oc=5"
     },
     {
+      "title": "AI development pace risks outstripping global cybersecurity defenses, warns commentator",
+      "source": "China Labour Bulletin",
+      "date": "Sun, 27 Dec 2026 16:50:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZThudlhURGg1UjhVQXpjQ0sxVzE2LVFpRXRoSWxZNnppLXZZekpEbUFHOWR3TERwZEJIZEJVYzR4MUlWVXF3RUw4Yk5yY1B2a1ZndE83TUNPTEtFMzF2Z0dNckFaT21vMEhrQmJJUWJ4blNmRm02QW1FT1puLVBtSEhEMXFlaE1nRTAzZHY2NjhrNW42eFZSemVyV2t4MEtybzhWQi1hbGhVVnFtYUVmUUNR?oc=5"
+    },
+    {
+      "title": "Japan turns to artificial intelligence to support suicide prevention",
+      "source": "Qazinform",
+      "date": "Sun, 27 Dec 2026 21:16:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2Fra2FKYzByb0JUeE9yb1FZX0lLWFVjbVJaUVBTc05BNXNjeGRaMGhLQllncXdqYlh0cTdRNzVPdFVxZkVpVmdNb0R2Ml9mc2pFeFNBTWNGQjlkX3ZYX0N1R3U0dUppdWpDVUNoVkZmNXZpTFhNdXNLNjZYN19VTUdSQkZlWmpJOWlxSmp2UlltNk14bWJpVkRnOFZzS2dna082MdIBpAFBVV95cUxQeEN4T2JacjV2RDVqOTBLMmd3T3l3RjE4bEZCQWplcFdWdXEyb2h4MFlXemtrWEF4cmVTZGh2aUx0REtQU2wxLU9IUmdsSzRyMUtXeFc3TjU1WE80OFFaTWgzaVhvSl92dEhncXpOd3pKa0VCeTFydVdpRUl5MV9MZXhPUWxIQlZKVGtjQVlVWnJqVW9IbEFibEctT3J3aXpQaExsYw?oc=5"
+    },
+    {
       "title": "The Intelligent Railway: How Artificial Intelligence Could Reconstruct Britain’s Public Transport System",
       "source": "www.lvivherald.com",
       "date": "Sun, 27 Dec 2026 13:53:34 GMT",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05jYlJWX3Z5a05QZGRQNUZBVG52M3BBbUo4cVMxTUFSMmc2OWdPWnlQRVJsQS00b2FRS1U4anhqX0l3eV9rRVVJTEVSeDFkZmVDUl9nU3luLXhKYmxib1dJNkI3SlRQMXpEMUlCaVpuUjM4T09GYXZqV2xMSFFwaU9oQzZ1OXJReGd6NktLUmZFWW9nSWpRZ2FjZlRRVjk1bFVwQnhPZ2loSy0zdlcyeDJXalBubmh3OTlEbGxxMXNkYlVFNWVYMHJwSQ?oc=5"
+    },
+    {
+      "title": "HelloFresh says hackers used AI to access customer data across its brands",
+      "source": "paNOW",
+      "date": "Sun, 27 Dec 2026 19:32:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTRxUlhrNzNqeXcyWG1QVnFQRXhXbkc3UFBsRVhxN1FrSF95bEtPR244WDhfUzE0R0RlbTQwUW5kM1BoRFc2UEhlUnRQQW9hS3plSEJuM1N0QTJCNlQ3aHVzcWdXRHppQmJ1VUpvNWI0X3VJTWlXYTJ0dXA0R3JGRGowTlFYbm1tUFU0S3o5bUY2UEMwWkU1SlRlV3dlUS1mWVBGTEZVZjM?oc=5"
     },
     {
       "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza",
@@ -49,18 +61,6 @@
       "source": "WhoWhatWhy",
       "date": "Sun, 27 Dec 2026 12:05:54 GMT",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNzJhMnl5am1aYzJldjA0cmFGVlpmcWs5VndKV1NoSGlkMmR2S0thV09kS19taThac0ZEelNGRUVGVUgzVnN1UFp0amxiejAwamRwZk1VeHpVLWF6dC10QnR4dU1DTF9rR1VzUE5zOGF1VW03ZmtlLV9wQUpfUlFTWVg5QnZvRHg0RFJQSVJxaGFQMHpNQ3lJX0IyMlRkZDRNeGxTSTV2ekZJaGRqSVE1eThueThrVDlTT2tjdGtTNXk?oc=5"
-    },
-    {
-      "title": "Artificial intelligence in Canadian hospitals: reducing emergency wait times and improving imaging while protecting patient privacy",
-      "source": "arabcanadanews.ca",
-      "date": "Sun, 27 Dec 2026 12:05:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa19nOWtLcU8yWThLNFhjZVBveERCV2tBUW9fLTFtRFJwZ2RRMm5yWTNWbEJvcUozVXFPSDZ5U1Zkekh4S1hiZ2RUa095X3hBbWtfWEs0eUZodlpqd2VLS3FSVnFjOGs3X3ZKOWdJaGJ3TkhsZ05hcjhUWURaUVZrT2FNNy1yMklZMGJIaFAzVHFZZmdMN2xSdUV4TjdPVmlzMmlfalVEdE9IQVR4Z1lqeDg2d1dYeHBvaW5IUjlNd2VZaUhmLVhWZDd3VGlrZzhZMmFkN2dWT1REVklySkI3bXRqV0JWVDNXN1lTRWZqZWc1VHZxZGFXOE9USQ?oc=5"
-    },
-    {
-      "title": "Can AI replace human touch in health care? A bioethicist weighs in",
-      "source": "CBC",
-      "date": "Sun, 27 Dec 2026 18:34:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BYVc2Uk9CTFkwTUFLZS1YYjVSejJUWDN2Wi10MXVfcmlsVnRTemRRR1ZEaHJxdUZ5c1Z6NEdCaF9fTWRBOUFoZUNacFZ3TTdDbHFZME9jc21OQQ?oc=5"
     }
   ],
   "events": [

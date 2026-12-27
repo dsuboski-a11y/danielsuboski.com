@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T00:47:50.325364Z",
+  "updatedAt": "2026-12-27T07:14:16.525306Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza",
+      "source": "Palestine Chronicle",
+      "date": "Sun, 27 Dec 2026 06:07:44 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5"
+    },
     {
       "title": "If AI is so good, why is no one using it? | Eduardo Porter",
       "source": "The Guardian",
@@ -15,10 +21,16 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5"
     },
     {
+      "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
+      "source": "13newsnow.com",
+      "date": "Sat, 26 Dec 2026 23:32:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5"
+    },
+    {
       "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
       "source": "The Globe and Mail",
-      "date": "Sat, 26 Dec 2026 16:02:21 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkdCUTJ1NU1RV3BjN0JfdFVpRzdQMTV0MnQ4Y2FRb3VlTlk2WFMxTjdfN20zZlhKQ2hwVlV4Tmc1a3h3UWMxeTJDVm53WGpEZXZ4VHAxYVFBc0VZakRGempXNUpiM3NuLUt3czMtejlKQkE5OUJRZ1hSM045bW40RGx5bkhENFRYaXZMQ281VlJUdFMyR2szTEFBTC1pc0FmalV6LXVmSWU5RzBwV1Z1LV9SVkN0d0M1dldxTjNOMk5odEsyQ2VRZzFUWVRUaVJjTHVlN25SejFiZnpMNms4OUpXWUVGaTNHWEhsTlpHdjZLOFlZ?oc=5"
+      "date": "Sat, 26 Dec 2026 15:35:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQd1hqWW9aRnJuUEN4U3Bjd0tnaXJ0bGxIcE9ldlZ1MWhhWFNMOWMzRkRNMF9oUjA3UW9NaTJnUkJEUGxyZDRmMmhFMzNZZmxRRVd3REpRVlVxcUxSeDZrX3F5dlYtb2hxbExvNXBQYUw1ZW04UE9lMVhqUFBTVnJad1p6TmZKYWU2b01zbEdlNm00WWtqeE9fNTJzbjA2OFdOT3VZXzN2YUFKVUtiZ2E2eXFNOTZoLUhfVzNvMy1xSnJteFNRWVRoSWg1LWZsWkl2aTdzOXA5M2FjekpDSFJsS0xDcFU3N2FXVEZsY05rYzh3UkVJeXI5RzFVMGRmZUU?oc=5"
     },
     {
       "title": "Will the Artificial Intelligence Race become the Next Chernobyl?",
@@ -27,40 +39,28 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44Uk9PTEJhcC1aREVJMldPNE5ZOHh3WFo0WHFhQ1hXbmxpQjk4MFpTenEtOW1pOWIyWFU2SUJXWFl2RDdQVVNnQTVuN0J6VmlZWlBFcXR2Nm85Ml9tM09aVWln?oc=5"
     },
     {
-      "title": "Technology, AI, and other life-changing advancements: a holiday special edition",
-      "source": "CBC",
-      "date": "Sat, 26 Dec 2026 22:30:55 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZTVpiQzNHUGRCN1I0ZWJneTNOaXJ4cVJqNUZoS1ZyOTZkZzdTY2REcDlDQTRMNGE3Z3h6ZmdYLU9aZ0s2bFkyd2c1VDBrdmJYRk8xZ2pnWV84dw?oc=5"
-    },
-    {
-      "title": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
-      "source": "New Castle News",
-      "date": "Sat, 26 Dec 2026 12:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdW50Z0t3TE9KVWhOOHhHRXJ3UGVIS2xtREF4aTYzSEliRTd1LURyZHlDOGRkdjBTWEkweGp0dk9DNWpod01paDhzc3VYSWpPYXBhTVZvakVFaVZyanJseWZ4Rl9KWmV6WFVCVUR2ZU9ncXJfbDRTS3lXMVA1dWFWWUJzUkNyM0VseWQ2Sk9lTUJ5anp1QXREN3MxOTktYTJ6d2U1bDlxajR4djdVdFREX21HWFEwWWRLd2xPaE9pS1ZycExXUVE5NFhLdFBtbHRyNDNiYmIyY0RZU0NOVWd6SWIzU2c0enVQekpJTW4xTWh1VEhZTlNBNw?oc=5"
-    },
-    {
       "title": "Amblin’ Man: A.I.: Artificial Intelligence",
       "source": "Midwest Film Journal",
       "date": "Fri, 25 Dec 2026 14:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sd1J4cEFnSHQyd2stVXY5SFZKbUhUSlM2cTNiQlpNcXZCNzktRXFpanRYUkRNRlVZRkVJT1VoaFItYmxVbGhFcVc0ZjZ6S29ta3l2b0Z1a3JrNjQxT05iZWhmNFBfZGFVbzZlc3ZkR2hnTHdzVTFoaTNR0gF_QVVfeXFMUHlYRHlOcXFfSGl6LTkyeUxuczRhSzVhTkVSM1lOVGFWd0djN2ZyRDBELWhCX2xZQzE2RU83VzdtSE9rYnpQTU1Ldk11STJ6U25sa2ZyLWxiVTJ2NnhIWDQ0TGItaXNvcTgycFpMY0ZzTmJnNVRUUGluRDBzdDZrYw?oc=5"
     },
     {
-      "title": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist?",
-      "source": "Newswav",
-      "date": "Sat, 26 Dec 2026 08:00:25 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajBfM3hPazdKUllQNHJRTWpSZVhCTG9PRnhob3VSTzJxcXlOTDNTTDk3X0xkbWtTSXgyYlBkajk1clJoZ2lIa25xa2pfOFhqNmNIN0tNVkNjQm14dFBsbHQ4SUZDMFFTV1U2WGZRMkpXbS1TbzU4QlBOWXhWUXljWFNwaktfbHhQRjRBT2ZVMWgtVGpyQU5mNGI5Q2dUQ3lzVFVFX2hrTTFyNTAzVWtDd0Q2aDZlNlU?oc=5"
+      "title": "Nancy Thames (@nancythames)",
+      "source": "Substack",
+      "date": "Sun, 27 Dec 2026 01:16:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85REdTUklnNXlmUHBUb083VkdkWFNPbXVkaWFkQ1BFY3JQLWFSREt5X0VHdWg4TUtKVnFzR3NGSUlycThNUUJiSFFuRS1OQ2JiaTNNRWQybWw4Qi1GS05n?oc=5"
     },
     {
-      "title": "ONS President Names AI the Defining 2026 Shift for Oncology Nurses",
-      "source": "Oncology Nursing News",
-      "date": "Sat, 26 Dec 2026 19:16:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnpqam9LRFZ5bTQ0YUUwOTgxVGJhNEMtUXlvSG9NVE53OXVSb1FoYXIxX0dVVmI4Ml9PdVY2NUplbTgzWnZlcG5vM0MwT0sydGU5N0tiam9JZWVlZURVNW1VR3ZxVkF3N3ZuUFFvUXFoZXVRdF9IQ2EzdTFNNXJkc0NPNEE2N0NRdVd2MjlFMVdFOTZLazdtMnlTbG15bTZva3VHZw?oc=5"
+      "title": "New Year through the eyes of artificial intelligence: seven vignettes about the future, which is almost here",
+      "source": "eia.media",
+      "date": "Sun, 27 Dec 2026 01:43:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFNoVC1JNVJVOGdnOTRwT1l6ZDhicjd5eGZuNHUzeDM1WmlWcEdmX1ZWZXJEakdkU0s4RG1SMUhYVFJod3Jfb0hOVWhmNDYtNzBTWHdVbmQxRVNYa2p2SUozTWx0Qm5pT2NiZUY0NkNzZllHN2RGYmZjUHZYYnBwd0hXbmxiR1hHZGZxWk1tZ0NzcXVBc1JuOTJyQTRQWVJGcHRwckozMGRzTUpiZk9uQXpDOG4?oc=5"
     },
     {
-      "title": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
-      "source": "Morocco World News",
-      "date": "Sat, 26 Dec 2026 12:15:35 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5"
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "source": "Reuters",
+      "date": "Sun, 27 Dec 2026 05:35:44 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5"
     }
   ],
   "events": [

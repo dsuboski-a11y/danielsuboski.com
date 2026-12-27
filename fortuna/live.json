@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:36:50.598196Z",
+  "updatedAt": "2026-12-27T19:46:44.958292Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
@@ -9,22 +9,40 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5"
     },
     {
+      "title": "Ottawa made a big bet on Cohere, but some say it’s raising red flags",
+      "source": "CityNews Ottawa",
+      "date": "Sun, 27 Dec 2026 17:55:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTU5QmZObFB0R0cwUjdRQWV6TUx2WTJZRkJyYktSZW5fQ1Nwdk5ER3J2QVdLbEQ1S2N1ZW9TS1lISkhvRThJVHVUc3Qwc25oX3plZVFVTjA5eE5mQ1NoS3k3ZEc2b05VWXFCdzBWbWMwWmhiR3hubkprYURPTWdkdldTUk01QWlhS0Npc0VBR2pyWGpsNmFNb3VpOTFjbUp6QWJHLXVXRDI4QQ?oc=5"
+    },
+    {
+      "title": "AI-generated images and words still require human oversight",
+      "source": "The Guardian",
+      "date": "Sun, 27 Dec 2026 16:05:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5"
+    },
+    {
+      "title": "A time to rest and a time to fight back",
+      "source": "Sudbury Star",
+      "date": "Sun, 27 Dec 2026 14:52:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkJxcl9kekQ0dHBadlVJcV9heHFFSElkSDkxMGk1eHdSVWRQZXJjMGxWVndCQ3ZycHotNDlEc3FieDFrbUpfb3RFaEpRbm40ckZ4SmtUV000TG9TSlRjdmc3Qk5qRm9sWlBmQWwtNkVNdnkxc2lZY196N3VrR0NLakU4OTNGYkFV?oc=5"
+    },
+    {
       "title": "The Intelligent Railway: How Artificial Intelligence Could Reconstruct Britain’s Public Transport System",
       "source": "www.lvivherald.com",
       "date": "Sun, 27 Dec 2026 13:53:34 GMT",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05jYlJWX3Z5a05QZGRQNUZBVG52M3BBbUo4cVMxTUFSMmc2OWdPWnlQRVJsQS00b2FRS1U4anhqX0l3eV9rRVVJTEVSeDFkZmVDUl9nU3luLXhKYmxib1dJNkI3SlRQMXpEMUlCaVpuUjM4T09GYXZqV2xMSFFwaU9oQzZ1OXJReGd6NktLUmZFWW9nSWpRZ2FjZlRRVjk1bFVwQnhPZ2loSy0zdlcyeDJXalBubmh3OTlEbGxxMXNkYlVFNWVYMHJwSQ?oc=5"
     },
     {
-      "title": "Artificial intelligence and the limits of machine wisdom",
-      "source": "Meer | English edition",
-      "date": "Sun, 27 Dec 2026 09:04:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelUwNThZLWxYVlA5cEVEQXljNmNuYkp4Wi14bVZHTThGVUl3RXU3YWlCZGM1WDJfS004eGphb0JVTmVrZFFZLTF0Z3lFNHV4R2lmcWhFQ3QwdEF4eWdYN214NlBGZlVydlp3YXdLVEhxNUVlYlpDdENBdW1NU3NGUG5kUmZpR0t0WDVkcGtMX0Q?oc=5"
-    },
-    {
       "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza",
       "source": "Palestine Chronicle",
       "date": "Sun, 27 Dec 2026 06:07:44 GMT",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5"
+    },
+    {
+      "title": "Artificial intelligence and the limits of machine wisdom",
+      "source": "Meer | English edition",
+      "date": "Sun, 27 Dec 2026 09:04:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelUwNThZLWxYVlA5cEVEQXljNmNuYkp4Wi14bVZHTThGVUl3RXU3YWlCZGM1WDJfS004eGphb0JVTmVrZFFZLTF0Z3lFNHV4R2lmcWhFQ3QwdEF4eWdYN214NlBGZlVydlp3YXdLVEhxNUVlYlpDdENBdW1NU3NGUG5kUmZpR0t0WDVkcGtMX0Q?oc=5"
     },
     {
       "title": "Will 2027 Be the Year When Artificial Intelligence Breaks the World?",
@@ -39,28 +57,10 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa19nOWtLcU8yWThLNFhjZVBveERCV2tBUW9fLTFtRFJwZ2RRMm5yWTNWbEJvcUozVXFPSDZ5U1Zkekh4S1hiZ2RUa095X3hBbWtfWEs0eUZodlpqd2VLS3FSVnFjOGs3X3ZKOWdJaGJ3TkhsZ05hcjhUWURaUVZrT2FNNy1yMklZMGJIaFAzVHFZZmdMN2xSdUV4TjdPVmlzMmlfalVEdE9IQVR4Z1lqeDg2d1dYeHBvaW5IUjlNd2VZaUhmLVhWZDd3VGlrZzhZMmFkN2dWT1REVklySkI3bXRqV0JWVDNXN1lTRWZqZWc1VHZxZGFXOE9USQ?oc=5"
     },
     {
-      "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
+      "title": "Can AI replace human touch in health care? A bioethicist weighs in",
       "source": "CBC",
-      "date": "Sun, 27 Dec 2026 09:04:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2ZfaFJwWm1SS0hVajRWRTI5T2FKRkljVDllVUJzQ0tXc3ZVS05uM0JlUnA0TE5TSlg1QzF5Y1ZPQ1lPRnRLUEdXNThmOEpsbVV6OGhSYmxFOUtoeVlIcDVxQnVLU2pHc19XMXVaRlB1WUpKeEMwcDMzRHlvVXhjYXdOeUpod19iaHZ4eE4yc3lHbVlsMmdsRA?oc=5"
-    },
-    {
-      "title": "How Netflix Uses Artificial Intelligence to Transform the Streaming Industry",
-      "source": "AI Funding Tracker",
-      "date": "Sun, 27 Dec 2026 11:29:50 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm1jT3lvblRnOGpXR1Zsb3ZsdUphTGZfcG1pTFM0UFBPVXE5Y1Z4RFhUYnM1SXJtaEVURU9YaGdRWXdKOHg3MlFkS0ZOdXk5eDhQRWlTQWpucE1Eek9RNUhHNW5tOTdxUzFxNndxVUk3c2FBRGV5UTN3Z0RBenVVR0FjRnBWd1RsalpMU21HblBSMm1IRFhnRURaZF8zNU1vNlNXRDN1UWpLUQ?oc=5"
-    },
-    {
-      "title": "Only a Prompt Can Save Us: The Liturgical Economy of Artificial Intelligence",
-      "source": "Vocal",
-      "date": "Sun, 27 Dec 2026 12:34:07 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSjNPTjZVaS0zejlEbGJNQUxpMUlfQzVCNm1aQXVrREdfbEVSeVhFLWt1Y3BsRUNDWTZRYmlfYWF6YURXUEQyX0x4YUg5UjVweXdMRjNKZzI2bE1fWmxBWlgzSGNiNUluN2xvV1JxZnc3N0hYNFUteW5tblBzN2RiN0twVkoyOFZMOEFvQXZfM1drakxLV0dqbGt5SDA1Q3lvMDJ1NzNPVQ?oc=5"
-    },
-    {
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "source": "The Guardian",
-      "date": "Sun, 27 Dec 2026 14:02:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5"
+      "date": "Sun, 27 Dec 2026 18:34:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BYVc2Uk9CTFkwTUFLZS1YYjVSejJUWDN2Wi10MXVfcmlsVnRTemRRR1ZEaHJxdUZ5c1Z6NEdCaF9fTWRBOUFoZUNacFZ3TTdDbHFZME9jc21OQQ?oc=5"
     }
   ],
   "events": [

@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-29T23:37:40.955575Z",
+  "updatedAt": "2026-12-30T06:25:29.499072Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "source": "The New York Times",
+      "date": "Tue, 29 Dec 2026 20:42:51 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5"
+    },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
       "source": "The Globe and Mail",
       "date": "Tue, 29 Dec 2026 18:23:31 GMT",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUmhjRHh5T1cxX2FXUm9XZkJrSHNJOFJyNE0wUTJrN21JaGpWRThSRHMwODE5OXBhN0NJRUtCc3JiM1V0VE0zdW5sZl82UFR2RFNmQjVGckFwcU9NaWFQa3psd2NJMjZCbjBaTHBQWE1LbGttVE9HRm1mZ2ptQkFlR0RSNFhIbTlFd2FtaE4zYUpzMW8yLUtCam5SRWFVV0hzNTZkeTB5SkhpTWFiOWZTWXk1OVpybkdJMzQ5VUIzMlJnOUJwdmxsNHBGTDlEMVNkQ0wzb3NndXh2eFRldUh3eW52V3hIRDNJNHl1ZThnVkpOTXNJRi10OHlyRQ?oc=5"
-    },
-    {
-      "title": "Visi Artificial Intelligence Inc. Begins Trading on the Canadian Securities Exchange Under Ticker VISI.U",
-      "source": "kalkine.ca",
-      "date": "Tue, 29 Dec 2026 19:47:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM28ySUFZMHdFTDRPNUUyVll0YTVaYkQ2Xy1Pd3pRUk5PNEtGZHRCQVA3YnhqM0lPX1JxbGlsTFhhSUxuNE9oTmZHLXJaZkFPR0ZvX2VEYzhEVFdjZFdwcmh5eHhNbThHZTV6empwNS1JeFI1SGlCbU4xMXRlMkc0WF80aHdFcVp6dXdqRjNLY2RRU0E1ZlZsR1hnUFA3UTRBQzBRdWkwcDBRMHphMUNqUWJTZTB0eGVIQWtibEZLUGxLQTFUaFlpbHliZ25SUm03X0ZReXZwNA?oc=5"
     },
     {
       "title": "Editorial: Advancing Medical Education through Integrated Artificial Intelligence and Immersive Virtual Technologies",
@@ -21,10 +21,34 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXRoN3Rtck1UbUp2X0NPQlJfaVRfYkYtX25LOTJtUlliVmRRdnJOQTl1OG1nMkltQzZQeFlQVHl2VnhKamtsZ0dURlBCazZHTkJXS2V0Wk52eUJRSE80cVY5NWtCX3ZSdUtIcU9BLVc0bWt5OXFXX2RhdHVLazNmbGNpWFdQV1oxWHJUR0tKV3JneHo1Qjc4?oc=5"
     },
     {
-      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
-      "source": "Fierce Pharma",
-      "date": "Tue, 29 Dec 2026 13:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5"
+      "title": "Visi Artificial Intelligence Inc. Begins Trading on the Canadian Securities Exchange Under Ticker VISI.U",
+      "source": "kalkine.ca",
+      "date": "Tue, 29 Dec 2026 19:47:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM28ySUFZMHdFTDRPNUUyVll0YTVaYkQ2Xy1Pd3pRUk5PNEtGZHRCQVA3YnhqM0lPX1JxbGlsTFhhSUxuNE9oTmZHLXJaZkFPR0ZvX2VEYzhEVFdjZFdwcmh5eHhNbThHZTV6empwNS1JeFI1SGlCbU4xMXRlMkc0WF80aHdFcVp6dXdqRjNLY2RRU0E1ZlZsR1hnUFA3UTRBQzBRdWkwcDBRMHphMUNqUWJTZTB0eGVIQWtibEZLUGxLQTFUaFlpbHliZ25SUm03X0ZReXZwNA?oc=5"
+    },
+    {
+      "title": "Observing AI Through the Lens of Cultural Intelligence",
+      "source": "The Times of Israel",
+      "date": "Wed, 30 Dec 2026 04:14:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFBaU29lQmRLLUdGeW5yaVQ4cVhfNGwydTJnV1FFam1GZHYtSmJlejFnQTFKd2ladEdhNnpqTE92eHN5R3VlMmpvR3pBNTd0RGs2eGpzY1c2Q28zVndXZTdkbHBqWmV3Ti1vbDg3M2pncUxMOFo4Q2JkMXJFbVZGYk9JcmZiZDZaVmRiR1NHUW0?oc=5"
+    },
+    {
+      "title": "AI Industry Leaders to Testify Before US Congress in February",
+      "source": "China Labour Bulletin",
+      "date": "Tue, 29 Dec 2026 22:36:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDVpUEpJNUhHYVEzaUNTN0FGSEN4ejJMaG9BczFFbzdfSVUzaDF1QlJvTkc4S2Q2VVE3RlZhR1N1cmRVQWF2V2lXMW1URTF4Mzg3UUFIdmpzM01RNmRqWERacnpRTmhQU0ZRQkpScDJZdDhfMGJMRnNsSTdSV0IwZVVoN1NpcThCTm5vdTB2czNKS1g2OC1OSEV0anZnLS0tRldLOUVWSnd1U1V4NExMOXJ0WQ?oc=5"
+    },
+    {
+      "title": "From oil prices to artificial intelligence, what will drive energy investment in 2027?",
+      "source": "Oil & Gas 360",
+      "date": "Wed, 30 Dec 2026 00:58:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2lXSEhJNzI1WUkxWlZKYjRiYm5BRjNJZVZYRGNKaXVBN3NESExXZnBTWFRRdnhuTkVXRmkxSXUyVjdFM1B5S2NfbmhZY01sbGdjMmluazYtOFFMbDFub0NVcmJYZzA0dlBsb05wbkg3WEQ4cjBscWdrOG82emRKWlN2VGtnTU1yTlpXZ2xBRk1IRGI1TUZhamxvTkJXQmRnZko1MVdFUlV5MlN2V19EOExVRHI?oc=5"
+    },
+    {
+      "title": "AI-assisted policing prompts concern from Canadian legal experts",
+      "source": "CBC",
+      "date": "Wed, 30 Dec 2026 00:04:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0xlMFM2MHZFRGRYZmFTWVVueE4wRjFOVkZyRDRUcDRTTVZ4aEZoc0Z0MG9ZWnNvYzVwaWRFbTNCbWhXYUFZTUVEOW5HNC10R1pHcDJ6S0pDVE9CZXFHVlR3R2Z4c1Z4V2xQWDljME5BVXBoRjIyVllXenJNT29QdVZ1LUhTZGpXS2YxQjJvaEhjakJVRDE2SE0wVXBBMGN1SHE5Smc1MWIxbUFuTmJySW9XcDg4UQ?oc=5"
     },
     {
       "title": "CSE Bulletin: New Listing - Visi Artificial Intelligence Inc. (VISI.U)",
@@ -33,34 +57,10 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHZOT1NsOUJiUUhhZlNKNExoVHJHMUEwUWd5S2xDbzBSR1Y0U2ptTjM5ZV90dTE5Y3pwVXpPZjV2aUkxTklfMXkyeGc5YVJ2d3lqVkpCRkJTWjVoSVNRZ1YwU0dUN2psU1hfQ0lyWTFFLWZ1TWtkMmJaNVZORVZ1VzA2V2ktOVFKYXp4OHJnVkVYaVJQZGtIdVRtX282dTdOc29YQ1otQ1ByMGhmcDd6S0VEYVVBSmdZb2JmOGJMcy1OWXNuRlE?oc=5"
     },
     {
-      "title": "Algorithmic design and religious freedom in artificial intelligence systems",
-      "source": "CLACSO",
-      "date": "Tue, 29 Dec 2026 14:50:44 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0RlZGJ5TkRJajNPWVZvQmlFSDVWNHVSYUh6MEk1enBLUVpHMWJONUxtUkJaSDJpb3kxQTZkN0IzbFNtQWUzWmhPZEpTd3lNbVFPSnZabk4xcTk4RDRGVHlnNHBMYTZaVzQ3bGRWbGxxUGxjXzlOdmhQRVlxZzFkMndEdXVuamptNFJJeXZ6MlhNc0UwRHVRNW5vZXNMR1dpWTdxNTlnOElrZmNqbkE?oc=5"
-    },
-    {
-      "title": "AI literacy is critical, says B.C. Human Rights Commissioner and VIU Library staff",
-      "source": "CHLY 101.7FM",
-      "date": "Tue, 29 Dec 2026 18:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemxjbjV4Z19iTFRlWm9BSl9VOEN1UGg1dVlrYjdDaDlpZjFhSmpNOEJhY3F2c3J2c1Zac19ZaS1LcnpYMlFGcGxJY1pCZWlhdnBGcXBYY1ktV0JPYkNBVEZsUUpMQkVYcUlxOG5pQWVhTXhybGwzeHkzWjVzNGxZaXl3VWVDNnZ4ZDFJdFJkbEtaNy1nTEdzN3k0czJ6U09uU0RUM21JeXg0YUpmMWJrRVBlOWgtY0lhRHNJUFFR?oc=5"
-    },
-    {
-      "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee",
-      "source": "Broadband Breakfast",
-      "date": "Tue, 29 Dec 2026 22:24:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA?oc=5"
-    },
-    {
-      "title": "From oil prices to artificial intelligence, what will drive energy investment in 2027?",
-      "source": "Oil & Gas 360",
-      "date": "Tue, 29 Dec 2026 22:30:50 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2lXSEhJNzI1WUkxWlZKYjRiYm5BRjNJZVZYRGNKaXVBN3NESExXZnBTWFRRdnhuTkVXRmkxSXUyVjdFM1B5S2NfbmhZY01sbGdjMmluazYtOFFMbDFub0NVcmJYZzA0dlBsb05wbkg3WEQ4cjBscWdrOG82emRKWlN2VGtnTU1yTlpXZ2xBRk1IRGI1TUZhamxvTkJXQmRnZko1MVdFUlV5MlN2V19EOExVRHI?oc=5"
-    },
-    {
-      "title": "Artificial Intelligence: Billions in Investment, Economic Gains Still Being Tested - ASHARQ AL-AWSAT English",
-      "source": "ASHARQ AL-AWSAT English",
-      "date": "Tue, 29 Dec 2026 06:58:07 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzNCcTZsWWxIczZ4c2lsVjhjUHhSVXE0c2lhZzZqU2dWY0lrT1p0ZFBPUkMwTUFZS2RPbFpaX0lhUXF1QXpaTk1HWDdhXzE3blNnbFdudDRkVnBxcUVpX0tJRC1kejBqSTI1anpjeXJWZ19WU0ZhQklONW11WEZCLUNwV2VxVDU4QklIV3I4cXQ5eWNfM2F5dmdDOWIwNF9SNmVWZXNnQmMwMXN3UDJNRm92aUZuY2lRZmN6cElB?oc=5"
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "source": "WSJ",
+      "date": "Tue, 29 Dec 2026 20:10:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5"
     }
   ],
   "events": [

@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T10:54:09.415011Z",
+  "updatedAt": "2026-12-31T18:45:00.858362Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
+    {
+      "title": "Can artificial intelligence really help you train better?",
+      "source": "Canadian Running Magazine",
+      "date": "Thu, 31 Dec 2026 18:27:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5"
+    },
+    {
+      "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
+      "source": "Nasdaq",
+      "date": "Thu, 31 Dec 2026 17:05:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5"
+    },
     {
       "title": "2027 will be a hinge year for artificial intelligence: 5 takeaways from Hub Hits",
       "source": "The Hub | More Signal. Less Noise.",
@@ -9,58 +21,46 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnlDNm1QZzVJamxOaDVzVnBWZUFpdGVhUGJYR044SUtVR19lOGhTMUJJcGVEZ1JuZmJHMlRlWUtnUDF2U0V1N1dkeWxwTmxrMVk5cXQ4aHVyWnRiOEFHNFE4SkU5SkdlMmRNel9JM0xoTm9IM1E0VFVDenhaUUFsdml0cWF1TTU1U0FNTnRSc2lXY1VOYjQyemdDdjBGOGpTY1lrdTViTzNJVjA3U2c?oc=5"
     },
     {
+      "title": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
+      "source": "Los Angeles Times",
+      "date": "Thu, 31 Dec 2026 15:30:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5"
+    },
+    {
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "source": "infoq.com",
+      "date": "Thu, 31 Dec 2026 11:53:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5"
+    },
+    {
       "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
-      "source": "politicstoday.org",
+      "source": "Politics Today",
       "date": "Thu, 31 Dec 2026 07:15:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5"
     },
     {
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "source": "The New York Times",
-      "date": "Tue, 29 Dec 2026 20:42:51 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5"
+      "title": "Artificial intelligence prominent in 2027 New Year Honours",
+      "source": "Computer Weekly",
+      "date": "Thu, 31 Dec 2026 13:27:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5"
     },
     {
-      "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
-      "source": "The Globe and Mail",
-      "date": "Wed, 30 Dec 2026 21:35:32 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMGRGdVo4MllaWmpma25xZFZFaXI2TW4yUlRoRkEycVFTMFBLc19aVGZZUGk0NUtJTVlmcFFrbDBZRWJZbktlRHhyTkdMNnVQTWJFUTh4RlhSUU9lMEhVSTI5YmtvNF9SQnBhZzB0ZFBUdWQ3eFdCclBFSFhXdUFDMTF1d2d2el9mSmNLUXI2ckNPUFVid1FmVWhqUkloZjlvQjJGN2YyRzJxd1Nwb2VKMmgyWHpma1FDOXZmdWd5WlF5RGJPb3JrMHZfb0Y3MFkwb3dCTWlQLTBiV19EZmRfZ1VHTE5OcGViSXBPbGVIM3o2OVlLWmFDd1NGTUxTV2lOUWtFd1ExY0pFSkdxcmNV?oc=5"
+      "title": "Federal government releases AI courses to educate the public",
+      "source": "The Carillon",
+      "date": "Thu, 31 Dec 2026 13:34:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEdTS1VpV0hxTm8yWFY0aUVVSVBhbkNjRDRFWkptcktGX0wtWTlfZUpmZzh2NUpOQlpoU0htM252LTdyMG91d2FxSm1mN2M1SWxsSGZSa3dZM3BsR3g3OGRtSzlBeWRHcTl1M0E5RThZUjBjWGM1ZnZhcmlHMlRaSV9Gc3E4VUVlcDRlUEMtZVU3UE80dlZ2Mm1Wc0FhREp3cTByZ3JRM0w?oc=5"
     },
     {
-      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
-      "source": "Atalayar",
-      "date": "Thu, 31 Dec 2026 07:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5"
+      "title": "Modern societies are sleepwalking into an AI apocalypse",
+      "source": "Le Monde.fr",
+      "date": "Thu, 31 Dec 2026 14:30:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbl9VcjNSUnVFcmNvT3lOb0JtbGs2YzZ0d2x3bkdJQnA2TVlYQ3JFYm5CbHpYbXZFUVNzcklfQzZsOFZ5OG1ZZ1F4VVRTbS1ucUtuamRMSDVCZ0tkeTg1TGlpTnY4ZkgzRkE4cGZCd182ZVVfRHAyTzNWZzV2Yk1wSTliRzZXTzE2dDEtemdPNGM5NHJxUVZmbGlXZzl4OHRDSjlQcHI2eDJpOVpmb2ZDdjlnX01qTlkzRFVpSFlWMEh2dw?oc=5"
     },
     {
-      "title": "Opinion: Are scientists becoming gig workers for AI?",
-      "source": "Winnipeg Free Press",
-      "date": "Thu, 31 Dec 2026 07:00:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ1T21zdG9HSm9XZEUwaEVnUXJwNkdUdDdSMmVfaDFhdjBnTENVS0J3UWdsOWdNdXB2Z0FLcFFkclFKVUVhZVlscEVtNzQ3M1JBeXlJZkFLLVpvQlM1QTZITzV0aUFCdVlQdUxtTTR2WDJWNEFvbW5VdFNIZVZyaV9aaDl3VTF6MG1ocXpQVm1xU2hneG9TdV9MaFo3MEJKM0FEZHI1UQ?oc=5"
-    },
-    {
-      "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity",
-      "source": "The American Bazaar",
-      "date": "Thu, 31 Dec 2026 09:43:18 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5"
-    },
-    {
-      "title": "AI has proven to be both blessing and curse",
-      "source": "Simcoe Reformer",
-      "date": "Wed, 30 Dec 2026 23:22:37 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEFQSWNKVE5Za0U5eDVXeDYtcld1OUtLVTQ4LTRYNnNYRmhHSENEeG9nRXJ4V19LX1dyNnRDWFBwZ25wS05MXzJ1U1p6U3pCcm9MU1hCdERlT3NUejFpeGRZZTQtVV9BVVhXV2JyaG0ydnhWeUFEN2xLSkxiRlRTM1hCSUVjZw?oc=5"
-    },
-    {
-      "title": "Will artificial intelligence bring about the end of capitalism?",
-      "source": "Digital Journal",
-      "date": "Wed, 30 Dec 2026 22:46:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0VtdnAxeEhYaDhRbzdOeDRpUEVvczJnT3RWdl9CWjRVM1ZlUlFGWHM4Zy1SdFJqMFIzX29kMVlaNFM0bzdhaS0ta0FhSDZzVDdtRFUzTTk3VndXSXF4dXVzVHpScF9uZzM3QzV4dXV6eHZGaHViZkFpMWluZ1p1TXY1VUpOU0pxcWJiX3Baby1qdnp1UFlDTUZpNmZXOFlRaXhzRg?oc=5"
-    },
-    {
-      "title": "AI is advancing colonialism and slavery. Do Americans care?",
-      "source": "National Catholic Reporter",
-      "date": "Thu, 31 Dec 2026 09:04:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5"
+      "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
+      "source": "The Motley Fool",
+      "date": "Thu, 31 Dec 2026 16:45:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFhzc0dvcnUzeG5zbGw4NzVLbUdUemNNUUwwYU1kMGlJZ2tRRGhkdE1UY0JlRVFaLTFQYTZrM1VueGJ6bmZGYzJ3QzhJRUx1c0VlMWY0YkFlSmRTTXVhTXFXanFfU1E0SVVmSlc4UmJ1Q2t6UEc5ZnVObTZrZTRPQ0x2TGI0VlAxZVNIeElvQWJVQmdSbVF5UG5WN1BCM1h5TnRlYjJYYl9FTFBrVFBYajY2Zm1tY3ZXS0hGWmhmcWJ0MjltR2J0eFBwSlM?oc=5"
     }
   ],
   "events": [

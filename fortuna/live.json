@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:41:35.894335Z",
+  "updatedAt": "2026-12-31T10:54:09.415011Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
@@ -7,6 +7,12 @@
       "source": "The Hub | More Signal. Less Noise.",
       "date": "Wed, 30 Dec 2026 16:53:56 GMT",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnlDNm1QZzVJamxOaDVzVnBWZUFpdGVhUGJYR044SUtVR19lOGhTMUJJcGVEZ1JuZmJHMlRlWUtnUDF2U0V1N1dkeWxwTmxrMVk5cXQ4aHVyWnRiOEFHNFE4SkU5SkdlMmRNel9JM0xoTm9IM1E0VFVDenhaUUFsdml0cWF1TTU1U0FNTnRSc2lXY1VOYjQyemdDdjBGOGpTY1lrdTViTzNJVjA3U2c?oc=5"
+    },
+    {
+      "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
+      "source": "politicstoday.org",
+      "date": "Thu, 31 Dec 2026 07:15:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5"
     },
     {
       "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
@@ -21,10 +27,22 @@
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMGRGdVo4MllaWmpma25xZFZFaXI2TW4yUlRoRkEycVFTMFBLc19aVGZZUGk0NUtJTVlmcFFrbDBZRWJZbktlRHhyTkdMNnVQTWJFUTh4RlhSUU9lMEhVSTI5YmtvNF9SQnBhZzB0ZFBUdWQ3eFdCclBFSFhXdUFDMTF1d2d2el9mSmNLUXI2ckNPUFVid1FmVWhqUkloZjlvQjJGN2YyRzJxd1Nwb2VKMmgyWHpma1FDOXZmdWd5WlF5RGJPb3JrMHZfb0Y3MFkwb3dCTWlQLTBiV19EZmRfZ1VHTE5OcGViSXBPbGVIM3o2OVlLWmFDd1NGTUxTV2lOUWtFd1ExY0pFSkdxcmNV?oc=5"
     },
     {
-      "title": "Will artificial intelligence bring about the end of capitalism?",
-      "source": "Digital Journal",
-      "date": "Wed, 30 Dec 2026 22:46:12 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0VtdnAxeEhYaDhRbzdOeDRpUEVvczJnT3RWdl9CWjRVM1ZlUlFGWHM4Zy1SdFJqMFIzX29kMVlaNFM0bzdhaS0ta0FhSDZzVDdtRFUzTTk3VndXSXF4dXVzVHpScF9uZzM3QzV4dXV6eHZGaHViZkFpMWluZ1p1TXY1VUpOU0pxcWJiX3Baby1qdnp1UFlDTUZpNmZXOFlRaXhzRg?oc=5"
+      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+      "source": "Atalayar",
+      "date": "Thu, 31 Dec 2026 07:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5"
+    },
+    {
+      "title": "Opinion: Are scientists becoming gig workers for AI?",
+      "source": "Winnipeg Free Press",
+      "date": "Thu, 31 Dec 2026 07:00:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ1T21zdG9HSm9XZEUwaEVnUXJwNkdUdDdSMmVfaDFhdjBnTENVS0J3UWdsOWdNdXB2Z0FLcFFkclFKVUVhZVlscEVtNzQ3M1JBeXlJZkFLLVpvQlM1QTZITzV0aUFCdVlQdUxtTTR2WDJWNEFvbW5VdFNIZVZyaV9aaDl3VTF6MG1ocXpQVm1xU2hneG9TdV9MaFo3MEJKM0FEZHI1UQ?oc=5"
+    },
+    {
+      "title": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity",
+      "source": "The American Bazaar",
+      "date": "Thu, 31 Dec 2026 09:43:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHg5NkxhNERCRWZTdTcxVGZ5d2ppN3J5Z0VoeHFaU09TckJ4R29mdm1xYkpkZndaUUdzREppcGFIUHFFVjJHZEJYVWQ5SlRaXzRaaFkxV1VyUTFZV3hPVkVnaEtGV0hGazVhZjR1VXlkWmgtbjBaQWtGOFF6VzRkTmR2Vmx2SVFNbTJv?oc=5"
     },
     {
       "title": "AI has proven to be both blessing and curse",
@@ -33,34 +51,16 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEFQSWNKVE5Za0U5eDVXeDYtcld1OUtLVTQ4LTRYNnNYRmhHSENEeG9nRXJ4V19LX1dyNnRDWFBwZ25wS05MXzJ1U1p6U3pCcm9MU1hCdERlT3NUejFpeGRZZTQtVV9BVVhXV2JyaG0ydnhWeUFEN2xLSkxiRlRTM1hCSUVjZw?oc=5"
     },
     {
-      "title": "Visi Artificial Intelligence Inc. Lists Common Shares on CSE",
-      "source": "TradingView",
-      "date": "Wed, 30 Dec 2026 21:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGNaRExyV0hLd3o4cHVFejNHQWpnT0JVTE9LaEVBY1A4VzJhRndvTFdvNkNwY3FITGF5V01FUmtxMFdaT0Z2OURxc09Fc2F4ZWxtSXFUbldpNzVnbURPQUZnNm9YR2UxM3c0T2E5RV84eDlNZDFxM1dMTW9xOFU4cFVzRlhzZTZUXzFicC16eU1kcGZqTnZCQUZ4NmtFeVFwWTJTZlRDd01CTTY3Y3RPSGZzYURPTVB0OXYwX3Fn?oc=5"
+      "title": "Will artificial intelligence bring about the end of capitalism?",
+      "source": "Digital Journal",
+      "date": "Wed, 30 Dec 2026 22:46:12 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0VtdnAxeEhYaDhRbzdOeDRpUEVvczJnT3RWdl9CWjRVM1ZlUlFGWHM4Zy1SdFJqMFIzX29kMVlaNFM0bzdhaS0ta0FhSDZzVDdtRFUzTTk3VndXSXF4dXVzVHpScF9uZzM3QzV4dXV6eHZGaHViZkFpMWluZ1p1TXY1VUpOU0pxcWJiX3Baby1qdnp1UFlDTUZpNmZXOFlRaXhzRg?oc=5"
     },
     {
-      "title": "Big Tech CEOs will testify before House in February on artificial intelligence",
-      "source": "Rural Radio Network",
-      "date": "Thu, 31 Dec 2026 01:45:54 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUDJGOXpoRkZNYWdiWnppdFlPWG04NmI5MTYzWU9FZERPcmpHd1ZrV0YxNm1xa0g4OHRHUTg3bzZwTkdadWhEcHZ4STdjY2RxandLNDhpT2FYR2I3eWtXb3BWNmtJV1NoN3ViZEtuNEx6WUxRcEhwWndZLXFrenhsbVE3N08ydjVHcU1rVEppOGk5SWlJNkNhTTJfTF9DMHM3NjNlZVdfdGpGRjFoYjhGU3dPSmtKUS1OUW96a09TUTdvRk9nRkZMUkZR?oc=5"
-    },
-    {
-      "title": "Generative Artificial Intelligence Dependence, Self-Control, and Procrastination in University Students: A Systematic Review and Meta-Analysis",
-      "source": "Cureus",
-      "date": "Wed, 30 Dec 2026 18:44:31 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONUc2WGoxakdoMkVwdHRNLUdXWVpsRE9Od2dMZkZyeV9GYUkxeU5LTENqc0k5WDZpeXVSd1ZIMHFSamFYSkt0T2tEQjJsVXBiazhJTUxhVndzV3BCbHo0cDBvWTAtZ0pXQUNuN01aR3diQklaYU1YWWJzdWNLSXJqd3ZLUlV5bkYzdjRrczJpemxxdEJEWnFOdFhzTzlud3c1dlcyOG9fZTlYNXNXZUFLWlJIT280X2N5ajk4UDMxQmpFQnJMNEJ3X2ZyMm9sd0FEZkFqTjhkdGtFNDNlN3Z5ZWsyTHRXOW9FZ2pTVWl3bWx5VHFxMzQtN1B3Ul9CZlk2d2lHd0ZSXzlJdw?oc=5"
-    },
-    {
-      "title": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
-      "source": "National Catholic Register",
-      "date": "Wed, 30 Dec 2026 12:28:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDBXZUt5U2ZSajNJTUZLMVJLMzY2ZnBEN3VSTlN5NTlMelpVZXVHX2RtdXJtSUNmWVpjaDJ2cHFnUjJKdF8wN1ZKeDhlZThvc09DWFduanZLLWhlYWJXNkpaalRYSGdjMEVfMGp3Y3YxUVVuUTdpcVV2dFdCR0JjOA?oc=5"
-    },
-    {
-      "title": "Jesse Kline: Don’t panic — AI is (probably) not going to kill us",
-      "source": "National Post",
-      "date": "Wed, 30 Dec 2026 11:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1V4ZVd4b1hjcWtFVTdpcW11R1R2NExlVlpMOHNSQzR2eGhNV0FIZ2NIdzlSeFYya0k4VlgxV1NZM3I3Zlk1aGI0eXA2YVdsR3NDS05JdlVvekY5UXF4bHFwOUpQNjdtenQtWm9EalF5TkxtYXBwV2hweHluUkgzbG9yTnNJUzQ?oc=5"
+      "title": "AI is advancing colonialism and slavery. Do Americans care?",
+      "source": "National Catholic Reporter",
+      "date": "Thu, 31 Dec 2026 09:04:45 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5"
     }
   ],
   "events": [

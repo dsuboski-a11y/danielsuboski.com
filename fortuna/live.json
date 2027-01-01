@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2027-01-01T17:23:56.109674Z",
+  "updatedAt": "2027-01-01T23:36:54.730008Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
-      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI)",
-      "source": "Minneapolis Times",
-      "date": "Fri, 01 Jan 2027 10:00:07 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5"
+      "title": "National Defence seeks AI to speed RCAF electronic warfare updates",
+      "source": "www.vanguarddefence.ca",
+      "date": "Fri, 01 Jan 2027 19:21:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFhSDFESDFZVC15ckRSSUxIUTR4VU0wMHVELVQtcVJrSjA4RDNDU3luVWdrcmg5d1BpWDRpN1lXa1QzLWJXVFRwbE02emhfWVlsM3plNXZiaFhPMXhRNGJwaWNSVTlQdEhXRDA4MllDTjNPTlNyNTVoZnh0dDA1Sm12VVlQYTdoOVk0cmJldkg3VDYzWVdzcHNuX0dOUm1R?oc=5"
+    },
+    {
+      "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution",
+      "source": "Українські Національні Новини (УНН)",
+      "date": "Fri, 01 Jan 2027 23:05:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5"
+    },
+    {
+      "title": "Year in review: Saskatchewan’s biggest AI stories of 2026",
+      "source": "650 CKOM",
+      "date": "Fri, 01 Jan 2027 20:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbi1PTi1SdTlJZllpU1dxNU5MNzRieHJYTVNuWlJFVFNSb2FPOHdQb2ZsX2Z3djZRemEtTW1qVDJmblpNcThmMTBUU2VSYkNyR1JHRTE0c1JncnBQTzdfUUxSaWZaQnV2a0c3WWl5XzR5aWRqMFJHdE4zU1NfT0tQeFRBRlR1RFlfeW1IMWc2d3hqZw?oc=5"
+    },
+    {
+      "title": "Opinion: Are you prepared for potential cyberattacks?",
+      "source": "Brantford Expositor",
+      "date": "Fri, 01 Jan 2027 11:38:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVl2NEJTRHFMUjJGLUdvVzRQazA1U29CV3JNZ1d4ZHhVWFRoY3VUMGh1cFd2MG9KaVUtbjJQdmxiTW1reDA2RnhFcnJxXzZNXzFvTG92b0VHaDFhbmJSeG51dWpfQTdYMEFTOGRFa1R3bmp6dGNDRHBLNm8tV2N4Q1pBZVdIR3NOd3NWVEVUS0pRUU5Zbmc?oc=5"
     },
     {
       "title": "POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
@@ -15,40 +33,16 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZUUtRnZqQkU1TElfWFRHRWlfa3EwTDRZZ3pGbE1zOFZTbHZoUE4wV2FheWN4dFlySkV2dXo4LWhTMTBzVkZDR2gwcUlsS2h4amdJMEIybkl5VndZaFJKX0dfTDBrdVlOaHJOMkxBb09vOHJWWm9aZG83a25ibEsyRHFyWGJNa01lR1lNOW1PV3FjbGtLUENNS2lfdGcxSW94NkRUQVU2azNsLXVjT1RwOHI5TG5Vc2k2MVJMMVRieEdRdXBhV1RnMTlKNVlLUGplM2NNMGwyVEdqOUlpUGJiaE0xY3pvSTN6UXREeldaYlY3TlNTci1XMw?oc=5"
     },
     {
-      "title": "Artificial Intelligence Meets the Golden Rule - Walter Bradley Center for Natural and Artificial Intelligence",
-      "source": "Walter Bradley Center for Natural and Artificial Intelligence",
-      "date": "Fri, 01 Jan 2027 16:28:56 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzlkUC1KRDMtZW1CMldVUG93NTRMajBCRU1Ybmdnc2VVUHROUE40R2QwZFRScl9kUUsyZHp0cDF5bnpUbDZIdk9HSVNIOUNBQzVkZmJESXN2M3hqY1pnWHRqY2dpUUhmd0otWlFObUhRN1hTcDh5Ym5IRi1xZzZFMnF6WQ?oc=5"
+      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI)",
+      "source": "Minneapolis Times",
+      "date": "Fri, 01 Jan 2027 10:00:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5"
     },
     {
-      "title": "Data Science, Analytics, and Artificial Intelligence",
-      "source": "JPT Homepage",
-      "date": "Fri, 01 Jan 2027 06:05:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5"
-    },
-    {
-      "title": "Can artificial intelligence really help you train better?",
-      "source": "Canadian Running Magazine",
-      "date": "Thu, 31 Dec 2026 18:27:02 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5"
-    },
-    {
-      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
-      "source": "Georgia Public Broadcasting",
-      "date": "Fri, 01 Jan 2027 15:44:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5"
-    },
-    {
-      "title": "The dark side of AI empathy",
-      "source": "EurekAlert!",
-      "date": "Fri, 01 Jan 2027 15:47:42 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZHJkN0RHTmZMN0xYTUg4b3dqZmNGek5UN2FOdThRMmV5LUYtRlo0RDc1S3pxaFhpQlhFNjBhT2dSMW0wVS1rWHlJOEVoeWVqSEFCNnBNdFpNSmxE?oc=5"
-    },
-    {
-      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
-      "source": "infoq.com",
-      "date": "Thu, 31 Dec 2026 23:29:03 GMT",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5"
+      "title": "Physical AI: Artificial Intelligence Meets the Real World",
+      "source": "RT Insights",
+      "date": "Fri, 01 Jan 2027 21:22:31 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5"
     },
     {
       "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
@@ -57,10 +51,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5"
     },
     {
-      "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
-      "source": "EL PAÍS English",
-      "date": "Fri, 01 Jan 2027 11:17:26 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5"
+      "title": "UK PM Burnham pledges AI safety to be G20 'urgent priority' in 2027",
+      "source": "AFP.com",
+      "date": "Fri, 01 Jan 2027 22:12:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GVktZVFp4b2dWLTZmYVd3ZVlYRDFZSWUydW1fcl9ta2p4U2xLODh2NVJUMmIyYzZQczE5WnRkTEhyWGZ4M0FoaGNfWQ?oc=5"
+    },
+    {
+      "title": "The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies",
+      "source": "Digital Journal",
+      "date": "Fri, 01 Jan 2027 20:48:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGpPNVZRWEFMcENnXzlOYkRlU21KendtWUtxUU56QTJ4OVZ0SnFrUDkyNHVEVUZPTFhOb2ltSVFYemtkS0lLaEgtTmdqQlNzd2ZZLXBUdTZqOE1vQjc1XzNYQkxoenlmUEpOaFJrTTJLOHFzNzZpb2NPMFUtREdtMm9mWVNUSUR1T3I4cnlBMGt4R3VQeGhGa3VhNFZLSm1uTTBsVlZlSFJOWm1penNNTG9faGpzN1lGdHN0YlJ0YVI0eHdwRl9tWk5VSjBPVWZk?oc=5"
     }
   ],
   "events": [

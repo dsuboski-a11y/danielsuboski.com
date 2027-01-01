@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2027-01-01T08:18:28.104333Z",
+  "updatedAt": "2027-01-01T17:23:56.109674Z",
   "locationLabel": "Victoria, BC",
   "headlines": [
     {
-      "title": "Can artificial intelligence really help you train better?",
-      "source": "Canadian Running Magazine",
-      "date": "Thu, 31 Dec 2026 18:27:02 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5"
+      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI)",
+      "source": "Minneapolis Times",
+      "date": "Fri, 01 Jan 2027 10:00:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5"
+    },
+    {
+      "title": "POINT: Fearless predictions for 2027, from artificial intelligence to actual stupidity",
+      "source": "nny360.com",
+      "date": "Fri, 01 Jan 2027 17:03:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZUUtRnZqQkU1TElfWFRHRWlfa3EwTDRZZ3pGbE1zOFZTbHZoUE4wV2FheWN4dFlySkV2dXo4LWhTMTBzVkZDR2gwcUlsS2h4amdJMEIybkl5VndZaFJKX0dfTDBrdVlOaHJOMkxBb09vOHJWWm9aZG83a25ibEsyRHFyWGJNa01lR1lNOW1PV3FjbGtLUENNS2lfdGcxSW94NkRUQVU2azNsLXVjT1RwOHI5TG5Vc2k2MVJMMVRieEdRdXBhV1RnMTlKNVlLUGplM2NNMGwyVEdqOUlpUGJiaE0xY3pvSTN6UXREeldaYlY3TlNTci1XMw?oc=5"
+    },
+    {
+      "title": "Artificial Intelligence Meets the Golden Rule - Walter Bradley Center for Natural and Artificial Intelligence",
+      "source": "Walter Bradley Center for Natural and Artificial Intelligence",
+      "date": "Fri, 01 Jan 2027 16:28:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzlkUC1KRDMtZW1CMldVUG93NTRMajBCRU1Ybmdnc2VVUHROUE40R2QwZFRScl9kUUsyZHp0cDF5bnpUbDZIdk9HSVNIOUNBQzVkZmJESXN2M3hqY1pnWHRqY2dpUUhmd0otWlFObUhRN1hTcDh5Ym5IRi1xZzZFMnF6WQ?oc=5"
     },
     {
       "title": "Data Science, Analytics, and Artificial Intelligence",
@@ -15,52 +27,40 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5"
     },
     {
-      "title": "2027 will be a hinge year for artificial intelligence: 5 takeaways from Hub Hits",
-      "source": "The Hub | More Signal. Less Noise.",
-      "date": "Wed, 30 Dec 2026 16:53:56 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnlDNm1QZzVJamxOaDVzVnBWZUFpdGVhUGJYR044SUtVR19lOGhTMUJJcGVEZ1JuZmJHMlRlWUtnUDF2U0V1N1dkeWxwTmxrMVk5cXQ4aHVyWnRiOEFHNFE4SkU5SkdlMmRNel9JM0xoTm9IM1E0VFVDenhaUUFsdml0cWF1TTU1U0FNTnRSc2lXY1VOYjQyemdDdjBGOGpTY1lrdTViTzNJVjA3U2c?oc=5"
+      "title": "Can artificial intelligence really help you train better?",
+      "source": "Canadian Running Magazine",
+      "date": "Thu, 31 Dec 2026 18:27:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHlseVU0RW85WmJwVnVPdGNtMkhsSHhINmp4and4MzJpV0NTQ1BHdUVDQnQyOXd6MUQ3eVJqZzdwS0RZOE0wdUxITE94aXY1SFR5aUhmTktDZDZqSnJSRzJhc2tGWUROTmpDeEx3bFpZZkJ4UEJLckw4NTc1Y3RPc19HR3RSUjk3TnVxUmtKdllWdjRRemI4Zm1mNXB4QmIxTWRJ?oc=5"
     },
     {
-      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-      "source": "Yahoo! Finance Canada",
-      "date": "Fri, 01 Jan 2027 07:04:31 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN3F2MlF6NEtmVmhBRDRlQzNNbGloQWdYcDRTMzEyUkhkYkd1TDJpbW9QaW5TekwzV1ZIT0YtSDh1WTF4c3NIQ21udUw4cmlveHNnUU5RNkZEMWVLbklNMkhRQm1vbjl3bVNMUklWOEFWSkgzNEhXWXRaMUNhUG10ZktmNEp6QQ?oc=5"
+      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+      "source": "Georgia Public Broadcasting",
+      "date": "Fri, 01 Jan 2027 15:44:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5"
     },
     {
-      "title": "Artificial intelligence prominent in 2027 New Year Honours",
-      "source": "Computer Weekly",
-      "date": "Thu, 31 Dec 2026 16:31:43 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5"
-    },
-    {
-      "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?",
-      "source": "The South First",
-      "date": "Fri, 01 Jan 2027 07:06:54 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5"
-    },
-    {
-      "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-      "source": "The Fulcrum",
-      "date": "Fri, 01 Jan 2027 07:30:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5"
-    },
-    {
-      "title": "Windsor city council to consider seeking federal money for AI infrastructure",
-      "source": "CBC",
-      "date": "Thu, 31 Dec 2026 22:54:50 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2Z0OE9YT1BOZE5SUl9udXJhU3VaR0o2MmROM2dJemRQUGlCUld3ZmFUckVITE8xUERCN2VVTHZERFk4dnBpMEQ0MzhJd0R5NDVxTW1ZbHhsQnR3dnphWmJJWGFCZnZGNmExeHFqMjRaYXcyX3g3cGFvemJ5a0ZNZVE3R19vZw?oc=5"
-    },
-    {
-      "title": "BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027",
-      "source": "Nasdaq",
-      "date": "Thu, 31 Dec 2026 17:05:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUk5MT2lKUXdMNXpDTHFZNHZwcTVSclhLcHNQaVRUdkpyME1WQlA4cWp5aXNRWnNLYTVxa1RDSVNrbWNaUHlDcGFIbm1JUjlsYWRYTUltZ2JLeFNJN1IxLTc5ZWZoVnpNTnBtUkZSbVhzbFNULW11N0tKT0U0a3J6RVgtQms0ZFFsd0cyTnc1Mm9IVEQ0SW94WEpmY0ppZkk?oc=5"
+      "title": "The dark side of AI empathy",
+      "source": "EurekAlert!",
+      "date": "Fri, 01 Jan 2027 15:47:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZHJkN0RHTmZMN0xYTUg4b3dqZmNGek5UN2FOdThRMmV5LUYtRlo0RDc1S3pxaFhpQlhFNjBhT2dSMW0wVS1rWHlJOEVoeWVqSEFCNnBNdFpNSmxE?oc=5"
     },
     {
       "title": "How Artificial Intelligence Changes the Work of Software Engineers",
       "source": "infoq.com",
-      "date": "Thu, 31 Dec 2026 11:53:15 GMT",
+      "date": "Thu, 31 Dec 2026 23:29:03 GMT",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5"
+    },
+    {
+      "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+      "source": "NH Journal",
+      "date": "Fri, 01 Jan 2027 16:56:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5"
+    },
+    {
+      "title": "What the global economy will look like in 2027, the year of reckoning for artificial intelligence",
+      "source": "EL PAÍS English",
+      "date": "Fri, 01 Jan 2027 11:17:26 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWi04R0lpbnYzMXlQRy1RV2dETEk3VEVKa1VtanFiR05VVXlYdkIybHRQR0dMUjd6RTI5YzlsSHlYX01HQXNDOTh1Q19EemRkVC1Oc19vN0RJcXF2d0lFTndGMlRrWmdOT3A2ejV6Zi1IYXp6c05oRTdSR2pScm43OHdEYTFYMGJQakxLb3haV29UZ2tJM2NJTDRqYi1uamtoTGdVRzBYVWl1cGd1NVViZVZDakJkVHNQNHZpZkE2dWwtZTlSM1pEVS1TNkRORHlyZzh5T01XV21rTVlDckQ1NEswdm50Z1F6ZGpSZTRSRVl6QdIBhgJBVV95cUxPRDZ0R2xJRXNaRF8yTGZybV9QOTRMWHluTVllOVg3Tm1WUGhLbDlVZUJWOUgtdnNZQXIwbllxN0g0cXhPUFZFUTkyQVNZQWZ4dDJUcGhWb1lnV2l0aWFDT2lTNEtJVWFpOEx0OWxSQnJsdW9WRlBRWEhveHA1c2J0SndHT0FQWElVdzNFelRMRHVvdHhFN2dDNV9fVTdVTmxNQ1RPMkoyWXZ1TnIxbk4tSVQ5MjdQbDY1YzFBRTF5LTVkT0lmVEhyNXY1LTJvY1dac3JmV2pxX0lPNm5yZ2NNaWdYaXBIdGVGel9ScklqOWVCYl9qczBUSm5vakRZWTU0RVExXzRn?oc=5"
     }
   ],
   "events": [
